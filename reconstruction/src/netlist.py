@@ -1,12 +1,9 @@
 import re
 from chip import read_csv, read_json, root
 
-def read(path):
-    p = root / path
-    return read_csv(p)
-
 _mem = read_json('memories.json')
 _ports_rows = read_csv('ports.csv')
+_devices = read_csv('devices.csv')
 _inst_rows = read_csv('cell-instances.csv')
 regs = {}
 for _r in _ports_rows:
@@ -14,22 +11,27 @@ for _r in _ports_rows:
         regs.setdefault(_r['cell'], {})[_r['port']] = _r['raw']
 east_registers = set(_mem['cell_roles']['east_register_ids'])
 def name(s):return 'w_'+s.replace('?','open_')
-def render(module,col,ports,inputs,outputs,include_regs=False,blocks=False):
+def render(module,col,ports,inputs,outputs,include_regs=False,blocks=False,closed=False):
  lines=['module '+module+'('+ports+');','supply1 w_vdd; supply0 w_vss;']
  allnodes=set()
  body=[]
- for r in read('reconstruction/devices.csv'):
+ for r in _devices:
   c=r['cell']
   if r['channel'] in ('footprint','resistor','esd','contact'):continue  # Analog elements do not act as MOS gates.
   if c=='04U1':continue  # Legacy pair34 harness supplies u1 externally.
   if (c[:2] not in col and c not in col) or (c in regs and not include_regs):continue
-  if (r['source'].startswith('partial C1 projection') or r['source']=='control AOI21 hypothesis')!=blocks:continue
+  if not closed and (r['source'].startswith('partial C1 projection') or r['source']=='control AOI21 hypothesis')!=blocks:continue
   a,b,g=[r[k] for k in ('a','b','gate')]
+  # Only the partial benches cut these two gates to try alternative
+  # return orders. The closed bank uses the actual device nodes.
+  if blocks and not closed:
+   if r['device'].startswith(c+'_drive_'):g=c+'_drive'
+   if r['device'].startswith(c+'_lower_inv_'):g=c+'_lower_in'
   allnodes.update((a,b,g))
   op='tranif'+str(int(r['channel']=='n'))
   if (c in regs or c=='01C3' or blocks or c.startswith(('PR','PWR')) or (c.startswith(('PJ','PK','PWQ','MC','MH','ML')) and c in east_registers)) and not any(k in r['device'] for k in ('_hold_', '_load_')):op=r['channel']+'mos'
   control=name(g)
-  if blocks and '_buf_' in r['device']:
+  if blocks and not closed and '_buf_' in r['device']:
    other=c+('_s' if '_buf_hi_' in r['device'] else '_sn')
    control='(SWAP ? '+name(other)+' : '+control+')'
   body.append('%s sw_%s (%s,%s,%s);'%(op,r['device'],name(a),name(b),control))
@@ -606,7 +608,7 @@ for j,k in enumerate(keys):
     if wire!='EE5_L':ei.setdefault(wire,f'd[{7*j+bit}]')
  else:
   ei[pin[k+'U','in2']]=f'tap[{j-10}]'
-  ei[pin[k+'V','in1']]=f'parallel_word[{j-10}]'
+  ei[pin[k+'V','in3']]=f'parallel_word[{j-10}]'
  for tag in ('ANIB' if north else 'GJUKVH'):
   eo[pin[k+tag,'out']]=f'o[{len(eo)}]'
 # Six AOI inputs now share a stage data line. The testbench requests
@@ -632,6 +634,26 @@ ei.update(EE5_common='tail_in[0]',EE5_other='tail_in[1]')
 for bit,tag in enumerate('LHIB'):
  eo[pin['EE5'+tag,'out']]=f'tail_out[{bit}]'
 sv+=render('east_slices',{k[:2] for k in keys},'input wire [69:0] d, input wire [15:0] tap,parallel_word, output wire [135:0] o, input wire root_clk,select_in,allow_in,read_in, output wire [3:0] stages, output wire [19:0] controls, input wire [1:0] tail_in, output wire [3:0] tail_out',ei,eo)
+# Exercise each extended register in isolation, including the PL slave
+# devices whose evidence labels differ from the original C1 projections.
+# Join local raw aliases by their port net. Enable both control stacks.
+extended=[r['cell_id'] for r in _inst_rows if r['cell_type']=='DFF_EXT']
+bank=[]
+for j,c in enumerate(extended):
+ ports=[r for r in _ports_rows if r['cell']==c]
+ sources={r['net']:r['raw'] for r in ports if r['direction']=='out'}
+ ni={pin[c,'clock']:'clk',pin[c,'d']:'d'}
+ for r in ports:
+  if r['direction']!='in':continue
+  raw=r['raw']
+  if r['port'] in ('ctl_a','ctl_b','aux'):
+   if raw!='vdd':ni[raw]="1'b1"
+  elif r['net'] in sources and raw!=sources[r['net']]:
+   ni[raw]=name(sources[r['net']])
+ sv+=render('closed_'+c,{c},'input wire clk,d,output wire mx,q',ni,
+            {pin[c,'mx']:'mx',pin[c,'hi']:'q'},blocks=True,closed=True)
+ bank.append(f'closed_{c} r{j}(clk,d,mx[{j}],q[{j}]);')
+sv+=f'module extended_bank(input wire clk,d,output wire [{len(bank)-1}:0] mx,q);\n'+'\n'.join(bank)+'\nendmodule\n'
 # Exercise the extracted switches with the unresolved storage nodes open
 # to the testbench. Keep all fifteen inferred interstage links intact.
 bi={'clock_AB':'ca','clock_CD':'cb','SD4_entry':'serial_in'}

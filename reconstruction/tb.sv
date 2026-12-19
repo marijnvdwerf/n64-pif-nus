@@ -801,7 +801,30 @@ module tbEast;
  end
 endmodule
 
-// This test verifies phase selection and neighboring outputs, not retention.
+// Test both storage nodes with local feedback and the modeled rising edge.
+// Change D during both phases.
+// The slave sense output is active low.
+module tbExtended;
+ reg clk=0,d=0;
+ wire [47:0] mx,q;
+ extended_bank dut(clk,d,mx,q);
+ integer i;
+ initial begin
+  for(i=0;i<8;i=i+1) begin
+   d=i[0]; #3;
+   if(mx!=={48{d}}) $fatal(1,"extended master load %h",mx);
+   clk=1; #3;
+   if(q!=={48{~d}}) $fatal(1,"extended transfer %h",q);
+   d=~d; #3;
+   if(mx!=={48{~d}} || q!=={48{d}}) $fatal(1,"extended master hold %h %h",mx,q);
+   clk=0; #3;
+   if(mx!=={48{d}} || q!=={48{d}}) $fatal(1,"extended slave hold %h %h",mx,q);
+  end
+  $display("PASS 48 DFF_EXT closed switch paths, load, transfer and both holds");
+  $finish;
+ end
+endmodule
+// Check phase selection and neighboring outputs with the feedback paths cut.
 module tbPartial #(parameter SWAP=0);
  reg ca,cb,serial_in;
  reg [15:0] mn,mf,sn,aux,lower_in,h,drive;
@@ -1109,7 +1132,7 @@ module tbPHCycle #(parameter REVERSE=0);
  reg [6:0] u3;
  wire d3,d4,d5,q3,nq3,a3;
  ph3_outputs buffers(hi[2],lo[2],q3,nq3);
- // PHFA.in1 and PH4V.in3 share the track at x 25844–25848.
+ // PHFA.in1 and PH4V.in1 share the track at x 25844–25848.
  // The southern return shares PSY_d with PHFB. Older isolated
  // experiments keep that branch cut along with PHE_c.
  ph3_first first({u3[4],join_h ? ps.w_PSY_d : u3[3],u3[2:1],shared_v},a3);
@@ -1417,7 +1440,7 @@ module tbPHCycle #(parameter REVERSE=0);
   end
   $display("PASS PHG selector, PH4 feedback and ten controls, 32768 five-register captures, REVERSE=%d",REVERSE);
   // SB3 high makes PSQ_second follow SB2. Compare the candidate
-  // shared stripe with an independent, opposing value on PHGA.in3.
+  // shared stripe with an independent, opposing value on PHGA.in1.
   tap1=1;tap2=0;side=0;inputs5[1]=0;different=0;
   for(i=0;i<4096;i=i+1)begin : test_phh
    reg y,s,independent,common_ab;

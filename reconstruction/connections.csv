@@ -53,7 +53,7 @@ net,from_cell,from_port,from_x,from_y,from_feature,from_status,to_cell,to_port,t
 12/c1_lo,01C1,lo,25295,13305,turn down at x938 then right at y4055 to x1195,band association,PH4U,in3,25850,19121,turn,"turn NCC 0.9361, proposed PHC_d via (25850,18464) and etched row 6681, C1L tentative southern tap",internal proposal
 12/c1_lo,01C1,lo,25295,13305,turn down at x938 then right at y4055 to x1195,band association,PH1Q,in4,24685,21107,turn,"proposed shared with PHCN and PHDU, ring NCC 0.9331, C1L tentative southern tap",internal proposal
 12/c1_lo,01C1,lo,25295,13305,turn down at x938 then right at y4055 to x1195,band association,JB23266_21542,in1,23350,21550,"C1 complement ring on switch fan, north to channel tap and 01C1",provisional/inferred via controller-feeds.csv,internal proposal
-12/c1_lo,01C1,lo,25295,13305,turn down at x938 then right at y4055 to x1195,band association,JB24124_19276,in1,24194,19308,"C1 complement ring on switch fan, north to channel tap and 01C1",provisional/inferred via controller-feeds.csv,internal proposal
+12/c1_lo,01C1,lo,25295,13305,turn down at x938 then right at y4055 to x1195,band association,JB24124_19276,in3,24194,19308,"C1 complement ring on switch fan, north to channel tap and 01C1",provisional/inferred via controller-feeds.csv,internal proposal
 12/c2_hi,01C2,hi,24551,14016,"dogleg to lower segment, check near x450",traced via polling-gen-outputs.csv,,,24549,16411,physical stub,"Drain at 24473:13898 runs east under lo then south on x24574, back west to lower of two end rings. Flat metal tip left of paired rail vias that start at x24572",physical stub
 12/c2_lo,01C2,lo,24550,13991,turn,band association,01B1b,in2,24550,10159,turn,band association,internal proposal
 12/c2_lo,01C2,lo,24550,13991,turn,band association,01B2b,in2,24550,10575,turn,band association,internal proposal
@@ -609,7 +609,7 @@ east/EE0_X,EE0X,out,28395,9536,turn,candidate,PYML,in2,28010,13531,turn,"propose
 east/EE0_X,EE0X,out,28395,9536,turn,candidate,PY5Q,in4,26835,15578,turn,"proposed decoder contact, ring NCC 0.8991, proposed EE0X via PYML, tentative west tap at (27353,13470)",internal proposal
 east/EE0_X,EE0X,out,28395,9536,turn,candidate,PYHG,in2,26838,14653,turn,"proposed shared decoder tap, ring NCC 0.9075, proposed EE0X via PYML, tentative west tap at (27353,13470)",internal proposal
 east/EE0_Y,EE0Y,out,28419,9628,turn,candidate,EM4A,in3,28415,15438,AOI gate via north to EE0Y on eastern member of adjacent pair,traced via polling-gen-feeds.csv,internal proposal
-east/EE0_Y,EE0Y,out,28419,9628,turn,candidate,SC4V,in1,28718,24125,turn,provisional/inferred via controller-feeds.csv,internal proposal
+east/EE0_Y,EE0Y,out,28419,9628,turn,candidate,SC4V,in3,28718,24125,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/EE0_Y,EE0Y,out,28419,9628,turn,candidate,SC4H,in1,28718,25130,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/EE0_Y,EE0Y,out,28419,9628,turn,candidate,PS3L,in1,26929,13555,turn,"turn NCC 0.8994, proposed from EE0Y",internal proposal
 east/EE0_Y,EE0Y,out,28419,9628,turn,candidate,PS4K,in1,26930,14352,turn,"turn NCC 0.9485, proposed from EE0Y",internal proposal
@@ -632,7 +632,7 @@ east/EE1_A_in1,EE1X,out,28483,11032,turn,candidate,PY4K,in3,26859,11436,turn,"pr
 east/EE1_A_in1,EE1X,out,28483,11032,turn,candidate,PYMK,in3,26858,13624,turn,"proposed decoder contact, ring NCC 0.9408, proposed EE1X via step at (28460,11004)",internal proposal
 east/EE1_A_in1,EE1X,out,28483,11032,turn,candidate,PY5Q,in3,26858,15547,turn,"proposed decoder contact, ring NCC 0.9294, proposed EE1X via step at (28460,11004)",internal proposal
 east/EE1_A_in3,EE1Y,out,28507,11127,turn,candidate,EE1A,in3,28506,10942,turn,candidate,internal proposal
-east/EE1_A_in3,EE1Y,out,28507,11127,turn,candidate,SD1V,in1,28741,19747,turn,inferred_across_obstruction via controller-feeds.csv,internal proposal
+east/EE1_A_in3,EE1Y,out,28507,11127,turn,candidate,SD1V,in3,28741,19747,turn,inferred_across_obstruction via controller-feeds.csv,internal proposal
 east/EE1_A_in3,EE1Y,out,28507,11127,turn,candidate,SD1H,in1,28737,20726,turn,inferred_across_obstruction via controller-feeds.csv,internal proposal
 east/EE1_A_in3,EE1Y,out,28507,11127,turn,candidate,PS3K,in1,26953,13440,turn,"turn NCC 0.8509, proposed from EE1Y via offset track",internal proposal
 east/EE1_A_in3,EE1Y,out,28507,11127,turn,candidate,PS4L,in1,26953,14451,turn,"turn NCC 0.9217, tentative short jog on etched scan, proposed from EE1Y via offset track",internal proposal
@@ -761,7 +761,7 @@ east/EM1R_upper_control,EM1R,lo,28183,11165,control landing,proposed block port,
 east/EM1_A,EM1A,out,28109,10850,bridge window,candidate,EM1N,in2,28109,10802,bridge window,candidate,internal proposal
 east/EM1_A_in1,EM1X,out,27707,11036,turn,candidate,EM1A,in1,27707,10883,turn,candidate,internal proposal
 east/EM1_A_in1,EM1X,out,27707,11036,turn,candidate,EM2B,in1,27709,11940,turn,candidate,internal proposal
-east/EM1_A_in1,EM1X,out,27707,11036,turn,candidate,PS3O,in3,26767,13191,turn,"turn NCC 0.9283, tentative shared gate stripe, proposed EM1X via PY5K.in2 at (27710,15719)",internal proposal
+east/EM1_A_in1,EM1X,out,27707,11036,turn,candidate,PS3O,in1,26767,13191,turn,"turn NCC 0.9283, tentative shared gate stripe, proposed EM1X via PY5K.in2 at (27710,15719)",internal proposal
 east/EM1_A_in1,EM1X,out,27707,11036,turn,candidate,PS4F,in2,26765,14109,turn,"turn NCC 0.8621, tentative shared gate stripe, proposed EM1X via PY5K.in2 at (27710,15719)",internal proposal
 east/EM1_A_in1,EM1X,out,27707,11036,turn,candidate,PYXK,in2,27708,14173,turn,"proposed decoder contact, ring NCC 0.907",internal proposal
 east/EM1_A_in1,EM1X,out,27707,11036,turn,candidate,PY5K,in2,27710,15719,turn,"proposed decoder contact, ring NCC 0.8849",internal proposal
@@ -1073,7 +1073,7 @@ east/JB21642_20662_out,JB21642_20662,out,21681,20676,Isolated transverse drain b
 east/JB22532_20802_out,JB22532_20802,out,22571,20816,Isolated transverse drain bar. No contact continuing beyond n end or p end,traced via controller-outputs.csv,,,22748,20816,physical stub,traced Isolated transverse drain bar. No contact continuing beyond n end or p end,physical stub
 east/JB22532_23743_out,JB22532_23743,out,22571,23757,Isolated transverse drain bar. No contact continuing beyond n end or p end,traced via controller-outputs.csv,,,22748,23757,physical stub,traced Isolated transverse drain bar. No contact continuing beyond n end or p end,physical stub
 east/JB23264_20761_out,JB23264_20761,out,23481,20778,inverter drain,traced via southern channel,01C2,d,24852,13481,turn,traced via polling-gen-feeds.csv,internal proposal
-east/JB23265_20538_out,JB23265_20538,out,23307,20542,"Local p-side folded return. Gate ends inside the rail at the facing wide inverter, no channel exit",provisional/inferred via controller-outputs.csv,JB23268_20398,in3,23338,20492,"Local p-side folded return. Gate ends inside the rail at the facing wide inverter, no channel exit",provisional/inferred via controller-feeds.csv,internal proposal
+east/JB23265_20538_out,JB23265_20538,out,23307,20542,"Local p-side folded return. Gate ends inside the rail at the facing wide inverter, no channel exit",provisional/inferred via controller-outputs.csv,JB23268_20398,in1,23338,20492,"Local p-side folded return. Gate ends inside the rail at the facing wide inverter, no channel exit",provisional/inferred via controller-feeds.csv,internal proposal
 east/JB23266_20334_out,JB23266_20334,out,23306,20332,"Local p-side folded return. Gate ends inside the rail at the facing wide inverter, no channel exit",provisional/inferred via controller-outputs.csv,PH2Q,in4,23340,20291,"Local p-side folded return. Gate ends inside the rail at the facing wide inverter, no channel exit",provisional/inferred via controller-feeds.csv,internal proposal
 east/JB23266_20604_out,JB23266_20604,out,23413,20623,center return between complementary banks,provisional/inferred from paired contacts and etched stripe,JB23265_20538,in1,23413,20602,center return between complementary banks,provisional/inferred from paired contacts and etched stripe,internal proposal
 east/JB23266_21542_out,JB23266_21542,out,23358,21527,paired drain contacts on inverter gate,provisional/inferred from paired contacts and etched stripe,JBPH5I,in1,23418,21527,paired drain contacts on inverter gate,provisional/inferred from paired contacts and etched stripe,internal proposal
@@ -1086,7 +1086,7 @@ east/JB23271_19756_out,JB23271_19756,out,23313,19760,"Local p-side folded return
 east/JB23271_19821_out,JB23271_19821,out,23420,19845,center return between complementary banks,provisional/inferred from paired contacts and etched stripe,JB23271_19756,in1,23420,19819,center return between complementary banks,provisional/inferred from paired contacts and etched stripe,internal proposal
 east/JB24121_19635_out,JB24121_19635,out,24163,19637,"Short west link between adjacent inverter and third NAND stripe, east of PH2 D",traced via controller-outputs.csv,JB24122_19505,in3,24190,19580,"Short west link between adjacent inverter and third NAND stripe, east of PH2 D",traced via controller-feeds.csv,internal proposal
 east/JB24121_19698_out,JB24121_19698,out,24271,19683,"Central contact below the inverter fingers, short neck to adjacent compound gate",traced via controller-outputs.csv,JB24121_19635,in1,24200,19673,"Central contact below the inverter fingers, short neck to adjacent compound gate",traced via controller-feeds.csv,internal proposal
-east/JB24122_19440_out,JB24122_19440,out,24163,19444,West-facing input under rail to isolated two-ring link below SW3,traced via controller-outputs.csv,JB24124_19276,in3,24194,19370,West-facing input under rail to isolated two-ring link below SW3,traced via controller-feeds.csv,internal proposal
+east/JB24122_19440_out,JB24122_19440,out,24163,19444,West-facing input under rail to isolated two-ring link below SW3,traced via controller-outputs.csv,JB24124_19276,in1,24194,19370,West-facing input under rail to isolated two-ring link below SW3,traced via controller-feeds.csv,internal proposal
 east/JB24122_19505_out,JB24122_19505,out,24270,19527,center return between complementary banks,provisional/inferred from paired contacts and etched stripe,JB24122_19440,in1,24270,19504,center return between complementary banks,provisional/inferred from paired contacts and etched stripe,internal proposal
 east/JB24123_19213_out,JB24123_19213,out,24163,19213,"Top stripe across channel, steps up at west drain of inverter",traced via controller-outputs.csv,JB23271_19210,in1,23356,19230,"Top stripe across channel, steps up at west drain of inverter",traced via controller-feeds.csv,internal proposal
 east/JB24124_19276_out,JB24124_19276,out,24271,19257,"Central contact below the inverter fingers, short neck to adjacent compound gate",traced via controller-outputs.csv,JB24123_19213,in1,24202,19247,"Central contact below the inverter fingers, short neck to adjacent compound gate",traced via controller-feeds.csv,internal proposal
@@ -2030,7 +2030,7 @@ east/MX_bank,MXB,out,26248,5423,turn,proposed upper receiver,MXR,in1,26293,5422,
 east/MX_enable1,MXK,out,25878,5377,turn,proposed upper receiver,MXN,in3,26479,5377,turn,proposed upper receiver,internal proposal
 east/MX_g,MXG,out,25993,5588,paired contact window,proposed upper receiver,MXV,in1,25993,5588,paired contact window,proposed upper receiver,internal proposal
 east/MX_j,MXJ,out,25839,5592,local bridge,tentative J crossing over K drain,MXK,in1,25839,5592,local bridge,tentative J crossing over K drain,internal proposal
-east/MX_j,MXJ,out,25839,5592,local bridge,tentative J crossing over K drain,MXG,in1,25917,5592,projected stripe,tentative J crossing over K drain,internal proposal
+east/MX_j,MXJ,out,25839,5592,local bridge,tentative J crossing over K drain,MXG,in3,25917,5592,projected stripe,tentative J crossing over K drain,internal proposal
 east/MX_local,MXL,out,26155,5584,local bridge,tentative L drain to B,MXB,in1,26193,5584,local bridge,tentative L drain to B,internal proposal
 east/MX_local2,MXI,out,25755,5423,turn,proposed upper receiver,MXL,in2,26107,5423,turn,proposed upper receiver,internal proposal
 east/MX_local3,MXV,out,26038,5399,turn,proposed upper receiver,MXL,in3,26076,5399,turn,proposed upper receiver,internal proposal
@@ -2204,7 +2204,7 @@ east/PH1_an,PH1A,out,24259,21254,central contact,"proposed AOI to inverter, ring
 east/PH1_bn,PH1U,out,24258,20897,central contact,"proposed contact with PH1B, ring NCC 0.8142",PH1B,in1,24258,20897,central contact,"proposed central contact with reflected PH1U, ring NCC 0.8142",internal proposal
 east/PH1_m,PHZI,out,24044,21709,turn,"tentative PH1_m across darkened line at x24042, ring NCC 0.9043",PH1A,in2,24042,21339,turn,"proposed tentative PHZI return via dark section at x24042, ring NCC 0.923",internal proposal
 east/PH1_m,PHZI,out,24044,21709,turn,"tentative PH1_m across darkened line at x24042, ring NCC 0.9043",JB23266_21542,in2,23350,21581,"East end at PH1_m lower bend, returned to PHZI",provisional/inferred via controller-feeds.csv,internal proposal
-east/PH1_product,PH1J,out,24941,21164,turn,"proposed east arm with offset on etched scan, ring NCC 0.9439",PH1A,in3,24942,21373,turn,"proposed from PH1J via jog, ring NCC 0.9378",internal proposal
+east/PH1_product,PH1J,out,24941,21164,turn,"proposed east arm with offset on etched scan, ring NCC 0.9439",PH1A,in1,24942,21373,turn,"proposed from PH1J via jog, ring NCC 0.9378",internal proposal
 east/PH1_qn,PH1Q,out,24252,21121,central contact,"proposed NAND4 to inverter, ring NCC 0.9386",PH1J,in1,24252,21121,central contact,"proposed NAND4 to inverter, ring NCC 0.9386",internal proposal
 east/PH1_term,PH1B,out,24065,20936,turn,"proposed to PH1Q, ring NCC 0.9304",PH1Q,in1,24065,21013,turn,"proposed from PH1B, ring NCC 0.9169",internal proposal
 east/PH2R_d,PH2I,out,24053,19581,turn,"proposed D via offset near x23963, ring NCC 0.9342",PH2R,d,23305,19021,C1 data landmark,"candidate D via eastern jog, exposed row 6880",internal proposal
@@ -2252,11 +2252,11 @@ east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PHFB,in1,25844,20529,turn,"turn NCC 0.9493, tentative PH1X through PSVA at (24712,22893), proposed PSY_d through (25841,22897), raw metal x9314",internal proposal
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PHHN,in3,25842,23754,turn,"candidate turn, ring NCC 0.9415, tentative PH1X through PSVA at (24712,22893)",internal proposal
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PHJA,in1,25848,24547,turn,"candidate turn, ring NCC 0.9257, proposed extension of PHHN.in3 across seam, tentative PH1X through PSVA at (24712,22893)",internal proposal
-east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PHJO,in3,25848,24833,turn,"candidate turn, ring NCC 0.9511, proposed extension of PHHN.in3 across seam, tentative PH1X through PSVA at (24712,22893)",internal proposal
+east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PHJO,in1,25848,24833,turn,"candidate turn, ring NCC 0.9511, proposed extension of PHHN.in3 across seam, tentative PH1X through PSVA at (24712,22893)",internal proposal
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PHKQ,in4,24721,25120,turn,"candidate turn, ring NCC 0.9623",internal proposal
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PHLQ,in2,24712,23807,turn,"candidate turn, ring NCC 0.9261",internal proposal
-east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PH4S,in1,24723,18588,turn,"turn NCC 0.9525, proposed PH1X branch",internal proposal
-east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PH4O,in3,25874,18997,turn,"turn NCC 0.9319, proposed PH1X branch",internal proposal
+east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PH4S,in3,24723,18588,turn,"turn NCC 0.9525, proposed PH1X branch",internal proposal
+east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PH4O,in1,25874,18997,turn,"turn NCC 0.9319, proposed PH1X branch",internal proposal
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PH2Q,in1,23976,20199,turn,"proposed tentative PH1X via PH1U third stripe and jog, ring NCC 0.9496",internal proposal
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PH1U,in3,24708,20783,turn,"proposed PH1X return, etched row 7524, ring NCC 0.8993",internal proposal
 east/PH4_en,PH1X,out,24719,19813,turn,"proposed north to PH4S and PH4O, ring NCC 0.9386",PSYB,in1,25840,23152,turn,"turn NCC 0.9156, proposed shared input, tentative PH1X through PSVA at (24712,22893)",internal proposal
@@ -2276,7 +2276,7 @@ east/PH4_end,PWCY,out,21135,18377,turn,"tentative channel jog via x22040, ring N
 east/PH4_et,PH4E,out,26181,19451,drain window,candidate local strap,PH4F,in1,26181,19451,central contact,candidate local strap,internal proposal
 east/PH4_m2,PYDI,out,26414,10298,turn,"proposed tap, ring NCC 0.9164, tentative channel transfer",PH4M,in2,25593,19689,turn,"turn NCC 0.9495, tentative channel from PYDI",internal proposal
 east/PH4_m3,PYWT,out,26084,15554,turn,"tentative via channel, layer transfer unresolved, ring NCC 0.9606",PYWI,in1,26083,15477,turn,"tentative via channel, layer transfer unresolved, ring NCC 0.9297",internal proposal
-east/PH4_m3,PYWT,out,26084,15554,turn,"tentative via channel, layer transfer unresolved, ring NCC 0.9606",PH4M,in3,25639,19720,turn,"turn NCC 0.9413, tentative channel from PYWT",internal proposal
+east/PH4_m3,PYWT,out,26084,15554,turn,"tentative via channel, layer transfer unresolved, ring NCC 0.9606",PH4M,in1,25639,19720,turn,"turn NCC 0.9413, tentative channel from PYWT",internal proposal
 east/PH4_mh,PH4H,out,26180,19527,drain window,candidate local strap,PH4E,in3,26180,19527,central contact,candidate local strap,internal proposal
 east/PH4_mn,PH4M,out,26182,19606,drain window,candidate local strap,PH4H,in1,26182,19606,central contact,candidate local strap,internal proposal
 east/PH4_n,PH4N,out,26185,18343,drain window,candidate local strap,PH4I,in1,26185,18343,central contact,candidate local strap,internal proposal
@@ -2290,8 +2290,8 @@ east/PH4_step,PHV3I,out,24019,21253,turn,"turn NCC 0.9107, candidate product sta
 east/PH4_step,PHV3I,out,24019,21253,turn,"turn NCC 0.9107, candidate product stage, proposed PH4_step via (24021,21988), uncertain jog at x24937",PH4T,in2,25386,18734,turn,"turn NCC 0.9302, offset under crossing, proposed PHV3I via (25377,21976), tentative",internal proposal
 east/PH4_tn,PH4T,out,26184,18751,drain window,candidate local strap,PH4J,in1,26184,18751,central contact,candidate local strap,internal proposal
 east/PH4_vn,PH4V,out,26181,19228,drain window,candidate local strap,PH4L,in1,26181,19228,central contact,candidate local strap,internal proposal
-east/PH4_vout,PH4L,out,25963,19186,turn,turn NCC 0.9349,PH4O,in1,25966,18935,turn,turn NCC 0.918,internal proposal
-east/PH4_zero,PH4U,out,25989,19044,turn,turn NCC 0.9094,PH4V,in1,25986,19279,turn,turn NCC 0.9588,internal proposal
+east/PH4_vout,PH4L,out,25963,19186,turn,turn NCC 0.9349,PH4O,in3,25966,18935,turn,turn NCC 0.918,internal proposal
+east/PH4_zero,PH4U,out,25989,19044,turn,turn NCC 0.9094,PH4V,in3,25986,19279,turn,turn NCC 0.9588,internal proposal
 east/PH5R_d,PH5I,out,24966,23358,turn,candidate turn NCC 0.9537,PH5R,d,24966,23590,turn,proposed block port,internal proposal
 east/PH5R_lower_control,PH5R,lower_control,25199,23676,control drain,traced internal feedback,PH5R,mn,25043,23946,Slave load returns under transfer pair,traced via controller-feeds.csv,internal proposal
 east/PH5R_lower_control,PH5R,lower_control,25199,23676,control drain,traced internal feedback,PH5R,mf,25109,23509,Master hold returns through offset neck,traced via controller-feeds.csv,internal proposal
@@ -2327,7 +2327,7 @@ east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to sha
 east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",PHET,in2,25865,22170,turn,"turn NCC 0.9416, tentative through arm between PHDJ and PHDN, candidate PH3X branch",internal proposal
 east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",PHHA,in1,25865,23854,turn,"candidate turn, ring NCC 0.9666",internal proposal
 east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",PHKA,in3,24807,24720,turn,"candidate turn, ring NCC 0.9307",internal proposal
-east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",PHCA,in3,24800,21185,turn,"turn NCC 0.9394, shared track, candidate PH3X branch",internal proposal
+east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",PHCA,in1,24800,21185,turn,"turn NCC 0.9394, shared track, candidate PH3X branch",internal proposal
 east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",PH4U,in1,25874,19067,turn,"turn NCC 0.9532, candidate PH3X branch",internal proposal
 east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",PH4E,in2,25871,19495,turn,"turn NCC 0.9494, candidate PH3X branch",internal proposal
 east/PHC_gate,PH3X,out,25863,21064,turn,"turn NCC 0.9579, proposed output to shared track",JB23271_19821,in1,23339,19832,Inner north bend to transverse arm below PH2 D and PH3X tap,provisional/inferred via controller-feeds.csv,internal proposal
@@ -2534,12 +2534,12 @@ east/PJ4_d,PJ4I,out,22485,23555,turn,"proposed register feedback, polarity provi
 east/PJ4_mux,JBPJ4U,out,22664,24068,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,JB22531_23942,in2,22661,24004,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,internal proposal
 east/PJ4_n,PJ4G,out,22678,23595,local bridge,"proposed register feedback, polarity provisional",PJ4I,in1,22678,23595,local bridge,"proposed register feedback, polarity provisional",internal proposal
 east/PJ4_phase,JB22531_24128,out,22661,24144,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",JBPJ4U,sel,22721,24068,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",internal proposal
-east/PJ4_q,PJ4R,hi,22821,22937,turn,"proposed register feedback, polarity provisional",PJ4G,in1,22824,23650,turn,"proposed register feedback, polarity provisional",internal proposal
+east/PJ4_q,PJ4R,hi,22821,22937,turn,"proposed register feedback, polarity provisional",PJ4G,in3,22824,23650,turn,"proposed register feedback, polarity provisional",internal proposal
 east/PJ4_q,PJ4R,hi,22821,22937,turn,"proposed register feedback, polarity provisional",JB22530_22756,in1,22821,22767,phase3a-routes,"traced fork, gate polarity inferred",internal proposal
-east/PJ4_qn,PJ4R,lo,22845,22844,turn,"proposed register feedback, polarity provisional",PK4G,in3,22855,25150,turn,"from PJ complement, polarity provisional",internal proposal
+east/PJ4_qn,PJ4R,lo,22845,22844,turn,"proposed register feedback, polarity provisional",PK4G,in1,22855,25150,turn,"from PJ complement, polarity provisional",internal proposal
 east/PJ4_qn,PJ4R,lo,22845,22844,turn,"proposed register feedback, polarity provisional",PHWQ,in4,22844,22643,turn,"proposed PJ complement via register output, polarity provisional",internal proposal
 east/PJ4_request,JB22531_23942,out,22656,23950,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,PJ4T,in1,22654,23920,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,internal proposal
-east/PJ4_set,PJ4S,out,22824,23852,turn,"proposed set buffer, internal join provisional",PJ4G,in3,22824,23712,turn,proposed third input from local set buffer,internal proposal
+east/PJ4_set,PJ4S,out,22824,23852,turn,"proposed set buffer, internal join provisional",PJ4G,in1,22824,23712,turn,proposed third input from local set buffer,internal proposal
 east/PJ4_set_n,PJ4T,out,22670,23894,local bridge,"proposed set buffer, internal join provisional",PJ4S,in1,22670,23811,local bridge,"proposed set buffer, internal join provisional",internal proposal
 east/PJ4_set_n,PJ4T,out,22670,23894,local bridge,"proposed set buffer, internal join provisional",JB22532_23743,in1,22611,23787,West leg of spare inverter on PJ set return beside S and T pair,provisional/inferred via controller-feeds.csv,internal proposal
 east/PJ4_set_n,PJ4T,out,22670,23894,local bridge,"proposed set buffer, internal join provisional",JBPJ4U,in1,22564,24089,lower tap folds onto southern diffusion bar,"traced, 50x metal / 20x metal / 20x etch",internal proposal
@@ -2548,12 +2548,12 @@ east/PJ5_d,PJ5I,out,22491,20621,turn,"proposed register feedback, polarity provi
 east/PJ5_mux,JBPJ5U,out,22663,21127,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,JB22530_21001,in2,22660,21063,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,internal proposal
 east/PJ5_n,PJ5G,out,22684,20660,local bridge,"proposed register feedback, polarity provisional",PJ5I,in1,22684,20660,local bridge,"proposed register feedback, polarity provisional",internal proposal
 east/PJ5_phase,JB22529_21187,out,22660,21203,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",JBPJ5U,sel,22720,21127,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",internal proposal
-east/PJ5_q,PJ5R,hi,22831,20004,turn,"proposed register feedback, polarity provisional",PJ5G,in1,22826,20708,turn,"proposed register feedback, polarity provisional",internal proposal
+east/PJ5_q,PJ5R,hi,22831,20004,turn,"proposed register feedback, polarity provisional",PJ5G,in3,22826,20708,turn,"proposed register feedback, polarity provisional",internal proposal
 east/PJ5_q,PJ5R,hi,22831,20004,turn,"proposed register feedback, polarity provisional",JB22541_19827,in1,22831,19836,phase3a-routes,"traced fork, gate polarity inferred",internal proposal
-east/PJ5_qn,PJ5R,lo,22854,19911,turn,"proposed register feedback, polarity provisional",PK5G,in3,22847,22200,turn,"from PJ complement, polarity provisional",internal proposal
+east/PJ5_qn,PJ5R,lo,22854,19911,turn,"proposed register feedback, polarity provisional",PK5G,in1,22847,22200,turn,"from PJ complement, polarity provisional",internal proposal
 east/PJ5_qn,PJ5R,lo,22854,19911,turn,"proposed register feedback, polarity provisional",PHWQ,in3,22845,22612,turn,"proposed PJ complement via PK input, polarity provisional",internal proposal
 east/PJ5_request,JB22530_21001,out,22655,21009,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,PJ5T,in1,22655,20978,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,internal proposal
-east/PJ5_set,PJ5S,out,22822,20907,turn,"proposed set buffer, internal join provisional",PJ5G,in3,22825,20770,turn,proposed third input from local set buffer,internal proposal
+east/PJ5_set,PJ5S,out,22822,20907,turn,"proposed set buffer, internal join provisional",PJ5G,in1,22825,20770,turn,proposed third input from local set buffer,internal proposal
 east/PJ5_set_n,PJ5T,out,22670,20951,local bridge,"proposed set buffer, internal join provisional",PJ5S,in1,22670,20872,local bridge,"proposed set buffer, internal join provisional",internal proposal
 east/PJ5_set_n,PJ5T,out,22670,20951,local bridge,"proposed set buffer, internal join provisional",JB22532_20802,in1,22611,20846,West leg of spare inverter on PJ set return beside S and T pair,provisional/inferred via controller-feeds.csv,internal proposal
 east/PJ5_set_n,PJ5T,out,22670,20951,local bridge,"proposed set buffer, internal join provisional",JBPJ5U,in1,22564,21148,lower tap folds onto southern diffusion bar,"traced, 50x metal / 20x metal / 20x etch",internal proposal
@@ -2562,12 +2562,12 @@ east/PJ6_d,PJ6I,out,21588,23556,turn,"proposed register feedback, polarity provi
 east/PJ6_mux,JBPJ6U,out,21766,24067,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,JBPJ6N,in2,21763,24003,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,internal proposal
 east/PJ6_n,PJ6G,out,21780,23595,local bridge,"proposed register feedback, polarity provisional",PJ6I,in1,21780,23595,local bridge,"proposed register feedback, polarity provisional",internal proposal
 east/PJ6_phase,JBPJ6I,out,21763,24143,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",JBPJ6U,sel,21823,24067,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",internal proposal
-east/PJ6_q,PJ6R,hi,21925,22935,turn,"proposed register feedback, polarity provisional with weak internal hi landmark",PJ6G,in1,21927,23649,turn,"proposed register feedback, polarity provisional",internal proposal
+east/PJ6_q,PJ6R,hi,21925,22935,turn,"proposed register feedback, polarity provisional with weak internal hi landmark",PJ6G,in3,21927,23649,turn,"proposed register feedback, polarity provisional",internal proposal
 east/PJ6_q,PJ6R,hi,21925,22935,turn,"proposed register feedback, polarity provisional with weak internal hi landmark",JB21632_22756,in1,21925,22766,phase3a-routes,"traced fork, gate polarity inferred",internal proposal
-east/PJ6_qn,PJ6R,lo,21948,22843,turn,"proposed register feedback, polarity provisional",PK6G,in3,21958,25149,turn,"from PJ complement, polarity provisional",internal proposal
+east/PJ6_qn,PJ6R,lo,21948,22843,turn,"proposed register feedback, polarity provisional",PK6G,in1,21958,25149,turn,"from PJ complement, polarity provisional",internal proposal
 east/PJ6_qn,PJ6R,lo,21948,22843,turn,"proposed register feedback, polarity provisional",PHWQ,in2,21948,22579,turn,"proposed PJ complement via register output, polarity provisional",internal proposal
 east/PJ6_request,JBPJ6N,out,21758,23949,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,PJ6T,in1,21756,23920,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,internal proposal
-east/PJ6_set,PJ6S,out,21927,23850,turn,"proposed set buffer, internal join provisional",PJ6G,in3,21927,23711,turn,proposed third input from local set buffer,internal proposal
+east/PJ6_set,PJ6S,out,21927,23850,turn,"proposed set buffer, internal join provisional",PJ6G,in1,21927,23711,turn,proposed third input from local set buffer,internal proposal
 east/PJ6_set_n,PJ6T,out,21772,23892,local bridge,"proposed set buffer, internal join provisional",PJ6S,in1,21772,23810,local bridge,"proposed set buffer, internal join provisional",internal proposal
 east/PJ6_set_n,PJ6T,out,21772,23892,local bridge,"proposed set buffer, internal join provisional",JB21634_23743,in1,21713,23787,West leg of spare inverter on PJ set return beside S and T pair,provisional/inferred via controller-feeds.csv,internal proposal
 east/PJ6_set_n,PJ6T,out,21772,23892,local bridge,"proposed set buffer, internal join provisional",JBPJ6U,in1,21666,24093,lower tap folds onto southern diffusion bar,"traced, 50x metal / 20x metal / 20x etch",internal proposal
@@ -2576,12 +2576,12 @@ east/PJ7_d,PJ7I,out,21597,20477,turn,"proposed register feedback, polarity provi
 east/PJ7_mux,JBPJ7U,out,21765,20980,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,JB21634_20854,in2,21762,20916,middle common diffusion to NAND second stripe,provisional/inferred from paired contacts and etched stripe,internal proposal
 east/PJ7_n,PJ7G,out,21786,20513,local bridge,"proposed register feedback, polarity provisional",PJ7I,in1,21786,20513,local bridge,"proposed register feedback, polarity provisional",internal proposal
 east/PJ7_phase,JB21632_21040,out,21762,21056,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",JBPJ7U,sel,21822,20980,return from inverter to upper n and lower p,"provisional/inferred, complementary gate order conditional",internal proposal
-east/PJ7_q,PJ7R,hi,21937,19860,turn,"proposed register feedback, polarity provisional",PJ7G,in1,21933,20568,turn,"proposed register feedback, polarity provisional",internal proposal
+east/PJ7_q,PJ7R,hi,21937,19860,turn,"proposed register feedback, polarity provisional",PJ7G,in3,21933,20568,turn,"proposed register feedback, polarity provisional",internal proposal
 east/PJ7_q,PJ7R,hi,21937,19860,turn,"proposed register feedback, polarity provisional",JB21644_19681,in1,21937,19693,phase3a-routes,"traced fork, gate polarity inferred",internal proposal
-east/PJ7_qn,PJ7R,lo,21960,19767,turn,"proposed register feedback, polarity provisional",PK7G,in3,21954,22055,turn,"from PJ complement, polarity provisional",internal proposal
+east/PJ7_qn,PJ7R,lo,21960,19767,turn,"proposed register feedback, polarity provisional",PK7G,in1,21954,22055,turn,"from PJ complement, polarity provisional",internal proposal
 east/PJ7_qn,PJ7R,lo,21960,19767,turn,"proposed register feedback, polarity provisional",PHWQ,in1,21949,22532,turn,"proposed PJ complement via PK input, polarity provisional",internal proposal
 east/PJ7_request,JB21634_20854,out,21757,20862,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,PJ7T,in1,21759,20832,"NAND center drain to T gate, returns via set_n",provisional/inferred from paired contacts and etched stripe,internal proposal
-east/PJ7_set,PJ7S,out,21933,20769,turn,"proposed set buffer, internal join provisional, scan seam",PJ7G,in3,21933,20629,turn,proposed third input from local set buffer,internal proposal
+east/PJ7_set,PJ7S,out,21933,20769,turn,"proposed set buffer, internal join provisional, scan seam",PJ7G,in1,21933,20629,turn,proposed third input from local set buffer,internal proposal
 east/PJ7_set_n,PJ7T,out,21781,20808,local bridge,"proposed set buffer, internal join provisional, scan seam",PJ7S,in1,21781,20730,local bridge,"proposed set buffer, internal join provisional, scan seam",internal proposal
 east/PJ7_set_n,PJ7T,out,21781,20808,local bridge,"proposed set buffer, internal join provisional, scan seam",JB21642_20662,in1,21721,20706,West leg of spare inverter on PJ set return beside S and T pair,provisional/inferred via controller-feeds.csv,internal proposal
 east/PJ7_set_n,PJ7T,out,21781,20808,local bridge,"proposed set buffer, internal join provisional, scan seam",JBPJ7U,in1,21671,21001,lower tap folds onto southern diffusion bar,"traced, 50x metal / 20x metal / 20x etch",internal proposal
@@ -2595,28 +2595,28 @@ east/PK4_d,PK4I,out,22493,24994,turn,"proposed second feedback row, polarity pro
 east/PK4_d,PK4I,out,22493,24994,turn,"proposed second feedback row, polarity provisional",PHWE,in1,22251,22610,turn,"proposed south to PK4R D west branch, gap to north",internal proposal
 east/PK4_n,PK4G,out,22686,25034,local bridge,"proposed second feedback row, polarity provisional",PK4I,in1,22686,25034,local bridge,"proposed second feedback row, polarity provisional",internal proposal
 east/PK4_pulse,PB4Y,out,25457,13712,turn,"proposed driver via two rail crossings, contact NCC 0.946",PK4G,in2,22377,25117,turn,possible PB4Y input via two rail crossings,internal proposal
-east/PK4_q,PK4R,hi,22824,24368,turn,"proposed second feedback row, polarity provisional",PK4G,in1,22833,25088,turn,"proposed second feedback row, polarity provisional",internal proposal
+east/PK4_q,PK4R,hi,22824,24368,turn,"proposed second feedback row, polarity provisional",PK4G,in3,22833,25088,turn,"proposed second feedback row, polarity provisional",internal proposal
 east/PK4_q,PK4R,hi,22824,24368,turn,"proposed second feedback row, polarity provisional",JBPJ4U,in2,22745,24051,"north bar exits east, source unidentified",traced via controller-feeds.csv,internal proposal
 east/PK4_qn,PK4R,lo,22571,24269,Isolated transverse drain bar. No contact continuing beyond n end or p end,traced via controller-outputs.csv,,,22748,24269,physical stub,traced Isolated transverse drain bar. No contact continuing beyond n end or p end,physical stub
 east/PK5_d,PK5I,out,22489,22047,turn,"proposed D output, additional branch to PHWN",PK5R,d,22488,21845,turn,"proposed second feedback row, polarity provisional",internal proposal
 east/PK5_d,PK5I,out,22489,22047,turn,"proposed D output, additional branch to PHWN",PHWN,in1,22204,22478,turn,proposed from PK5I via two steps,internal proposal
 east/PK5_n,PK5G,out,22682,22085,local bridge,"proposed second feedback row, polarity provisional",PK5I,in1,22682,22085,local bridge,"proposed second feedback row, polarity provisional",internal proposal
 east/PK5_pulse,PB5Y,out,25434,13141,turn,"proposed driver via two rail crossings, contact NCC 0.9552",PK5G,in2,22349,22171,turn,possible PB5Y input via two rail crossings,internal proposal
-east/PK5_q,PK5R,hi,22822,21426,turn,"proposed second feedback row, polarity provisional",PK5G,in1,22824,22138,turn,"proposed second feedback row, polarity provisional",internal proposal
+east/PK5_q,PK5R,hi,22822,21426,turn,"proposed second feedback row, polarity provisional",PK5G,in3,22824,22138,turn,"proposed second feedback row, polarity provisional",internal proposal
 east/PK5_q,PK5R,hi,22822,21426,turn,"proposed second feedback row, polarity provisional",JBPJ5U,in2,22744,21110,"north bar exits east, source unidentified",traced via controller-feeds.csv,internal proposal
 east/PK5_qn,PK5R,lo,22572,21331,Isolated transverse drain bar. No contact continuing beyond n end or p end,traced via controller-outputs.csv,,,22749,21331,physical stub,traced Isolated transverse drain bar. No contact continuing beyond n end or p end,physical stub
 east/PK6_d,PK6I,out,21592,24988,turn,"proposed second feedback row, polarity provisional",PK6R,d,21591,24790,turn,"proposed D turn, tentative adjacent contact to PHWN",internal proposal
 east/PK6_d,PK6I,out,21592,24988,turn,"proposed second feedback row, polarity provisional",PHWN,in2,21563,22525,turn,"proposed south to PK6R D via adjacent turns, gap above to X",internal proposal
 east/PK6_n,PK6G,out,21788,25033,local bridge,"proposed second feedback row, polarity provisional",PK6I,in1,21788,25033,local bridge,"proposed second feedback row, polarity provisional",internal proposal
 east/PK6_pulse,PB6Y,out,25481,11650,turn,"proposed driver via two rail crossings, contact NCC 0.9574",PK6G,in2,22330,25118,turn,possible PB6Y input via two rail crossings,internal proposal
-east/PK6_q,PK6R,hi,21929,24367,turn,"proposed second feedback row, polarity provisional",PK6G,in1,21935,25087,turn,"proposed second feedback row, polarity provisional",internal proposal
+east/PK6_q,PK6R,hi,21929,24367,turn,"proposed second feedback row, polarity provisional",PK6G,in3,21935,25087,turn,"proposed second feedback row, polarity provisional",internal proposal
 east/PK6_q,PK6R,hi,21929,24367,turn,"proposed second feedback row, polarity provisional",JBPJ6U,in2,21847,24050,"north bar exits east, source unidentified",traced via controller-feeds.csv,internal proposal
 east/PK6_qn,PK6R,lo,21673,24271,Isolated transverse drain bar. No contact continuing beyond n end or p end,traced via controller-outputs.csv,,,21850,24271,physical stub,traced Isolated transverse drain bar. No contact continuing beyond n end or p end,physical stub
 east/PK7_d,PK7I,out,21591,21898,turn,"proposed D output, additional branch to PHWN",PK7R,d,21591,21697,turn,"proposed second feedback row, polarity provisional",internal proposal
 east/PK7_d,PK7I,out,21591,21898,turn,"proposed D output, additional branch to PHWN",PHWN,in3,21972,22556,turn,proposed from PK7I east drain,internal proposal
 east/PK7_n,PK7G,out,21783,21938,local bridge,"proposed second feedback row, polarity provisional",PK7I,in1,21783,21938,local bridge,"proposed second feedback row, polarity provisional",internal proposal
 east/PK7_pulse,PB7Y,out,25503,10430,turn,"proposed driver via two rail crossings, contact NCC 0.9644",PK7G,in2,22303,22009,turn,possible PB7Y input via two rail crossings,internal proposal
-east/PK7_q,PK7R,hi,21927,21280,turn,"proposed second feedback row, polarity provisional",PK7G,in1,21930,21993,turn,"proposed second feedback row, polarity provisional",internal proposal
+east/PK7_q,PK7R,hi,21927,21280,turn,"proposed second feedback row, polarity provisional",PK7G,in3,21930,21993,turn,"proposed second feedback row, polarity provisional",internal proposal
 east/PK7_q,PK7R,hi,21927,21280,turn,"proposed second feedback row, polarity provisional",JBPJ7U,in2,21846,20963,"north bar exits east, source unidentified",traced via controller-feeds.csv,internal proposal
 east/PK7_qn,PK7R,lo,21673,21183,Isolated transverse drain bar. No contact continuing beyond n end or p end,traced via controller-outputs.csv,,,21850,21183,physical stub,traced Isolated transverse drain bar. No contact continuing beyond n end or p end,physical stub
 east/PK_clock,PWTL,out,22442,22257,turn,"proposed timing branch, ring NCC 0.9431, proposed local buffer PWTL",PK4R,clock,22446,24948,turn,"proposed second feedback row, polarity provisional, proposed local buffer PWTL",internal proposal
@@ -2764,7 +2764,7 @@ east/PS3_n,PS3F,out,26627,12874,turn,turn NCC 0.9481,PHRN,in2,25569,19820,turn,"
 east/PS3_n,PS3F,out,26627,12874,turn,turn NCC 0.9481,PHKQ,in1,25571,25027,turn,"candidate turn, ring NCC 0.9452, north to channel, proposed PS3F via (25578,16993), tentative channel exit",internal proposal
 east/PS3_n,PS3F,out,26627,12874,turn,turn NCC 0.9481,JB24121_19698,in1,24190,19713,PS3 return above gap to PHTI. West arm under PH4S to NOR gate,provisional/inferred via controller-feeds.csv,internal proposal
 east/PS3_o,PS3O,out,26271,13075,local bridge,candidate local strap,PS3B,in1,26271,13075,local bridge,candidate local strap,internal proposal
-east/PS3_v,PS3V,out,26086,13254,turn,turn NCC 0.9207,PS3O,in1,26085,13129,turn,turn NCC 0.9548,internal proposal
+east/PS3_v,PS3V,out,26086,13254,turn,turn NCC 0.9207,PS3O,in3,26085,13129,turn,turn NCC 0.9548,internal proposal
 east/PS4_f,PS4F,out,26084,14056,turn,turn NCC 0.9024,PS4H,in1,26084,13832,turn,turn NCC 0.9355,internal proposal
 east/PS4_g,PS4G,out,26262,14030,local bridge,candidate local strap,PS4H,in2,26262,13887,local bridge,candidate local strap,internal proposal
 east/PS4_h,PS4H,out,26270,13794,local bridge,candidate local strap,PS4B,in1,26270,13794,local bridge,candidate local strap,internal proposal
@@ -2782,17 +2782,17 @@ east/PSQ_bottom,PSQL,out,26085,15291,turn,turn NCC 0.9186,PSQB,in2,26088,15031,t
 east/PSQ_first,PSQI,out,26722,14705,turn,"turn NCC 0.9132, tentative to PSWN via east step",PYWU,in1,26722,14598,turn,"proposed tap, ring NCC 0.9309",internal proposal
 east/PSQ_first,PSQI,out,26722,14705,turn,"turn NCC 0.9132, tentative to PSWN via east step",PSWN,in1,23862,24139,turn,"turn NCC 0.8966, tentative through shifted channel track",internal proposal
 east/PSQ_second,PSQJ,out,26815,14908,turn,"turn NCC 0.9139, proposed to PSXA and PSYA",PYWV,in1,26815,14629,turn,"proposed tap, ring NCC 0.9287",internal proposal
-east/PSQ_second,PSQJ,out,26815,14908,turn,"turn NCC 0.9139, proposed to PSXA and PSYA",PHGA,in3,26099,22882,gate stripe,provisional/inferred via controller-feeds.csv,internal proposal
+east/PSQ_second,PSQJ,out,26815,14908,turn,"turn NCC 0.9139, proposed to PSXA and PSYA",PHGA,in1,26099,22882,gate stripe,provisional/inferred via controller-feeds.csv,internal proposal
 east/PSQ_second,PSQJ,out,26815,14908,turn,"turn NCC 0.9139, proposed to PSXA and PSYA",PHKN,in2,25755,24787,turn,"candidate turn, ring NCC 0.9441, proposed PSYA branch across PH5",internal proposal
 east/PSQ_second,PSQJ,out,26815,14908,turn,"turn NCC 0.9139, proposed to PSXA and PSYA",PSXA,in4,25751,20731,turn,"turn NCC 0.9323, proposed channel branch",internal proposal
 east/PSQ_second,PSQJ,out,26815,14908,turn,"turn NCC 0.9139, proposed to PSXA and PSYA",PSYA,in1,25748,22943,turn,"turn NCC 0.9413, proposed channel branch",internal proposal
 east/PSQ_top,PSQT,out,26886,15125,turn,"turn NCC 0.8526, tentative offset arm through B.in1",PSQA,in2,26087,14830,turn,"turn NCC 0.9122, tentative offset arm through B.in1",internal proposal
-east/PSQ_top,PSQT,out,26886,15125,turn,"turn NCC 0.8526, tentative offset arm through B.in1",PSQB,in1,26087,15001,turn,"turn NCC 0.92, tentative offset arm through B.in1",internal proposal
+east/PSQ_top,PSQT,out,26886,15125,turn,"turn NCC 0.8526, tentative offset arm through B.in1",PSQB,in3,26087,15001,turn,"turn NCC 0.92, tentative offset arm through B.in1",internal proposal
 east/PSR_j,PSRJ,out,27469,12845,local bridge,candidate local strap,PSRV,in1,27469,12845,local bridge,candidate local strap,internal proposal
 east/PSR_k,PSRK,out,27461,12610,local bridge,candidate local strap,PSRJ,in1,27461,12752,local bridge,candidate local strap,internal proposal
 east/PSR_l,PSRL,out,27283,12581,turn,turn NCC 0.9629,PSRJ,in2,27284,12805,turn,turn NCC 0.9452,internal proposal
 east/PSR_zero,PSRV,out,27021,12882,turn,"turn NCC 0.9571, proposed feed to PSQA.in1",PYNT,in1,27363,12889,local bridge,"tentative central strap, tentative facing NAND pin assignment",internal proposal
-east/PSR_zero,PSRV,out,27021,12882,turn,"turn NCC 0.9571, proposed feed to PSQA.in1",PSQA,in1,27020,14798,turn,turn NCC 0.9337,internal proposal
+east/PSR_zero,PSRV,out,27021,12882,turn,"turn NCC 0.9571, proposed feed to PSQA.in1",PSQA,in3,27020,14798,turn,turn NCC 0.9337,internal proposal
 east/PST_an,PSTA,out,25162,20102,local bridge,candidate drain to inverter strap,PSTJ,in1,25162,20102,local bridge,candidate drain to inverter strap,internal proposal
 east/PST_b,PYWU,out,26699,14567,turn,"tentative via channel, layer transfer unresolved, ring NCC 0.9396",SW6,in2,23987,18920,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/PST_b,PYWU,out,26699,14567,turn,"tentative via channel, layer transfer unresolved, ring NCC 0.9396",PHHD,in1,25772,23537,turn,"candidate turn, ring NCC 0.9367, tentative channel from PYWU, proposed PSTN.in3 via x25772, raw metal x9289",internal proposal
@@ -2813,7 +2813,7 @@ east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,02G22,in3,
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,02G37,in2,23977,13419,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,02G47,in2,23979,14224,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,02G61,in1,23977,15396,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
-east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,SB1V,in1,27273,19748,turn,traced_through_stain via controller-feeds.csv,internal proposal
+east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,SB1V,in3,27273,19748,turn,traced_through_stain via controller-feeds.csv,internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,SB1H,in1,27270,20727,turn,traced_through_stain via controller-feeds.csv,internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,WM5M,in2,15096,14762,turn,"traced_through_stain, from PH5Y.out",internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,PX7Z,in3,25063,9813,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
@@ -2829,7 +2829,7 @@ east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,PH4U,in2,2
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,PH1U,in6,24916,20860,turn,"proposed PH5Y on PSW branch, ring NCC 0.9134",internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,PSWN,in2,24923,24171,turn,"turn NCC 0.9411, proposed PH5 output branch",internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,JB23271_19210,in2,23356,19261,PH5Y return by pitch through metal stain on east side of PST,traced_through_stain via controller-feeds.csv,internal proposal
-east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,JB23268_19980,in1,23338,20012,PH5Y return by pitch through metal stain on east side of PST,traced_through_stain via controller-feeds.csv,internal proposal
+east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,JB23268_19980,in3,23338,20012,PH5Y return by pitch through metal stain on east side of PST,traced_through_stain via controller-feeds.csv,internal proposal
 east/PSW_b,PH5Y,out,24923,24171,turn,proposed reflected output buffer,JB23264_20761,in1,23343,20799,Stripe steps down to lowest PH1U arm below PH1 bypass,provisional/inferred via controller-feeds.csv,internal proposal
 east/PSW_c,PSTX,out,24858,19550,turn,"turn NCC 0.9653, proposed PSTX branch",01F4,in2,25133,15676,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/PSW_c,PSTX,out,24858,19550,turn,"turn NCC 0.9653, proposed PSTX branch",02G01,in2,24045,10281,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
@@ -2868,7 +2868,7 @@ east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PHGD,in1,2
 east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PHHT,in2,24896,23382,turn,"candidate turn, ring NCC 0.9511, tentative PH5X branch above PH5 clock",internal proposal
 east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PHKA,in1,24899,24659,turn,"candidate turn, ring NCC 0.9483",internal proposal
 east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PHLN,in2,24897,23645,turn,"candidate turn, ring NCC 0.9612",internal proposal
-east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PH4S,in3,24907,18650,turn,traced_through_stain via controller-feeds.csv,internal proposal
+east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PH4S,in1,24907,18650,turn,traced_through_stain via controller-feeds.csv,internal proposal
 east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PH2T,in2,24007,19496,turn,traced_through_stain via controller-feeds.csv,internal proposal
 east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PSWT,in3,24903,24446,turn,"turn NCC 0.9511, proposed PH5 output branch",internal proposal
 east/PSW_g,PH5X,out,24900,24264,turn,proposed reflected output buffer,PSVA,in1,24897,22831,turn,traced via controller-feeds.csv,internal proposal
@@ -2893,7 +2893,7 @@ east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical betwee
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PHBN,in2,25816,20817,turn,"proposed shared tap, ring NCC 0.9383, tentative PH2X through PSTN at (24765,19804)",internal proposal
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PWTN,in1,25224,13806,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PHDU,in8,24756,21695,turn,"turn NCC 0.9511, shared track, tentative tap, proposed PH2X via SX2 and PSXA",internal proposal
-east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PHDO,in3,24758,22546,turn,"turn NCC 0.9509, shared track, tentative tap, proposed PH2X via SX2 and PSXA",internal proposal
+east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PHDO,in1,24758,22546,turn,"turn NCC 0.9509, shared track, tentative tap, proposed PH2X via SX2 and PSXA",internal proposal
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PHDM,in1,24758,22615,turn,"turn NCC 0.9694, shared track, tentative tap, proposed PH2X via SX2 and PSXA",internal proposal
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PHGN,in2,25818,22433,turn,"candidate turn, ring NCC 0.9433, tentative PH2X through PSTN at (24765,19804)",internal proposal
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PHHA,in3,25818,23916,turn,"candidate turn, ring NCC 0.964, tentative PH2X through PSTN at (24765,19804)",internal proposal
@@ -2904,7 +2904,7 @@ east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical betwee
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PSWN,in4,24762,24233,turn,"turn NCC 0.956, proposed PH2X via long track across seam",internal proposal
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",PSXA,in1,24758,20632,turn,"turn NCC 0.9456, proposed PH2X via long track across seam",internal proposal
 east/PSX_a,PH2X,out,24772,18343,turn,"proposed SX2.in1 via short vertical between close turns, ring NCC 0.9545",JB23266_20604,in2,23334,20647,Inner elbow to PH2X upright at PSX first input,provisional/inferred via controller-feeds.csv,internal proposal
-east/PSX_g,PSXJ,out,24965,20970,turn,"turn NCC 0.9445, proposed PHCA input",PHCA,in1,24965,21125,turn,"turn NCC 0.9687, proposed local return",internal proposal
+east/PSX_g,PSXJ,out,24965,20970,turn,"turn NCC 0.9445, proposed PHCA input",PHCA,in3,24965,21125,turn,"turn NCC 0.9687, proposed local return",internal proposal
 east/PSX_gn,PSXN,out,25157,20932,local bridge,candidate drain to inverter strap,PSXJ,in1,25157,20932,local bridge,candidate drain to inverter strap,internal proposal
 east/PSX_n,PSXA,out,25160,20765,local bridge,candidate drain to inverter strap,PSXI,in1,25160,20765,local bridge,candidate drain to inverter strap,internal proposal
 east/PSX_out,PSXI,out,24961,20814,turn,"turn NCC 0.959, proposed local link",PSXN,in2,24965,20908,turn,"turn NCC 0.9024, proposed local link, weak 20x arm",internal proposal
@@ -2928,7 +2928,7 @@ east/PU1_enable1,PU1K,out,18767,10202,turn,"proposed inverter contact, ring NCC 
 east/PU1_enable1,PU1K,out,18767,10202,turn,"proposed inverter contact, ring NCC 0.9487",PU3N,in3,18766,11792,turn,proposed group terminal,internal proposal
 east/PU1_g,PU1G,out,18980,10317,paired contact window,"proposed internal bridge, contact centers [(18953, 10325, 0.8533), (19007, 10323, 0.9153)]",PU1V,in1,18980,10317,paired contact window,"proposed internal bridge, contact centers [(18953, 10325, 0.8533), (19007, 10323, 0.9153)]",internal proposal
 east/PU1_j,PU1J,out,18985,10163,local bridge,"proposed inverter contact, ring NCC 0.946",PU1K,in1,18985,10163,local bridge,"proposed inverter contact, ring NCC 0.946",internal proposal
-east/PU1_j,PU1J,out,18985,10163,local bridge,"proposed inverter contact, ring NCC 0.946",PU1G,in1,18985,10241,projected stripe,"tentative J branch across K drain, fixed etched column",internal proposal
+east/PU1_j,PU1J,out,18985,10163,local bridge,"proposed inverter contact, ring NCC 0.946",PU1G,in3,18985,10241,projected stripe,"tentative J branch across K drain, fixed etched column",internal proposal
 east/PU1_local,PU1L,out,18975,10479,drain strap,"proposed to B, internal drain return uncertain",PU1B,in1,18977,10517,local bridge,proposed adjacent L output,internal proposal
 east/PU1_local2,PU1I,out,18814,10078,turn,"proposed inverter contact, ring NCC 0.9618",PU1L,in2,18814,10432,turn,"proposed local input, ring NCC 0.9516",internal proposal
 east/PU1_local2,PU1I,out,18814,10078,turn,"proposed inverter contact, ring NCC 0.9618",PU2L,in2,18814,10928,turn,"proposed local input, ring NCC 0.9243",internal proposal
@@ -3158,8 +3158,8 @@ east/PV_bus_d,,,12029,5864,SM5 core contact,"traced, shared control stripe, nort
 east/PV_bus_d,,,12029,5864,SM5 core contact,"traced, shared control stripe, north to MX and PN network. North branch to paired SM5 contacts, separate from the short RCK spurs",PV1G,in1,18181,11012,turn,"proposed receiver control, ring NCC 0.9481, from SM5 core contact at (12029,5864)",SM5 tap
 east/PV_bus_d,,,12029,5864,SM5 core contact,"traced, shared control stripe, north to MX and PN network. North branch to paired SM5 contacts, separate from the short RCK spurs",PU4G,in1,18170,14111,turn,"proposed receiver control, ring NCC 0.9158, from SM5 core contact at (12029,5864)",SM5 tap
 east/PV_bus_d,,,12029,5864,SM5 core contact,"traced, shared control stripe, north to MX and PN network. North branch to paired SM5 contacts, separate from the short RCK spurs",PU8G,in1,18173,15821,turn,"proposed receiver control, ring NCC 0.8883, from SM5 core contact at (12029,5864)",SM5 tap
-east/PV_bus_d,,,12029,5864,SM5 core contact,"traced, shared control stripe, north to MX and PN network. North branch to paired SM5 contacts, separate from the short RCK spurs",PU1G,in3,18180,10301,turn,"proposed receiver control, ring NCC 0.9351, from SM5 core contact at (12029,5864)",SM5 tap
-east/PV_bus_d,,,12029,5864,core terminal,traced Shared polling control. Follow the north fork to its western tee and the processor contact in polling-feeds.,MXG,in3,25975,4981,turn,traced via cic-feeds.csv,SM5 tap
+east/PV_bus_d,,,12029,5864,SM5 core contact,"traced, shared control stripe, north to MX and PN network. North branch to paired SM5 contacts, separate from the short RCK spurs",PU1G,in1,18180,10301,turn,"proposed receiver control, ring NCC 0.9351, from SM5 core contact at (12029,5864)",SM5 tap
+east/PV_bus_d,,,12029,5864,core terminal,traced Shared polling control. Follow the north fork to its western tee and the processor contact in polling-feeds.,MXG,in1,25975,4981,turn,traced via cic-feeds.csv,SM5 tap
 east/PV_bus_d,,,12029,5864,SM5 core contact,"traced, shared control stripe, north to MX and PN network. North branch to paired SM5 contacts, separate from the short RCK spurs",JBPV2G,in1,18181,11637,PV d2 east approach at G,"traced, 50x metal / 20x metal / 20x etch, from SM5 core contact at (12029,5864)",SM5 tap
 east/PV_bus_d,,,12029,5864,SM5 PV_bus_d,provisional/inferred Long approach to the same contact as the polling control. Through the north fan on its own stripe. Buried connection inferred.,S4N5323,in2,5355,6341,projected gate stripe / north bank,provisional/inferred via polling contact,SM5 tap
 east/PV_bus_d,,,12029,5864,core terminal,traced Shared polling control. Follow the north fork to its western tee and the processor contact in polling-feeds.,NE28278_7395,in1,28310,7465,"d on first G gate via innermost vertical descent, no turn on y7333",traced via cic-feeds.csv,SM5 tap
@@ -3324,7 +3324,7 @@ east/PY4_l,PY4L,out,26076,11597,turn,"proposed decoder contact, ring NCC 0.9508"
 east/PY4_local,PY4V,out,26077,11187,turn,"proposed decoder contact, ring NCC 0.9464",PY4F,in1,26073,11056,turn,"turn NCC 0.9222, proposed return from PY4V",internal proposal
 east/PY4_n,PY4N,out,26483,10964,turn,"turn NCC 0.9139, additional south branch",PZ6L,in4,25620,11775,turn,"turn NCC 0.9144, proposed channel route from PY4N",internal proposal
 east/PY4_n,PY4N,out,26483,10964,turn,"turn NCC 0.9139, additional south branch",PY4I,in1,26484,10848,turn,turn NCC 0.9324,internal proposal
-east/PY4_n,PY4N,out,26483,10964,turn,"turn NCC 0.9139, additional south branch",PHJO,in1,25685,24756,turn,provisional/inferred via controller-feeds.csv,internal proposal
+east/PY4_n,PY4N,out,26483,10964,turn,"turn NCC 0.9139, additional south branch",PHJO,in3,25685,24756,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/PY5_c,PY5C,out,27352,16257,crossbar west contact,traced via polling-gen-outputs.csv,,,27027,16414,physical stub,Buried tip west of the first paired crossing. Etch terminates at the lip without a paired contact. PS4_sel stops above and the EW1_X metal passes beside it.,physical stub
 east/PY5_d,PY5D,out,27352,16373,crossbar west contact,traced via polling-gen-outputs.csv,,,27537,16373,physical stub,"Closed drain bar. Both outer rings stop inside rail edges, no lateral beyond either rail or vertical tap to adjacent row",physical stub
 east/PY5_f,PY5F,out,27469,15394,local bridge,tentative local strap,PY5V,in1,27469,15394,local bridge,tentative local strap,internal proposal
@@ -3355,7 +3355,7 @@ east/PYH_n,PYHN,out,27461,14852,local bridge,tentative local strap,PYHV,in1,2746
 east/PYH_t,PYHT,out,26885,14776,turn,"proposed shared decoder tap, ring NCC 0.9333",PYHD,in1,26885,15008,turn,"proposed shared decoder tap, ring NCC 0.8777",internal proposal
 east/PYH_v,PYHV,out,27538,14813,projected arm,"tentative return via etched bend, no via at crossing",PYHI,in1,28011,15255,turn,"tentative return via etched bend, no via at crossing, ring NCC 0.951",internal proposal
 east/PYH_v,PYHV,out,27538,14813,projected arm,"tentative return via etched bend, no via at crossing",PHBZ,in1,25538,20963,turn,provisional/inferred via controller-feeds.csv,internal proposal
-east/PYH_v,PYHV,out,27538,14813,projected arm,"tentative return via etched bend, no via at crossing",PHDO,in1,25540,22486,turn,provisional/inferred via controller-feeds.csv,internal proposal
+east/PYH_v,PYHV,out,27538,14813,projected arm,"tentative return via etched bend, no via at crossing",PHDO,in3,25540,22486,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/PYH_v,PYHV,out,27538,14813,projected arm,"tentative return via etched bend, no via at crossing",PH4S,in2,25549,18618,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/PYM_j,PYMJ,out,27468,13763,local bridge,tentative central strap,PYMV,in1,27468,13763,local bridge,tentative central strap,internal proposal
 east/PYM_k,PYMK,out,27460,13528,local bridge,tentative central strap,PYMJ,in1,27460,13669,local bridge,tentative central strap,internal proposal
@@ -3706,11 +3706,11 @@ east/RCK_c1,,,11937,8066,SM5 contact,"provisional/inferred Short upper turn to t
 east/RCK_c2,,,11056,8335,SM5 contact,provisional/inferred Offset around the west gate at x11360. Lower-layer arm ends at the far west collar.,RCKCN,in2,11360,8374,turn,"proposed stripe to C decoder, open beyond bend",SM5 tap
 east/RCK_c3,,,12125,8635,SM5 contact,"provisional/inferred Separate south leg beside the C return, then east under the next pair.",RCKCN,in3,12022,8404,turn,"proposed stripe to C decoder, open beyond bend",SM5 tap
 east/RCK_cn,RCKCN,out,11725,8429,local bridge,"ring at y8430, candidate mirrored NOR3 or opposite supply NAND3",RCKCA,in1,11725,8429,local bridge,candidate output inverter from paired stripes,internal proposal
-east/RCK_gate1,,,12449,8720,SM5 contact,provisional/inferred Long outer upright past the link below A to a separate east collar.,RCKA,in1,12448,8271,turn,"proposed AOI21 input, inner contact tentative, upstream open",SM5 tap
+east/RCK_gate1,,,12449,8720,SM5 contact,provisional/inferred Long outer upright past the link below A to a separate east collar.,RCKA,in3,12448,8271,turn,"proposed AOI21 input, inner contact tentative, upstream open",SM5 tap
 east/RCK_gate2,,,11033,7825,SM5 contact,provisional/inferred North through the rail to the long west return into the core contact column.,RCKA,in2,11915,8304,turn,"proposed AOI21 input, inner contact tentative, upstream open",SM5 tap
 east/RCK_gate2,,,11033,7825,SM5 east controller contact,provisional/inferred One track above the ZC arm. Right member of the pair at x11002 and x11033 below the first east return. Same landing as RCKA.in2.,S4M10550,in1,10564,6832,projected gate stripe / north bank,"provisional/inferred, see rim-feeds and north-branches",SM5 tap
 east/RCK_gate2,,,11033,7825,SM5 east controller contact,provisional/inferred Shares the stripe with S4M10550.in1. One track above the ZC arm. Right member of the pair at x11002 and x11033 below the first east return. Same landing as RCKA.in2.,S4MB10604,in1,10749,6836,isolated end gate,provisional/inferred shared gate line,SM5 tap
-east/RCK_gate3,RCKCA,out,11846,8452,turn,"candidate buffered C output, right rail common with RCKA left, polarity conditional",RCKA,in3,12068,8334,turn,"proposed AOI21 input, inner contact tentative, candidate RCKCA output",internal proposal
+east/RCK_gate3,RCKCA,out,11846,8452,turn,"candidate buffered C output, right rail common with RCKA left, polarity conditional",RCKA,in1,12068,8334,turn,"proposed AOI21 input, inner contact tentative, candidate RCKCA output",internal proposal
 east/RCK_input,RCKA,out,12222,8262,central contact,"conditional AOI21 drain to RCKI via (12185,8185), split at (12246,8030) unresolved",RCKI,in1,15303,3230,turn,proposed RAM edge clock pair,internal proposal
 east/RCK_mid,RCKI,out,15418,3270,central bridge,proposed RAM edge clock pair,RCKY,in1,15418,3270,central bridge,proposed RAM edge clock pair,internal proposal
 east/RIB1_dataB,RBI1,out,15310,3370,drain window,west drain lead to RAM selector via staggered bends,RIB1,in2,15887,7449,turn,"rotated D2 stripe to contact, inferred lower lead",internal proposal
@@ -3897,9 +3897,9 @@ east/S4M6304_out,S4M6304,out,6359,6798,drain return,"ambiguous, provisional/infe
 east/S4M6304_out,S4M6304,out,6359,6798,drain return,"ambiguous, provisional/inferred drain return",S4MB6416,in4,6458,6836,input phase / folded pair,provisional/inferred via rim-feeds.csv,internal proposal
 east/S4M6741_in4,,,5694,10487,SM5 west matrix contact,provisional/inferred Outside the two x4945 and x4969 turns. Continue under the crossing at the guard to the matrix return. Buried turn inferred.,S4M6741,in4,6884,6826,projected gate stripe / north bank,"provisional/inferred, see rim-feeds and north-branches",SM5 tap
 east/S4M6741_in7,,,7085,7925,SM5 receiver gate,provisional/inferred Inner of three successive elbows below the M bank. Upper jog at x6412 inferred.,S4M6741,in7,6791,6826,projected gate stripe / north bank,"provisional/inferred, see rim-feeds and north-branches",SM5 tap
-east/S4M6741_out,S4M6741,out,6977,6891,drain collar,provisional/inferred from bank return,S4N6890,in1,6969,6359,projected gate stripe / north bank,provisional/inferred shared gate line,internal proposal
-east/S4M6741_out,S4M6741,out,6977,6891,drain collar,provisional/inferred from bank return,S4N7173,in3,7256,6355,gate stripe / north-cuts,"Gate contacts at (7256,6125) and (7256,6478). Return via x7395 provisional/inferred.",internal proposal
-east/S4M6741_out,S4M6741,out,6977,6891,drain collar,provisional/inferred from bank return,S4N8031,in1,8048,6355,gate stripe / north-cuts,provisional/inferred via rim-feeds.csv,internal proposal
+east/S4MB8119_out,S4MB8119,out,8438,6889,end collar / folded pair,"ambiguous, provisional/inferred end collar / folded pair",S4N6890,in1,6969,6359,projected gate stripe / north bank,"Shared y6125 gate line with S4N7173.in3, provisional/inferred",internal proposal
+east/S4MB8119_out,S4MB8119,out,8438,6889,end collar / folded pair,"ambiguous, provisional/inferred end collar / folded pair",S4N7173,in3,7256,6355,gate stripe / north-cuts,"Gate contacts at (7256,6125) and (7256,6478), x7395 return via y6594, provisional/inferred",internal proposal
+east/S4MB8119_out,S4MB8119,out,8438,6889,end collar / folded pair,"ambiguous, provisional/inferred end collar / folded pair",S4N8031,in1,8048,6355,gate stripe / north-cuts,"Shared y6102 gate line via (6978,6478), provisional/inferred",internal proposal
 east/S4M6741_out,S4M6741,out,6977,6891,drain collar,provisional/inferred from bank return,S4M6990,in1,6993,6837,gate stripe / north-cuts,provisional/inferred via rim-feeds.csv,internal proposal
 east/S4M6990_out,S4M6990,out,7024,6798,drain return,"ambiguous, provisional/inferred drain return",S4MB7034,in2,7062,6836,data finger / folded pair,provisional/inferred via rim-feeds.csv,internal proposal
 east/S4N9319_out,S4N9319,out,9343,6393,drain collar,provisional/inferred from bank return,S4NB7504,in3,7604,6355,stepped gate,"Metal from x9333 to collar (7603,6524)",internal proposal
@@ -3910,7 +3910,7 @@ east/S4M8038_out,S4M8038,out,8098,6858,drain return,"ambiguous, provisional/infe
 east/S4M7939_out,S4M7939,out,7928,6858,drain return,"ambiguous, provisional/inferred drain return",S4M7895,in1,7928,6837,gate stripe / north-cuts,provisional/inferred via rim-feeds.csv,internal proposal
 east/S4M8038_in2,,,10679,7825,SM5 east receiver,provisional/inferred South leg to separate east arm. Gap from x7887 on same latitude. Supply transfer inferred.,S4M8038,in2,8083,6837,gate stripe / north-cuts,"ambiguous, provisional/inferred gate stripe / north-cuts",SM5 tap
 east/S4M8038_in2,,,10679,7825,SM5 east receiver,provisional/inferred Shares the stripe with S4M8038.in2. South leg to separate east arm. Gap from x7887 on same latitude. Supply transfer inferred.,S4M8724,in1,8759,6837,gate stripe / north-cuts,provisional/inferred shared gate line,SM5 tap
-east/S4N7442_out,S4N7442,out,7459,6393,drain return,"ambiguous, provisional/inferred drain return",S4MB8119,in2,8136,6836,data finger / folded pair,"Turn at (8052,6618) to folded input via y6688, provisional/inferred",internal proposal
+east/S4N7390_out,S4N7390,out,7420,6393,drain collar,provisional/inferred from bank return,S4MB8119,in2,8136,6836,data finger / folded pair,"East step at y6501 to (7450,6618) and (8052,6618), folded landing via y6688, provisional/inferred",internal proposal
 east/S4M8430_in1,,,6499,8055,SM5 west receiver,provisional/inferred Inner leg steps one row south to avoid the neighboring contact at x8530. West leg ends on the right of the four closely spaced uprights.,S4M8430,in1,8562,6837,gate stripe / north-cuts,"ambiguous, provisional/inferred gate stripe / north-cuts",SM5 tap
 east/S4M8430_in2,,,6568,8055,SM5 west receiver,provisional/inferred Opposite the x8668 east leg. Follow the transverse line to the upright to the right of x6499.,S4M8430,in2,8531,6837,gate stripe / north-cuts,"ambiguous, provisional/inferred gate stripe / north-cuts",SM5 tap
 east/S4M8430_out,S4M8430,out,8578,6858,drain return,"ambiguous, provisional/inferred drain return",S4M8659,in1,8667,6853,projected gate stripe / north bank,provisional/inferred via rim-feeds.csv,internal proposal
@@ -4046,9 +4046,9 @@ east/S4N7072_out,S4N7072,out,7148,6393,drain collar,provisional/inferred from ba
 east/S4N7173_out,S4N7173,out,7273,6271,drain return,"ambiguous, provisional/inferred drain return",S4N7269,in1,7288,6359,projected gate stripe / north bank,provisional/inferred via rim-feeds.csv,internal proposal
 east/S4N7269_out,S4N7269,out,7298,6393,drain collar,provisional/inferred from bank return,S4N7317,in1,7336,6355,gate stripe / north-cuts,provisional/inferred via rim-feeds.csv,internal proposal
 east/S4N7317_out,S4N7317,out,7404,6271,drain return,"ambiguous, provisional/inferred drain return",S4N7390,in1,7409,6359,projected gate stripe / north bank,provisional/inferred via rim-feeds.csv,internal proposal
-east/S4N7390_out,S4N7390,out,7420,6393,drain collar,provisional/inferred from bank return,S4M6741,in1,6977,6826,projected gate stripe / north bank,provisional/inferred via rim-feeds.csv,internal proposal
-east/S4N7390_out,S4N7390,out,7420,6393,drain collar,provisional/inferred from bank return,S4N7008,in1,7039,6355,gate stripe / north-cuts,provisional/inferred via rim-feeds.csv,internal proposal
-east/S4N7390_out,S4N7390,out,7420,6393,drain collar,provisional/inferred from bank return,S4MB7412,in2,7418,6836,data finger / folded pair,provisional/inferred via rim-feeds.csv,internal proposal
+east/S4MB8119_out,S4MB8119,out,8438,6889,end collar / folded pair,"ambiguous, provisional/inferred end collar / folded pair",S4M6741,in1,6977,6826,projected gate stripe / north bank,"South gate finger to (6977,7090), x7395 return via y6594, provisional/inferred",internal proposal
+east/S4M6741_in7,,,7085,7925,SM5 receiver gate,provisional/inferred SM5 tap through x5716 and y6594,S4N7008,in1,7039,6355,gate stripe / north-cuts,"West arm from (7039,6594) to x5716, provisional/inferred",SM5 tap
+east/S4N6833_out,S4N6833,out,6863,6393,drain collar,provisional/inferred from bank return,S4MB7412,in2,7418,6836,data finger / folded pair,"West contact (7426,6618) via x7310 to (6869,6524), provisional/inferred",internal proposal
 east/S4EB4860_in1,,,4960,24898,SM5 southwest tap via S4EB4860.in1,provisional/inferred Follow the uninterrupted east stripe over the poly underpass and up to the compare fan. Shared turn and southwest contact assignment inferred.,S4M8038,in1,8052,6837,gate stripe / north-cuts,"Short west bridge to x7997 on y6889, gate assignment provisional/inferred",SM5 tap
 east/S4N7442_out,S4N7442,out,7459,6393,drain return,"ambiguous, provisional/inferred drain return",S4NB7705,in2,7718,6355,data finger / folded pair,provisional/inferred via rim-feeds.csv,internal proposal
 east/S4N7976_out,S4N7976,out,8021,6393,drain return,"ambiguous, provisional/inferred drain return",S4NB7504,in5,7666,6355,stepped gate,provisional/inferred via rim-feeds.csv,internal proposal
@@ -4256,7 +4256,7 @@ east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative cha
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",02G32,in3,24163,12977,turn,traced via polling-gen-feeds.csv,internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",02G63,in2,24163,15659,turn,traced via polling-gen-feeds.csv,internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",02G65,in1,24164,15830,turn,traced via polling-gen-feeds.csv,internal proposal
-east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",SA1V,in1,27181,19749,turn,candidate shared input,internal proposal
+east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",SA1V,in3,27181,19749,turn,candidate shared input,internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",SA1H,in1,27178,20751,turn,candidate shared input,internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",SW4,in4,24746,18759,turn,proposed PH1Y below tentative SA1 channel leg,internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",SN1M,in4,16857,14165,turn,candidate,internal proposal
@@ -4269,7 +4269,7 @@ east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative cha
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",PHKA,in2,24738,24690,turn,"candidate turn, ring NCC 0.918",internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",PHLA,in4,24735,23474,turn,"candidate turn, ring NCC 0.9396, etched orientation tentative, compare with adjacent inverter",internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",PHCO,in1,24735,20447,turn,"turn NCC 0.9507, shared track, proposed PH1Y branch",internal proposal
-east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",PH1A,in1,24731,21308,turn,"proposed PH1Y feedback via PHCO, ring NCC 0.9498",internal proposal
+east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",PH1A,in3,24731,21308,turn,"proposed PH1Y feedback via PHCO, ring NCC 0.9498",internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",PH1U,in4,24731,20814,turn,"proposed PH1Y on enable track, ring NCC 0.9394",internal proposal
 east/SA1_parallel,PH1Y,out,24742,19906,turn,"proposed SA1 via SW4, tentative channel leg, south to PHCO, ring NCC 0.9475",JB23263_20916,in1,23342,20954,T inverter gate via PH1U parallel bit arm immediately below X,provisional/inferred via controller-feeds.csv,internal proposal
 east/SA1_tap,SA1R,hi,26647,19948,turn,proposed block port,SA1G,in1,26670,19382,turn,candidate,internal proposal
@@ -4288,7 +4288,7 @@ east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 240
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",02G22,in2,24115,12068,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",02G51,in3,24115,14513,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",02G67,in4,24114,16106,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
-east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",SA2V,in1,27197,21202,turn,candidate shared input,internal proposal
+east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",SA2V,in3,27197,21202,turn,candidate shared input,internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",SA2H,in1,27194,22205,turn,candidate shared input,internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",WM2M,in2,17198,10623,"west trunk, narrow ridge remains at x17194 through both transverse crossings","traced, 50x metal / 20x metal / 20x etch",internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PX7A,in3,25203,9991,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
@@ -4303,7 +4303,7 @@ east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 240
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PHFA,in1,25844,20327,turn,"turn NCC 0.9392, proposed SA2 parallel tap via weak seam at 24781,19956",internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PHJA,in3,24784,24543,turn,"candidate turn, ring NCC 0.942, proposed PH5T.in3 branch via etched offset near x9112, proposed PH2Y via PHDT.in2 at (24780,22043), raw metal x8932",internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PHLA,in2,24781,23411,turn,"candidate turn, ring NCC 0.932, etched orientation tentative, compare with adjacent inverter",internal proposal
-east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PH4V,in3,25848,19340,turn,"turn NCC 0.9627, proposed SA2 parallel tap via weak seam at 24781,19956",internal proposal
+east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PH4V,in1,25848,19340,turn,"turn NCC 0.9627, proposed SA2 parallel tap via weak seam at 24781,19956",internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PH5T,in3,24784,24465,turn,"candidate turn NCC 0.9528, proposed PH2Y via PHDT.in2 at (24780,22043), raw metal x8932",internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PSTA,in3,24781,20045,turn,"turn NCC 0.9422, proposed PH2Y via SA2, western turn near seam",internal proposal
 east/SA2_parallel,PH2Y,out,24010,18433,turn,"proposed SA2 driver via turn at 24007,19187, ring NCC 0.9511",PSXA,in3,24781,20726,turn,"turn NCC 0.9477, proposed PH2Y via SA2, western turn near seam, offset near x 24900",internal proposal
@@ -4327,10 +4327,10 @@ east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to 
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",02G45,in2,24071,14046,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",02G61,in2,24070,15427,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",02G65,in3,24068,15890,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
-east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",SA3V,in1,27216,22656,turn,candidate shared input,internal proposal
+east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",SA3V,in3,27216,22656,turn,candidate shared input,internal proposal
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",SA3H,in1,27217,23661,turn,candidate shared input,internal proposal
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",SW1,in2,24839,18411,turn,candidate,internal proposal
-east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",SW6,in3,24839,18952,turn,candidate,internal proposal
+east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",SW6,in1,24839,18952,turn,candidate,internal proposal
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",WM3M,in2,15586,12702,turn,candidate,internal proposal
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",PX4A,in3,25154,13250,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/SA3_parallel,PH3Y,out,25910,21156,turn,"turn NCC 0.961, proposed output to shared track",PX5E,in2,25156,12449,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
@@ -4361,7 +4361,7 @@ east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to S
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",02G32,in1,24024,12915,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",02G37,in1,24024,13388,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",02G47,in1,24024,14193,turn,traced_through_stain via polling-gen-feeds.csv,internal proposal
-east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",SA4V,in1,27248,24125,turn,candidate shared input,internal proposal
+east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",SA4V,in3,27248,24125,turn,candidate shared input,internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",SA4H,in1,27250,25131,turn,candidate shared input,internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",SX2,in2,24884,18404,turn,candidate,internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",WM4M,in2,15775,10683,turn,candidate,internal proposal
@@ -4379,8 +4379,8 @@ east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to S
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",PSXN,in1,24869,20884,turn,"turn NCC 0.962, proposed PSTY to SA4 parallel and southern enable",internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",PSVN,in1,24873,23079,turn,"turn NCC 0.9272, proposed PSTY to SA4 parallel and southern enable",internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",JB23271_19821,in2,23339,19864,"Outer north bend to first crossbar below NOR, SA4 parallel ring",provisional/inferred via controller-feeds.csv,internal proposal
-east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",JB23268_19980,in3,23338,20074,"Paired upper rings on y20076 and y20432, inferred handoff to buried SA4 dogleg at second NAND stripe",provisional/inferred via controller-feeds.csv,internal proposal
-east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",JB23268_20398,in1,23338,20430,"Paired upper rings on y20076 and y20432, inferred handoff to buried SA4 dogleg at second NAND stripe",provisional/inferred via controller-feeds.csv,internal proposal
+east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",JB23268_19980,in1,23338,20074,"Paired upper rings on y20076 and y20432, inferred handoff to buried SA4 dogleg at second NAND stripe",provisional/inferred via controller-feeds.csv,internal proposal
+east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",JB23268_20398,in3,23338,20430,"Paired upper rings on y20076 and y20432, inferred handoff to buried SA4 dogleg at second NAND stripe",provisional/inferred via controller-feeds.csv,internal proposal
 east/SA4_parallel,PSTY,out,24880,19457,turn,"turn NCC 0.9353, proposed PSTY to SA4 parallel and southern enable",JB23268_20703,in1,23347,20740,Lower-layer arm steps north below PHW ring to SA4 return,provisional/inferred via controller-feeds.csv,internal proposal
 east/SA4_tap,SA4R,hi,26643,24321,turn,proposed block port,SA4G,in1,26659,23753,turn,candidate,internal proposal
 east/SA4_tap,SA4R,hi,26643,24321,turn,proposed block port,SA4U,in2,26659,23947,turn,candidate,internal proposal
@@ -4404,7 +4404,7 @@ east/SB2_J_out,SB2J,out,27105,20908,turn,candidate outgoing turn,EW1R,aux,27090,
 east/SB2_K_out,SB2K,out,27360,21109,turn,candidate,SB2R,aux,27357,21755,turn,proposed block port,internal proposal
 east/SB2_U,SB2U,out,27603,21043,bridge window,candidate,SB2J,in1,27600,20940,bridge window,candidate,internal proposal
 east/SB2_V,SB2V,out,27603,21244,bridge window,candidate,SB2K,in1,27600,21141,bridge window,candidate,internal proposal
-east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,SB2V,in1,27290,21203,turn,candidate shared input,internal proposal
+east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,SB2V,in3,27290,21203,turn,candidate shared input,internal proposal
 east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,SB2H,in1,27288,22181,turn,candidate shared input,internal proposal
 east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PY4N,in1,27065,10943,turn,"turn NCC 0.8562, proposed branch of SB2_parallel",internal proposal
 east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PY7N,in1,27067,11739,turn,"turn NCC 0.8823, proposed branch of SB2_parallel",internal proposal
@@ -4414,8 +4414,8 @@ east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PYNL,in2,27066,13386,turn,
 east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PYXL,in2,27066,14304,turn,"proposed decoder contact, EW1Y favored over EW1X one pitch west, ring NCC 0.8969",internal proposal
 east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PYDQ,in4,27063,10469,turn,"proposed tap, ring NCC 0.9602, provisional NAND4, drain above stripes",internal proposal
 east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PWQ4M,in4,21453,25019,turn,"candidate paired products, ring NCC 0.9262, tentative through bond shadow and buried elbow to SB2 branch at x22404",internal proposal
-east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PSQA,in3,27066,14845,turn,"turn NCC 0.8693, offset east end inferred",internal proposal
-east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PSQB,in3,27069,15061,turn,turn NCC 0.8578,internal proposal
+east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PSQA,in1,27066,14845,turn,"turn NCC 0.8693, offset east end inferred",internal proposal
+east/SB2_parallel,EW1Y,out,27065,11127,turn,candidate,PSQB,in1,27069,15061,turn,turn NCC 0.8578,internal proposal
 east/SB2_tap,SB2R,hi,27384,21404,turn,proposed block port,SB2G,in1,27385,20808,turn,candidate,internal proposal
 east/SB2_tap,SB2R,hi,27384,21404,turn,proposed block port,SB2U,in2,27383,21032,turn,candidate,internal proposal
 east/SB2_tap,SB2R,hi,27384,21404,turn,proposed block port,SB1R,d,27409,20526,turn,proposed block port,internal proposal
@@ -4428,7 +4428,7 @@ east/SB3_K_out,SB3K,out,27355,22563,turn,candidate,SB3R,aux,27355,23213,turn,pro
 east/SB3_U,SB3U,out,27598,22496,bridge window,candidate,SB3J,in1,27595,22394,bridge window,candidate,internal proposal
 east/SB3_V,SB3V,out,27598,22698,bridge window,candidate,SB3K,in1,27595,22595,bridge window,candidate,internal proposal
 east/SB3_parallel,EW0Y,out,27158,9628,turn,candidate,EW2A,in3,27158,12441,AOI gate via north to EW0Y on eastern member of adjacent pair,traced via polling-gen-feeds.csv,internal proposal
-east/SB3_parallel,EW0Y,out,27158,9628,turn,candidate,SB3V,in1,27308,22656,turn,candidate shared input,internal proposal
+east/SB3_parallel,EW0Y,out,27158,9628,turn,candidate,SB3V,in3,27308,22656,turn,candidate shared input,internal proposal
 east/SB3_parallel,EW0Y,out,27158,9628,turn,candidate,SB3H,in1,27309,23637,turn,candidate shared input,internal proposal
 east/SB3_parallel,EW0Y,out,27158,9628,turn,candidate,PY4F,in4,27159,11153,turn,"turn NCC 0.8795, proposed branch of SB3_parallel",internal proposal
 east/SB3_parallel,EW0Y,out,27158,9628,turn,candidate,PY7F,in1,27160,11839,turn,"turn NCC 0.902, proposed branch of SB3_parallel",internal proposal
@@ -4448,7 +4448,7 @@ east/SB4_K_out,SB4K,out,27363,24032,turn,candidate,SB4R,aux,27364,24682,turn,pro
 east/SB4_U,SB4U,out,27599,23958,bridge window,candidate,SB4J,in1,27595,23855,bridge window,candidate,internal proposal
 east/SB4_V,SB4V,out,27607,24166,bridge window,candidate,SB4K,in1,27603,24064,bridge window,candidate,internal proposal
 east/SB4_parallel,EM0Y,out,27639,9628,turn,candidate,EW1A,in3,27638,10944,AOI gate via north to EM0Y on eastern member of adjacent pair,traced via polling-gen-feeds.csv,internal proposal
-east/SB4_parallel,EM0Y,out,27639,9628,turn,candidate,SB4V,in1,27341,24125,turn,candidate shared input,internal proposal
+east/SB4_parallel,EM0Y,out,27639,9628,turn,candidate,SB4V,in3,27341,24125,turn,candidate shared input,internal proposal
 east/SB4_parallel,EM0Y,out,27639,9628,turn,candidate,SB4H,in1,27344,25107,turn,candidate shared input,internal proposal
 east/SB4_parallel,EM0Y,out,27639,9628,turn,candidate,PY4F,in3,27018,11104,turn,"turn NCC 0.9096, proposed EM0Y branch via SB4_parallel",internal proposal
 east/SB4_parallel,EM0Y,out,27639,9628,turn,candidate,PY7F,in2,27020,11868,turn,"turn NCC 0.8845, proposed EM0Y branch via SB4_parallel",internal proposal
@@ -4468,7 +4468,7 @@ east/SC1_K_out,SC1K,out,28137,19653,turn,candidate,SC1R,aux,28138,20302,turn,pro
 east/SC1_U,SC1U,out,27974,19589,bridge window,candidate,SC1J,in1,27970,19486,bridge window,candidate,internal proposal
 east/SC1_V,SC1V,out,27974,19790,bridge window,candidate,SC1K,in1,27970,19687,bridge window,candidate,internal proposal
 east/SC1_parallel,EM1Y,out,27732,11128,turn,candidate,EM1A,in3,27730,10945,turn,candidate,internal proposal
-east/SC1_parallel,EM1Y,out,27732,11128,turn,candidate,SC1V,in1,28648,19746,turn,candidate shared input,internal proposal
+east/SC1_parallel,EM1Y,out,27732,11128,turn,candidate,SC1V,in3,28648,19746,turn,candidate shared input,internal proposal
 east/SC1_parallel,EM1Y,out,27732,11128,turn,candidate,SC1H,in1,28644,20749,turn,candidate shared input,internal proposal
 east/SC1_parallel,EM1Y,out,27732,11128,turn,candidate,PY4F,in2,26994,11079,turn,"turn NCC 0.9165, proposed EM1Y via PYNK.in2 and tentative crossing at (27229,13254)",internal proposal
 east/SC1_parallel,EM1Y,out,27732,11128,turn,candidate,PY7F,in3,26998,11894,turn,"turn NCC 0.7438, proposed EM1Y via PYNK.in2 and tentative crossing at (27229,13254)",internal proposal
@@ -4487,7 +4487,7 @@ east/SC2_K_out,SC2K,out,28130,21108,turn,candidate,SC2R,aux,28131,21756,turn,pro
 east/SC2_U,SC2U,out,27967,21043,bridge window,candidate,SC2J,in1,27964,20940,bridge window,candidate,internal proposal
 east/SC2_V,SC2V,out,27967,21244,bridge window,candidate,SC2K,in1,27964,21141,bridge window,candidate,internal proposal
 east/SC2_parallel,EM2Y,out,27824,12627,turn,candidate,EM2A,in3,27825,12442,turn,candidate,internal proposal
-east/SC2_parallel,EM2Y,out,27824,12627,turn,candidate,SC2V,in1,28665,21202,turn,candidate shared input,internal proposal
+east/SC2_parallel,EM2Y,out,27824,12627,turn,candidate,SC2V,in3,28665,21202,turn,candidate shared input,internal proposal
 east/SC2_parallel,EM2Y,out,27824,12627,turn,candidate,SC2H,in1,28666,22207,turn,candidate shared input,internal proposal
 east/SC2_parallel,EM2Y,out,27824,12627,turn,candidate,PS4K,in3,27282,14365,turn,"turn NCC 0.8992, proposed jog on etched scan, proposed EM2Y via lower jog and NAND stripe",internal proposal
 east/SC2_parallel,EM2Y,out,27824,12627,turn,candidate,PYNK,in3,27827,13285,turn,"proposed decoder contact, ring NCC 0.9061",internal proposal
@@ -4506,7 +4506,7 @@ east/SC3_K_out,SC3K,out,28129,22564,turn,candidate,SC3R,aux,28130,23214,turn,pro
 east/SC3_U,SC3U,out,27962,22497,bridge window,candidate,SC3J,in1,27959,22395,bridge window,candidate,internal proposal
 east/SC3_V,SC3V,out,27962,22698,bridge window,candidate,SC3K,in1,27959,22595,bridge window,candidate,internal proposal
 east/SC3_parallel,EM3Y,out,27915,14124,turn,candidate,EM3A,in3,27916,13940,turn,candidate,internal proposal
-east/SC3_parallel,EM3Y,out,27915,14124,turn,candidate,SC3V,in1,28686,22660,turn,candidate shared input,internal proposal
+east/SC3_parallel,EM3Y,out,27915,14124,turn,candidate,SC3V,in3,28686,22660,turn,candidate shared input,internal proposal
 east/SC3_parallel,EM3Y,out,27915,14124,turn,candidate,SC3H,in1,28689,23666,turn,candidate shared input,internal proposal
 east/SC3_parallel,EM3Y,out,27915,14124,turn,candidate,PS3L,in2,26905,13601,turn,"turn NCC 0.9572, proposed from EM3Y via short jog",internal proposal
 east/SC3_parallel,EM3Y,out,27915,14124,turn,candidate,PS4K,in2,26908,14382,turn,"turn NCC 0.9392, proposed from EM3Y via short jog",internal proposal
@@ -4549,7 +4549,7 @@ east/SD2_K_out,SD2K,out,28851,21108,turn,candidate,SD2R,aux,28852,21757,turn,pro
 east/SD2_U,SD2U,out,29093,21042,bridge window,candidate,SD2J,in1,29090,20939,bridge window,candidate,internal proposal
 east/SD2_V,SD2V,out,29093,21243,bridge window,candidate,SD2K,in1,29090,21140,bridge window,candidate,internal proposal
 east/SD2_parallel,EE2Y,out,28603,12626,turn,candidate,EE2A,in3,28603,12440,turn,candidate,internal proposal
-east/SD2_parallel,EE2Y,out,28603,12626,turn,candidate,SD2V,in1,28758,21202,turn,candidate shared input,internal proposal
+east/SD2_parallel,EE2Y,out,28603,12626,turn,candidate,SD2V,in3,28758,21202,turn,candidate shared input,internal proposal
 east/SD2_parallel,EE2Y,out,28603,12626,turn,candidate,SD2H,in1,28759,22184,turn,candidate shared input,internal proposal
 east/SD2_parallel,EE2Y,out,28603,12626,turn,candidate,PS3K,in2,26975,13471,turn,"turn NCC 0.8952, proposed from EE2Y",internal proposal
 east/SD2_parallel,EE2Y,out,28603,12626,turn,candidate,PS4L,in2,26977,14514,turn,"turn NCC 0.9485, proposed from EE2Y",internal proposal
@@ -4571,7 +4571,7 @@ east/SD3_K_out,SD3K,out,28848,22566,turn,candidate,SD3R,aux,28851,23217,turn,pro
 east/SD3_U,SD3U,out,29090,22500,bridge window,candidate,SD3J,in1,29089,22399,bridge window,candidate,internal proposal
 east/SD3_V,SD3V,out,29091,22701,bridge window,candidate,SD3K,in1,29087,22598,bridge window,candidate,internal proposal
 east/SD3_parallel,EE3Y,out,28696,14125,turn,candidate,EE3A,in3,28697,13941,turn,candidate,internal proposal
-east/SD3_parallel,EE3Y,out,28696,14125,turn,candidate,SD3V,in1,28778,22660,turn,candidate shared input,internal proposal
+east/SD3_parallel,EE3Y,out,28696,14125,turn,candidate,SD3V,in3,28778,22660,turn,candidate shared input,internal proposal
 east/SD3_parallel,EE3Y,out,28696,14125,turn,candidate,SD3H,in1,28782,23642,turn,candidate shared input,internal proposal
 east/SD3_parallel,EE3Y,out,28696,14125,turn,candidate,PS3K,in3,26999,13502,turn,"turn NCC 0.8808, proposed from EE3Y via obscured elbow",internal proposal
 east/SD3_parallel,EE3Y,out,28696,14125,turn,candidate,PSRK,in1,26998,12634,turn,"turn NCC 0.8971, proposed gate feed from east, west tap, proposed from EE3Y via obscured elbow",internal proposal
@@ -4590,7 +4590,7 @@ east/SD4_U,SD4U,out,29094,23963,bridge window,candidate,SD4J,in1,29090,23860,bri
 east/SD4_V,SD4V,out,29100,24167,bridge window,candidate,SD4K,in1,29096,24064,bridge window,candidate,internal proposal
 east/SD4_entry,EIO1Y,out,29677,10288,drain strap tap,"conditional inverter, gate and supply wiring uncertain",SD4R,d,28834,24905,turn,proposed block port,internal proposal
 east/SD4_parallel,EM4Y,out,28369,15623,turn,candidate,EE4A,in3,28810,15438,turn,candidate,internal proposal
-east/SD4_parallel,EM4Y,out,28369,15623,turn,candidate,SD4V,in1,28811,24125,turn,candidate shared input,internal proposal
+east/SD4_parallel,EM4Y,out,28369,15623,turn,candidate,SD4V,in3,28811,24125,turn,candidate shared input,internal proposal
 east/SD4_parallel,EM4Y,out,28369,15623,turn,candidate,SD4H,in1,28811,25106,turn,candidate shared input,internal proposal
 east/SD4_tap,SD4R,hi,28882,24326,turn,proposed block port,SD4G,in1,28875,23728,turn,candidate,internal proposal
 east/SD4_tap,SD4R,hi,28882,24326,turn,proposed block port,SD4U,in2,28874,23953,turn,candidate,internal proposal
@@ -4626,11 +4626,11 @@ east/SW2_y,SW2,out,24079,18533,turn,candidate,SW4,in1,24080,18673,turn,candidate
 east/SW3_y,SW3,out,24033,18572,turn,traced via controller-outputs.csv,JB23271_19210,in4,23356,19323,Bottom stripe at SW3 descent above separate short inverter return,traced via controller-feeds.csv,internal proposal
 east/SW4_n,SW4,out,24272,18657,drain window,candidate,SW3,in1,24272,18610,central contact,candidate,internal proposal
 east/SW5_y,SW5,out,24057,18796,turn,candidate,SW4,in2,24057,18696,turn,candidate,internal proposal
-east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",SW6,in1,24630,18891,turn,"candidate, tentative PWCX via x24632",internal proposal
+east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",SW6,in3,24630,18891,turn,"candidate, tentative PWCX via x24632",internal proposal
 east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PHRQ,in2,25913,20150,turn,traced_through_stain via controller-feeds.csv,internal proposal
 east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PHDU,in3,24615,21510,turn,provisional/inferred via controller-feeds.csv,internal proposal
-east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PHGA,in1,25981,22814,turn,provisional/inferred via controller-feeds.csv,internal proposal
-east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PH4M,in1,25917,19657,turn,traced_through_stain via controller-feeds.csv,internal proposal
+east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PHGA,in3,25981,22814,turn,provisional/inferred via controller-feeds.csv,internal proposal
+east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PH4M,in3,25917,19657,turn,traced_through_stain via controller-feeds.csv,internal proposal
 east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PSYA,in3,25981,23005,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/SW6_in1,PWCX,out,21158,18501,turn,"tentative east descent at x24632, ring NCC 0.9195",PSWU,in2,24622,24581,turn,provisional/inferred via controller-feeds.csv,internal proposal
 east/SW6_n,SW6,out,24274,18905,drain window,candidate,SW5,in1,24274,18835,central contact,candidate,internal proposal
@@ -4840,23 +4840,23 @@ east/WZ_stub,WZG,out,17989,16203,drain strap,"isolated stub, gap to south, to ph
 east/ZC_in,,,12392,7113,SM5 core contact,"traced, gate turn and continuous run to block edge. East dogleg below the y8806 contact, NW to the processor clock channel",ZCI,in1,14759,16106,bend,"traced, from SM5 core contact at (12392,7113)",SM5 tap
 east/ZC_in,,,12392,7113,SM5 ZC_in,provisional/inferred Long approach to the same contact as the polling control. Through the north fan on its own stripe. Buried connection inferred.,S4M10493,in1,10533,6837,gate stripe / north-cuts,provisional/inferred via polling contact,SM5 tap
 east/ZC_n,ZCI,out,15302,16086,central contact,"proposed clock buffer, offset neck",ZCO,in1,15296,16048,gate neck,"proposed clock buffer, offset neck",internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA1V,in3,26763,19808,turn,candidate shared input,internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA2V,in3,26759,21265,turn,candidate shared input,internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA3V,in3,26756,22720,turn,candidate shared input,internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA4V,in3,26759,24181,turn,candidate shared input,internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB1V,in3,26763,19808,turn,candidate shared input,internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB2V,in3,26759,21265,turn,candidate shared input,internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB3V,in3,26756,22720,turn,candidate shared input,internal proposal
-east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB4V,in3,26759,24181,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA1V,in1,26763,19808,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA2V,in1,26759,21265,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA3V,in1,26756,22720,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SA4V,in1,26759,24181,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB1V,in1,26763,19808,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB2V,in1,26759,21265,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB3V,in1,26756,22720,turn,candidate shared input,internal proposal
+east/allow_AB,SA1Z,out,26765,19085,turn,candidate control driver,SB4V,in1,26759,24181,turn,candidate shared input,internal proposal
 east/allow_AB_pre,SA1Y,out,26494,19046,local bridge,candidate control driver,SA1Z,in1,26494,19046,local bridge,candidate control driver,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC1V,in3,28229,19808,turn,candidate shared input,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC2V,in3,28223,21263,turn,candidate shared input,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC3V,in3,28220,22721,turn,candidate shared input,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC4V,in3,28230,24187,turn,candidate shared input,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD1V,in3,28229,19808,turn,candidate shared input,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD2V,in3,28223,21263,turn,candidate shared input,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD3V,in3,28220,22721,turn,candidate shared input,internal proposal
-east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD4V,in3,28230,24187,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC1V,in1,28229,19808,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC2V,in1,28223,21263,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC3V,in1,28220,22721,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SC4V,in1,28230,24187,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD1V,in1,28229,19808,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD2V,in1,28223,21263,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD3V,in1,28220,22721,turn,candidate shared input,internal proposal
+east/allow_CD,SC1Z,out,28233,19084,turn,candidate control driver,SD4V,in1,28230,24187,turn,candidate shared input,internal proposal
 east/allow_CD_pre,SC1Y,out,27963,19046,local bridge,candidate control driver,SC1Z,in1,27963,19046,local bridge,candidate control driver,internal proposal
 east/clock_AB,SA1Q,out,26716,19204,turn,candidate,SA1R,clock,26488,20680,C1 clock landmark,proposed block port,internal proposal
 east/clock_AB,SA1Q,out,26716,19204,turn,candidate,SB1R,clock,27595,20683,C1 clock landmark,proposed block port,internal proposal
@@ -4878,23 +4878,23 @@ east/clock_CD,SC1Q,out,28186,19208,turn,candidate,SD4R,clock,29089,25062,C1 cloc
 east/clock_CD_n,SC1P,out,27963,19169,local bridge,candidate,SC1Q,in1,27963,19169,local bridge,candidate,internal proposal
 east/clock_feed,EIO4Y,out,12325,4088,drain strap tap,"conditional inverter, gate and supply wiring uncertain",SA1P,in1,26720,19147,turn,candidate,internal proposal
 east/clock_feed,EIO4Y,out,12325,4088,drain strap tap,"conditional inverter, gate and supply wiring uncertain",SC1P,in1,27778,19147,turn,candidate,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA1U,in3,26786,19606,turn,candidate shared input,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA2U,in3,26782,21064,turn,candidate shared input,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA3U,in3,26778,22519,turn,candidate shared input,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA4U,in3,26775,23977,turn,candidate at seam,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB1U,in3,26786,19606,turn,candidate shared input,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB2U,in3,26782,21064,turn,candidate shared input,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB3U,in3,26778,22519,turn,candidate shared input,internal proposal
-east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB4U,in3,26775,23977,turn,candidate at seam,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA1U,in1,26786,19606,turn,candidate shared input,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA2U,in1,26782,21064,turn,candidate shared input,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA3U,in1,26778,22519,turn,candidate shared input,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SA4U,in1,26775,23977,turn,candidate at seam,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB1U,in1,26786,19606,turn,candidate shared input,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB2U,in1,26782,21064,turn,candidate shared input,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB3U,in1,26778,22519,turn,candidate shared input,internal proposal
+east/qual_AB,SB1I,out,26786,19251,turn,candidate control driver,SB4U,in1,26775,23977,turn,candidate at seam,internal proposal
 east/qual_AB_pre,SB1F,out,27599,19214,local bridge,candidate control driver,SB1I,in1,27599,19214,local bridge,candidate control driver,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC1U,in3,28252,19606,turn,candidate shared input,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC2U,in3,28247,21062,turn,candidate shared input,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC3U,in3,28244,22520,turn,candidate shared input,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC4U,in3,28246,23977,turn,candidate shared input,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD1U,in3,28252,19606,turn,candidate shared input,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD2U,in3,28247,21062,turn,candidate shared input,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD3U,in3,28244,22520,turn,candidate shared input,internal proposal
-east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD4U,in3,28246,23977,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC1U,in1,28252,19606,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC2U,in1,28247,21062,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC3U,in1,28244,22520,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SC4U,in1,28246,23977,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD1U,in1,28252,19606,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD2U,in1,28247,21062,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD3U,in1,28244,22520,turn,candidate shared input,internal proposal
+east/qual_CD,SD1I,out,28252,19251,turn,candidate control driver,SD4U,in1,28246,23977,turn,candidate shared input,internal proposal
 east/qual_CD_pre,SD1F,out,29088,19213,local bridge,candidate control driver,SD1I,in1,29088,19213,local bridge,candidate control driver,internal proposal
 east/read_AB,SB1E,out,26835,19131,turn,candidate control driver,SA1G,in2,26834,19406,turn,candidate shared input,internal proposal
 east/read_AB,SB1E,out,26835,19131,turn,candidate control driver,SA2G,in2,26828,20863,turn,candidate shared input,internal proposal
@@ -4904,14 +4904,14 @@ east/read_AB,SB1E,out,26835,19131,turn,candidate control driver,SB1G,in2,26834,1
 east/read_AB,SB1E,out,26835,19131,turn,candidate control driver,SB2G,in2,26828,20863,turn,candidate shared input,internal proposal
 east/read_AB,SB1E,out,26835,19131,turn,candidate control driver,SB3G,in2,26827,22323,turn,candidate shared input,internal proposal
 east/read_AB,SB1E,out,26835,19131,turn,candidate control driver,SB4G,in2,26821,23776,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA1U,in1,26809,19545,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA2U,in1,26805,21002,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA3U,in1,26802,22457,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA4U,in1,26798,23915,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB1U,in1,26809,19545,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB2U,in1,26805,21002,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB3U,in1,26802,22457,turn,candidate shared input,internal proposal
-east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB4U,in1,26798,23915,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA1U,in3,26809,19545,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA2U,in3,26805,21002,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA3U,in3,26802,22457,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SA4U,in3,26798,23915,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB1U,in3,26809,19545,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB2U,in3,26805,21002,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB3U,in3,26802,22457,turn,candidate shared input,internal proposal
+east/read_AB_n,SB1N,out,26812,19007,turn,candidate control driver,SB4U,in3,26798,23915,turn,candidate shared input,internal proposal
 east/read_AB_pre,SB1D,out,27600,19093,local bridge,candidate control driver,SB1E,in1,27600,19093,local bridge,candidate control driver,internal proposal
 east/read_CD,SD1E,out,28302,19130,turn,candidate control driver,SC1G,in2,28299,19405,turn,candidate shared input,internal proposal
 east/read_CD,SD1E,out,28302,19130,turn,candidate control driver,SC2G,in2,28293,20861,turn,candidate shared input,internal proposal
@@ -4921,14 +4921,14 @@ east/read_CD,SD1E,out,28302,19130,turn,candidate control driver,SD1G,in2,28299,1
 east/read_CD,SD1E,out,28302,19130,turn,candidate control driver,SD2G,in2,28293,20861,turn,candidate shared input,internal proposal
 east/read_CD,SD1E,out,28302,19130,turn,candidate control driver,SD3G,in2,28293,22323,turn,candidate shared input,internal proposal
 east/read_CD,SD1E,out,28302,19130,turn,candidate control driver,SD4G,in2,28293,23782,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC1U,in1,28275,19545,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC2U,in1,28269,20999,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC3U,in1,28267,22457,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC4U,in1,28270,23921,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD1U,in1,28275,19545,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD2U,in1,28269,20999,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD3U,in1,28267,22457,turn,candidate shared input,internal proposal
-east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD4U,in1,28270,23921,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC1U,in3,28275,19545,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC2U,in3,28269,20999,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC3U,in3,28267,22457,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SC4U,in3,28270,23921,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD1U,in3,28275,19545,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD2U,in3,28269,20999,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD3U,in3,28267,22457,turn,candidate shared input,internal proposal
+east/read_CD_n,SD1N,out,28279,19006,turn,candidate control driver,SD4U,in3,28270,23921,turn,candidate shared input,internal proposal
 east/read_CD_pre,SD1D,out,29092,19092,local bridge,candidate control driver,SD1E,in1,29092,19092,local bridge,candidate control driver,internal proposal
 east/read_feed,EIO3Y,out,25777,4094,drain strap tap,"conditional inverter, gate and supply wiring uncertain",SB1N,in1,27413,18977,turn,candidate control driver,internal proposal
 east/read_feed,EIO3Y,out,25777,4094,drain strap tap,"conditional inverter, gate and supply wiring uncertain",SB1D,in1,27414,19070,turn,candidate control driver,internal proposal
@@ -5203,3 +5203,58 @@ east/MLHBL_inv,MLHBLI,out,18989,23420,inset drain bridge,traced on both metals a
 east/MLHER_n,MLHERI,out,25532,7202,central bar,inferred_across_obstruction Metal stain at x22460–22590 on y8892. Provisional/inferred straight continuation one pitch above NEUINV. No demonstrated pending latch.,,,12279,9100,SM5 gate stripe,"West underpass from (13096,9101) enters the SM5 gate bank. Straight continuation at x22460–22590 y8892 provisional/inferred.",SM5 tap
 east/S4M7741_out,S4M7741,out,7756,6980,drain collar,provisional/inferred from bank return,S4NB7504,in6,7511,6355,isolated end gate,"West stripe via y6618, end order inferred",internal proposal
 east/WXI_raw,WXI,out,16403,14730,crossbar west contact,candidate,,,9684,3995,North M pad strip,Underpass at x9684 from y4510 to the paired contacts. Package function provisional/inferred.,pad contact
+east/PL3R_strap,,,20753,11030,p-side rail contact,provisional/inferred high from bank orientation,PL3R,ctl_a,21047,11030,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL3R_strap,,,20753,11030,p-side rail contact,provisional/inferred high from bank orientation,PL3R,aux,21047,10767,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL3R_strap,,,20753,11030,p-side rail contact,provisional/inferred high from bank orientation,PL3R,ctl_b,21047,10681,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL3R_upper_control,PL3R,lo,20863,11078,Upper control drain,provisional/inferred MJR feedback projection,PL3R,sn,20898,10814,Slave hold return,provisional/inferred MJR feedback projection,internal proposal
+east/PL3R_lower_control,PL3R,lower_control,20940,10626,control drain,traced internal feedback,PL3R,mn,20783,10895,Slave load return,provisional/inferred MJR feedback projection,internal proposal
+east/PL4R_strap,,,20748,13962,p-side rail contact,provisional/inferred high from bank orientation,PL4R,ctl_a,21042,13962,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL4R_strap,,,20748,13962,p-side rail contact,provisional/inferred high from bank orientation,PL4R,aux,21042,13699,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL4R_strap,,,20748,13962,p-side rail contact,provisional/inferred high from bank orientation,PL4R,ctl_b,21042,13613,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL4R_upper_control,PL4R,lo,20858,14010,Upper control drain,provisional/inferred MJR feedback projection,PL4R,sn,20893,13746,Slave hold return,provisional/inferred MJR feedback projection,internal proposal
+east/PL4R_lower_control,PL4R,lower_control,20935,13559,control drain,traced internal feedback,PL4R,mn,20778,13827,Slave load return,provisional/inferred MJR feedback projection,internal proposal
+east/PL5R_strap,,,21696,11031,p-side rail contact,provisional/inferred high from bank orientation,PL5R,ctl_a,21990,11031,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL5R_strap,,,21696,11031,p-side rail contact,provisional/inferred high from bank orientation,PL5R,aux,21990,10768,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL5R_strap,,,21696,11031,p-side rail contact,provisional/inferred high from bank orientation,PL5R,ctl_b,21990,10682,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL5R_upper_control,PL5R,lo,21806,11079,Upper control drain,provisional/inferred MJR feedback projection,PL5R,sn,21841,10815,Slave hold return,provisional/inferred MJR feedback projection,internal proposal
+east/PL5R_lower_control,PL5R,lower_control,21883,10627,control drain,traced internal feedback,PL5R,mn,21726,10896,Slave load return,provisional/inferred MJR feedback projection,internal proposal
+east/PL6R_strap,,,21692,13963,p-side rail contact,provisional/inferred high from bank orientation,PL6R,ctl_a,21986,13963,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL6R_strap,,,21692,13963,p-side rail contact,provisional/inferred high from bank orientation,PL6R,aux,21986,13700,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL6R_strap,,,21692,13963,p-side rail contact,provisional/inferred high from bank orientation,PL6R,ctl_b,21986,13614,East strap contact,provisional/inferred p-side supply tie,local supply
+east/PL6R_upper_control,PL6R,lo,21802,14011,Upper control drain,provisional/inferred MJR feedback projection,PL6R,sn,21837,13747,Slave hold return,provisional/inferred MJR feedback projection,internal proposal
+east/PL6R_lower_control,PL6R,lower_control,21878,13560,control drain,traced internal feedback,PL6R,mn,21722,13828,Slave load return,provisional/inferred MJR feedback projection,internal proposal
+east/SA1R_lower_control,SA1R,lower_control,26536,20441,Lower control drain on east branch,provisional/inferred C1 control feedback,SA1R,mf,26446,20607,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SA1R_mx,SA1R,mx,26503,20572,Master common drain,provisional/inferred MJR feedback projection,SA1R,lower_in,26502,20503,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SA2R_lower_control,SA2R,lower_control,26534,21899,Lower control drain on east branch,provisional/inferred C1 control feedback,SA2R,mf,26444,22065,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SA2R_mx,SA2R,mx,26501,22030,Master common drain,provisional/inferred MJR feedback projection,SA2R,lower_in,26500,21961,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SA3R_lower_control,SA3R,lower_control,26530,23354,Lower control drain on east branch,provisional/inferred MJR feedback projection,SA3R,mn,26372,23083,Slave load contact at west return,provisional/inferred MJR feedback projection,internal proposal
+east/SA3R_lower_control,SA3R,lower_control,26530,23354,Lower control drain on east branch,provisional/inferred MJR feedback projection,SA3R,mf,26440,23520,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SA3R_mx,SA3R,mx,26497,23485,Master common drain,provisional/inferred MJR feedback projection,SA3R,lower_in,26496,23416,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SA4R_lower_control,SA4R,lower_control,26535,24818,Lower control drain on east branch,provisional/inferred C1 control feedback,SA4R,mf,26445,24983,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SA4R_mx,SA4R,mx,26502,24948,Master common drain,provisional/inferred MJR feedback projection,SA4R,lower_in,26501,24879,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SB1R_lower_control,SB1R,lower_control,27643,20443,Lower control drain on east branch,provisional/inferred C1 control feedback,SB1R,mf,27553,20609,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SB1R_mx,SB1R,mx,27610,20574,Master common drain,provisional/inferred MJR feedback projection,SB1R,lower_in,27609,20505,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SB2R_lower_control,SB2R,lower_control,27638,21898,Lower control drain on east branch,provisional/inferred MJR feedback projection,SB2R,mn,27480,21627,Slave load contact at west return,provisional/inferred MJR feedback projection,internal proposal
+east/SB2R_lower_control,SB2R,lower_control,27638,21898,Lower control drain on east branch,provisional/inferred MJR feedback projection,SB2R,mf,27548,22064,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SB2R_mx,SB2R,mx,27605,22029,Master common drain,provisional/inferred MJR feedback projection,SB2R,lower_in,27604,21960,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SB3R_lower_control,SB3R,lower_control,27636,23354,Lower control drain on east branch,provisional/inferred MJR feedback projection,SB3R,mn,27478,23083,Slave load contact at west return,provisional/inferred MJR feedback projection,internal proposal
+east/SB3R_lower_control,SB3R,lower_control,27636,23354,Lower control drain on east branch,provisional/inferred MJR feedback projection,SB3R,mf,27546,23520,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SB3R_mx,SB3R,mx,27603,23485,Master common drain,provisional/inferred MJR feedback projection,SB3R,lower_in,27602,23416,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SB4R_lower_control,SB4R,lower_control,27644,24824,Lower control drain on east branch,provisional/inferred C1 control feedback,SB4R,mf,27555,24990,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SB4R_mx,SB4R,mx,27612,24955,Master common drain,provisional/inferred MJR feedback projection,SB4R,lower_in,27611,24886,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SC1R_lower_control,SC1R,lower_control,28008,20443,Lower control drain on east branch,provisional/inferred C1 control feedback,SC1R,mf,27917,20609,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SC1R_mx,SC1R,mx,27974,20574,Master common drain,provisional/inferred MJR feedback projection,SC1R,lower_in,27973,20505,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SC2R_lower_control,SC2R,lower_control,28001,21899,Lower control drain on east branch,provisional/inferred C1 control feedback,SC2R,mf,27912,22064,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SC2R_mx,SC2R,mx,27969,22029,Master common drain,provisional/inferred MJR feedback projection,SC2R,lower_in,27968,21960,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SC3R_lower_control,SC3R,lower_control,28000,23355,Lower control drain on east branch,provisional/inferred C1 control feedback,SC3R,mf,27910,23520,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SC3R_mx,SC3R,mx,27967,23485,Master common drain,provisional/inferred MJR feedback projection,SC3R,lower_in,27966,23416,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SC4R_lower_control,SC4R,lower_control,28009,24824,Lower control drain on east branch,provisional/inferred C1 control feedback,SC4R,mf,27919,24990,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SC4R_mx,SC4R,mx,27976,24955,Master common drain,provisional/inferred MJR feedback projection,SC4R,lower_in,27975,24886,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SD1R_lower_control,SD1R,lower_control,29133,20441,Lower control drain on east branch,provisional/inferred C1 control feedback,SD1R,mf,29043,20607,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SD1R_mx,SD1R,mx,29100,20572,Master common drain,provisional/inferred MJR feedback projection,SD1R,lower_in,29099,20503,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SD2R_lower_control,SD2R,lower_control,29131,21900,Lower control drain on east branch,provisional/inferred C1 control feedback,SD2R,mf,29041,22065,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SD2R_mx,SD2R,mx,29098,22030,Master common drain,provisional/inferred MJR feedback projection,SD2R,lower_in,29097,21961,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SD3R_lower_control,SD3R,lower_control,29128,23358,Lower control drain on east branch,provisional/inferred C1 control feedback,SD3R,mf,29039,23524,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SD3R_mx,SD3R,mx,29096,23489,Master common drain,provisional/inferred MJR feedback projection,SD3R,lower_in,29095,23420,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal
+east/SD4R_lower_control,SD4R,lower_control,29138,24823,Lower control drain on east branch,provisional/inferred C1 control feedback,SD4R,mf,29047,24989,Master hold return,provisional/inferred MJR feedback projection,internal proposal
+east/SD4R_mx,SD4R,mx,29104,24954,Master common drain,provisional/inferred MJR feedback projection,SD4R,lower_in,29103,24885,Lower inverter gate,provisional/inferred MJR feedback projection,internal proposal

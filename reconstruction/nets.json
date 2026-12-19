@@ -3825,7 +3825,7 @@
     {
       "cell": "JB24124_19276",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "12/c1_lo",
       "raw": "JB24124_19276_in1",
@@ -4433,7 +4433,7 @@
     {
       "cell": "SA4V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SA4_parallel",
       "raw": "SA4_parallel",
@@ -4718,7 +4718,7 @@
     {
       "cell": "JB23268_19980",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/SA4_parallel",
       "raw": "JB23268_19980_in3",
@@ -4733,7 +4733,7 @@
     {
       "cell": "JB23268_20398",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SA4_parallel",
       "raw": "JB23268_20398_in1",
@@ -4840,7 +4840,7 @@
     {
       "cell": "SA2V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SA2_parallel",
       "raw": "SA2_parallel",
@@ -5065,7 +5065,7 @@
     {
       "cell": "PH4V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/SA2_parallel",
       "raw": "PH4_v",
@@ -5491,7 +5491,7 @@
     {
       "cell": "PHCA",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PHC_gate",
       "raw": "PHC_gate",
@@ -5898,7 +5898,7 @@
     {
       "cell": "PH4S",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PSW_g",
       "raw": "PH4_s3",
@@ -6270,7 +6270,7 @@
     {
       "cell": "SA1V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SA1_parallel",
       "raw": "SA1_parallel",
@@ -6480,7 +6480,7 @@
     {
       "cell": "PH1A",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SA1_parallel",
       "raw": "SA1_parallel",
@@ -6775,7 +6775,7 @@
     {
       "cell": "SB1V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PSW_b",
       "raw": "SB1_parallel",
@@ -7030,7 +7030,7 @@
     {
       "cell": "JB23268_19980",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PSW_b",
       "raw": "JB23268_19980_in1",
@@ -7257,7 +7257,7 @@
     {
       "cell": "PHDO",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PSX_a",
       "raw": "PSX_a",
@@ -7880,7 +7880,7 @@
     {
       "cell": "SA3V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SA3_parallel",
       "raw": "SA3_parallel",
@@ -7925,7 +7925,7 @@
     {
       "cell": "SW6",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/SA3_parallel",
       "raw": "SA3_parallel",
@@ -8409,7 +8409,7 @@
     {
       "cell": "PHJO",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PH4_en",
       "raw": "PSY_d",
@@ -8454,7 +8454,7 @@
     {
       "cell": "PH4S",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PH4_en",
       "raw": "PH4_en",
@@ -8469,7 +8469,7 @@
     {
       "cell": "PH4O",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PH4_en",
       "raw": "PH4_en",
@@ -12537,7 +12537,7 @@
     },
     {
       "cell": "JB20771_18754",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "out",
       "direction": "out",
       "net": "34/I",
@@ -13516,7 +13516,7 @@
     },
     {
       "cell": "PWCL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "34/g04",
@@ -13531,7 +13531,7 @@
     },
     {
       "cell": "JB20771_18754",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "in3",
       "direction": "in",
       "net": "34/g04",
@@ -15397,7 +15397,7 @@
     {
       "cell": "SB4V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SB4_parallel",
       "raw": "SB4_parallel",
@@ -16225,7 +16225,7 @@
     {
       "cell": "SB3V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SB3_parallel",
       "raw": "SB3_parallel",
@@ -16627,7 +16627,7 @@
     {
       "cell": "PS3O",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/EM1_A_in1",
       "raw": "PS_d",
@@ -16716,7 +16716,7 @@
     },
     {
       "cell": "PYDO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/EM1_A_in1",
@@ -16749,7 +16749,7 @@
     {
       "cell": "SC1V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SC1_parallel",
       "raw": "SC1_parallel",
@@ -17148,7 +17148,7 @@
     },
     {
       "cell": "PYDO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/EM2_A_in1",
@@ -17181,7 +17181,7 @@
     {
       "cell": "SC2V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SC2_parallel",
       "raw": "SC2_parallel",
@@ -17583,7 +17583,7 @@
     {
       "cell": "SC3V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SC3_parallel",
       "raw": "SC3_parallel",
@@ -18030,7 +18030,7 @@
     {
       "cell": "SC4V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/EE0_Y",
       "raw": "SC4_parallel",
@@ -18432,7 +18432,7 @@
     {
       "cell": "SD1V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/EE1_A_in3",
       "raw": "SD1_parallel",
@@ -18849,7 +18849,7 @@
     {
       "cell": "SD2V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SD2_parallel",
       "raw": "SD2_parallel",
@@ -19266,7 +19266,7 @@
     {
       "cell": "SD3V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SD3_parallel",
       "raw": "SD3_parallel",
@@ -19578,7 +19578,7 @@
     {
       "cell": "SD4V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SD4_parallel",
       "raw": "SD4_parallel",
@@ -20046,7 +20046,7 @@
     {
       "cell": "SA1U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20061,7 +20061,7 @@
     {
       "cell": "SA2U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20076,7 +20076,7 @@
     {
       "cell": "SA3U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20091,7 +20091,7 @@
     {
       "cell": "SA4U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20106,7 +20106,7 @@
     {
       "cell": "SB1U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20121,7 +20121,7 @@
     {
       "cell": "SB2U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20136,7 +20136,7 @@
     {
       "cell": "SB3U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20151,7 +20151,7 @@
     {
       "cell": "SB4U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_AB_n",
       "raw": "read_AB_n",
@@ -20183,7 +20183,7 @@
     {
       "cell": "SA1U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20198,7 +20198,7 @@
     {
       "cell": "SA2U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20213,7 +20213,7 @@
     {
       "cell": "SA3U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20228,7 +20228,7 @@
     {
       "cell": "SA4U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20243,7 +20243,7 @@
     {
       "cell": "SB1U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20258,7 +20258,7 @@
     {
       "cell": "SB2U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20273,7 +20273,7 @@
     {
       "cell": "SB3U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20288,7 +20288,7 @@
     {
       "cell": "SB4U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_AB",
       "raw": "qual_AB",
@@ -20521,7 +20521,7 @@
     {
       "cell": "SA1V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -20536,7 +20536,7 @@
     {
       "cell": "SA2V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -20551,7 +20551,7 @@
     {
       "cell": "SA3V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -20566,7 +20566,7 @@
     {
       "cell": "SA4V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -20581,7 +20581,7 @@
     {
       "cell": "SB1V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -20596,7 +20596,7 @@
     {
       "cell": "SB2V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -20611,7 +20611,7 @@
     {
       "cell": "SB3V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -20626,7 +20626,7 @@
     {
       "cell": "SB4V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_AB",
       "raw": "allow_AB",
@@ -21843,7 +21843,7 @@
     {
       "cell": "SB2V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SB2_parallel",
       "raw": "SB2_parallel",
@@ -22008,7 +22008,7 @@
     {
       "cell": "PSQA",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/SB2_parallel",
       "raw": "SB2_parallel",
@@ -22023,7 +22023,7 @@
     {
       "cell": "PSQB",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/SB2_parallel",
       "raw": "SB2_parallel",
@@ -22824,7 +22824,7 @@
     {
       "cell": "SC1U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22839,7 +22839,7 @@
     {
       "cell": "SC2U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22854,7 +22854,7 @@
     {
       "cell": "SC3U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22869,7 +22869,7 @@
     {
       "cell": "SC4U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22884,7 +22884,7 @@
     {
       "cell": "SD1U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22899,7 +22899,7 @@
     {
       "cell": "SD2U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22914,7 +22914,7 @@
     {
       "cell": "SD3U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22929,7 +22929,7 @@
     {
       "cell": "SD4U",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/read_CD_n",
       "raw": "read_CD_n",
@@ -22961,7 +22961,7 @@
     {
       "cell": "SC1U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -22976,7 +22976,7 @@
     {
       "cell": "SC2U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -22991,7 +22991,7 @@
     {
       "cell": "SC3U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -23006,7 +23006,7 @@
     {
       "cell": "SC4U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -23021,7 +23021,7 @@
     {
       "cell": "SD1U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -23036,7 +23036,7 @@
     {
       "cell": "SD2U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -23051,7 +23051,7 @@
     {
       "cell": "SD3U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -23066,7 +23066,7 @@
     {
       "cell": "SD4U",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/qual_CD",
       "raw": "qual_CD",
@@ -23299,7 +23299,7 @@
     {
       "cell": "SC1V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -23314,7 +23314,7 @@
     {
       "cell": "SC2V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -23329,7 +23329,7 @@
     {
       "cell": "SC3V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -23344,7 +23344,7 @@
     {
       "cell": "SC4V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -23359,7 +23359,7 @@
     {
       "cell": "SD1V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -23374,7 +23374,7 @@
     {
       "cell": "SD2V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -23389,7 +23389,7 @@
     {
       "cell": "SD3V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -23404,7 +23404,7 @@
     {
       "cell": "SD4V",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/allow_CD",
       "raw": "allow_CD",
@@ -30192,7 +30192,7 @@
     {
       "cell": "SW6",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SW6_in1",
       "raw": "SW6_in1",
@@ -30252,7 +30252,7 @@
     {
       "cell": "PHGA",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SW6_in1",
       "raw": "PSY_c",
@@ -30267,7 +30267,7 @@
     {
       "cell": "PH4M",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/SW6_in1",
       "raw": "PH4_m1",
@@ -42756,7 +42756,7 @@
     },
     {
       "cell": "MLFO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/MLJ_l3",
@@ -42833,7 +42833,7 @@
     },
     {
       "cell": "MLFO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/MLJ_l0",
@@ -42970,7 +42970,7 @@
     },
     {
       "cell": "MLFO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/MLS_right",
@@ -43141,7 +43141,7 @@
     },
     {
       "cell": "MLH4O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/MLJ_1",
@@ -43440,7 +43440,7 @@
     },
     {
       "cell": "MLH8O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/MLJ_a",
@@ -43688,7 +43688,7 @@
     },
     {
       "cell": "MLBU",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "in2",
       "direction": "in",
       "net": "east/MLJ_e",
@@ -43795,7 +43795,7 @@
     },
     {
       "cell": "MLBU",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "in3",
       "direction": "in",
       "net": "east/MLJ_f",
@@ -44032,7 +44032,7 @@
     },
     {
       "cell": "MLH8O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/MLJ_m0",
@@ -44201,7 +44201,7 @@
     },
     {
       "cell": "MLH8O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/MLJ_m1",
@@ -44327,7 +44327,7 @@
     },
     {
       "cell": "MLBU",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "in1",
       "direction": "in",
       "net": "east/MLS_even",
@@ -44966,7 +44966,7 @@
   "east/MLB2_u": [
     {
       "cell": "MLBU",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "out",
       "direction": "out",
       "net": "east/MLB2_u",
@@ -45976,7 +45976,7 @@
     },
     {
       "cell": "MLH4O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/MLB6_west",
@@ -49968,7 +49968,7 @@
     },
     {
       "cell": "MLH8O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/MLH8_in",
@@ -53013,7 +53013,7 @@
   "east/MH_w": [
     {
       "cell": "MLH4O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/MH_w",
@@ -53045,7 +53045,7 @@
   "east/MH4_qn": [
     {
       "cell": "MLH4O",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/MH4_qn",
@@ -53092,7 +53092,7 @@
   "east/MLFO_n": [
     {
       "cell": "MLFO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/MLFO_n",
@@ -54542,7 +54542,7 @@
     },
     {
       "cell": "JB18843_15127",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PR0_q",
@@ -54745,7 +54745,7 @@
     },
     {
       "cell": "PU3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PR1_q",
@@ -54856,7 +54856,7 @@
     },
     {
       "cell": "PV1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PR2_q",
@@ -56416,7 +56416,7 @@
     },
     {
       "cell": "NE26627_7393",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PF3_copy",
@@ -56698,7 +56698,7 @@
     },
     {
       "cell": "NE27122_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PF4_copy",
@@ -56950,7 +56950,7 @@
     },
     {
       "cell": "NE27618_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PF5_copy",
@@ -57202,7 +57202,7 @@
     },
     {
       "cell": "NE28113_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PF6_copy",
@@ -57895,7 +57895,7 @@
     },
     {
       "cell": "NE26627_7393",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PN3_local",
@@ -58149,7 +58149,7 @@
     },
     {
       "cell": "NE27122_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PN4_local",
@@ -58448,7 +58448,7 @@
     },
     {
       "cell": "NE27618_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PN5_local",
@@ -58777,7 +58777,7 @@
     },
     {
       "cell": "NE28113_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PN6_local",
@@ -58898,6 +58898,21 @@
       "source": "reconstruction/evidence/polling-gen-feeds.csv",
       "status": "traced internal feedback",
       "device_centers": "PL3R_s_load_p@20805,10867 PL3R_s_load_n@20962,10867 PL3R_ctl_b_p@20824,10672 PL3R_drive_p@20824,10641 PL3R_return_b_n@20959,10703 PL3R_drive_n@20959,10649"
+    },
+    {
+      "cell": "PL3R",
+      "kind": "state candidate",
+      "port": "mn",
+      "direction": "in",
+      "net": "east/PL3R_lower_control",
+      "raw": "PL3R_lower_control",
+      "x": "20783",
+      "y": "10895",
+      "feature": "Slave load return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL3R_s_load_p@20805,10867 PL3R_s_load_n@20962,10867"
     }
   ],
   "east/PL3R_mx": [
@@ -58962,6 +58977,21 @@
       "source": "reconstruction/evidence/polling-gen-feeds.csv",
       "status": "traced internal feedback",
       "device_centers": "PL4R_s_load_p@20801,13800 PL4R_s_load_n@20957,13800 PL4R_ctl_b_p@20820,13606 PL4R_drive_p@20820,13575 PL4R_return_b_n@20954,13636 PL4R_drive_n@20954,13582"
+    },
+    {
+      "cell": "PL4R",
+      "kind": "state candidate",
+      "port": "mn",
+      "direction": "in",
+      "net": "east/PL4R_lower_control",
+      "raw": "PL4R_lower_control",
+      "x": "20778",
+      "y": "13827",
+      "feature": "Slave load return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL4R_s_load_p@20801,13800 PL4R_s_load_n@20957,13800"
     }
   ],
   "east/PL4R_mx": [
@@ -59026,6 +59056,21 @@
       "source": "reconstruction/evidence/polling-gen-feeds.csv",
       "status": "traced internal feedback",
       "device_centers": "PL5R_s_load_p@21749,10868 PL5R_s_load_n@21904,10869 PL5R_ctl_b_p@21767,10674 PL5R_drive_p@21767,10643 PL5R_return_b_n@21902,10705 PL5R_drive_n@21901,10650"
+    },
+    {
+      "cell": "PL5R",
+      "kind": "state candidate",
+      "port": "mn",
+      "direction": "in",
+      "net": "east/PL5R_lower_control",
+      "raw": "PL5R_lower_control",
+      "x": "21726",
+      "y": "10896",
+      "feature": "Slave load return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL5R_s_load_p@21749,10868 PL5R_s_load_n@21904,10869"
     }
   ],
   "east/PL5R_mx": [
@@ -59090,6 +59135,21 @@
       "source": "reconstruction/evidence/polling-gen-feeds.csv",
       "status": "traced internal feedback",
       "device_centers": "PL6R_s_load_p@21744,13800 PL6R_s_load_n@21899,13800 PL6R_ctl_b_p@21763,13607 PL6R_drive_p@21762,13576 PL6R_return_b_n@21897,13637 PL6R_drive_n@21897,13582"
+    },
+    {
+      "cell": "PL6R",
+      "kind": "state candidate",
+      "port": "mn",
+      "direction": "in",
+      "net": "east/PL6R_lower_control",
+      "raw": "PL6R_lower_control",
+      "x": "21722",
+      "y": "13828",
+      "feature": "Slave load return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL6R_s_load_p@21744,13800 PL6R_s_load_n@21899,13800"
     }
   ],
   "east/PL6R_mx": [
@@ -59240,7 +59300,7 @@
   "east/PV1_local": [
     {
       "cell": "PV1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV1_local",
@@ -59272,7 +59332,7 @@
   "east/PV1_local2": [
     {
       "cell": "PV1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV1_local2",
@@ -59287,7 +59347,7 @@
     },
     {
       "cell": "PV2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV1_local2",
@@ -59319,7 +59379,7 @@
   "east/PV1_local3": [
     {
       "cell": "PV1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV1_local3",
@@ -59334,7 +59394,7 @@
     },
     {
       "cell": "PV2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV1_local3",
@@ -59573,7 +59633,7 @@
   "east/PV2_local": [
     {
       "cell": "PV2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV2_local",
@@ -59605,7 +59665,7 @@
   "east/RC4_read": [
     {
       "cell": "PV2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/RC4_read",
@@ -59827,7 +59887,7 @@
   "east/PV6_local": [
     {
       "cell": "PV6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV6_local",
@@ -59859,7 +59919,7 @@
   "east/PHV_copy": [
     {
       "cell": "PV6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PHV_copy",
@@ -59921,7 +59981,7 @@
   "east/PV6_local2": [
     {
       "cell": "PV6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV6_local2",
@@ -59936,7 +59996,7 @@
     },
     {
       "cell": "PV7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV6_local2",
@@ -59968,7 +60028,7 @@
   "east/PV6_local3": [
     {
       "cell": "PV6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV6_local3",
@@ -59983,7 +60043,7 @@
     },
     {
       "cell": "PV7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV6_local3",
@@ -60222,7 +60282,7 @@
   "east/PV7_local": [
     {
       "cell": "PV7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV7_local",
@@ -60254,7 +60314,7 @@
   "east/PHU_copy": [
     {
       "cell": "PV7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PHU_copy",
@@ -60476,7 +60536,7 @@
   "east/PV8_local": [
     {
       "cell": "PV8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV8_local",
@@ -60508,7 +60568,7 @@
   "east/NE28615_4906_out": [
     {
       "cell": "PV8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/NE28615_4906_out",
@@ -60555,7 +60615,7 @@
   "east/PU8_local2": [
     {
       "cell": "PV8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU8_local2",
@@ -60570,7 +60630,7 @@
     },
     {
       "cell": "PU8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU8_local2",
@@ -60600,7 +60660,7 @@
     },
     {
       "cell": "JB18843_15127",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU8_local2",
@@ -60617,7 +60677,7 @@
   "east/PU8_local3": [
     {
       "cell": "PV8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU8_local3",
@@ -60632,7 +60692,7 @@
     },
     {
       "cell": "PU8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU8_local3",
@@ -60662,7 +60722,7 @@
     },
     {
       "cell": "JB18843_15127",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU8_local3",
@@ -60901,7 +60961,7 @@
   "east/PU1_local": [
     {
       "cell": "PU1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU1_local",
@@ -60933,7 +60993,7 @@
   "east/IO5_read": [
     {
       "cell": "PU1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/IO5_read",
@@ -60995,7 +61055,7 @@
   "east/PU1_local2": [
     {
       "cell": "PU1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU1_local2",
@@ -61010,7 +61070,7 @@
     },
     {
       "cell": "PU2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU1_local2",
@@ -61025,7 +61085,7 @@
     },
     {
       "cell": "PU3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU1_local2",
@@ -61057,7 +61117,7 @@
   "east/PU1_local3": [
     {
       "cell": "PU1L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU1_local3",
@@ -61072,7 +61132,7 @@
     },
     {
       "cell": "PU2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU1_local3",
@@ -61087,7 +61147,7 @@
     },
     {
       "cell": "PU3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU1_local3",
@@ -61341,7 +61401,7 @@
   "east/PU2_local": [
     {
       "cell": "PU2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU2_local",
@@ -61373,7 +61433,7 @@
   "east/IO3_read": [
     {
       "cell": "PU2L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/IO3_read",
@@ -61580,7 +61640,7 @@
   "east/PU3_local": [
     {
       "cell": "PU3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU3_local",
@@ -61772,7 +61832,7 @@
   "east/PU4_local": [
     {
       "cell": "PU4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU4_local",
@@ -61804,7 +61864,7 @@
   "east/PU4_data": [
     {
       "cell": "PU4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PU4_data",
@@ -61866,7 +61926,7 @@
   "east/PU4_local2": [
     {
       "cell": "PU4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU4_local2",
@@ -61881,7 +61941,7 @@
     },
     {
       "cell": "PU5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU4_local2",
@@ -61896,7 +61956,7 @@
     },
     {
       "cell": "PU6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU4_local2",
@@ -61911,7 +61971,7 @@
     },
     {
       "cell": "PU7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU4_local2",
@@ -61943,7 +62003,7 @@
   "east/PU4_local3": [
     {
       "cell": "PU4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU4_local3",
@@ -61958,7 +62018,7 @@
     },
     {
       "cell": "PU5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU4_local3",
@@ -61973,7 +62033,7 @@
     },
     {
       "cell": "PU6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU4_local3",
@@ -61988,7 +62048,7 @@
     },
     {
       "cell": "PU7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU4_local3",
@@ -62162,7 +62222,7 @@
     {
       "cell": "PJ4G",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PJ4_q",
       "raw": "PJ4_q",
@@ -62209,7 +62269,7 @@
     {
       "cell": "PJ4G",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ4_set",
       "raw": "PJ4_set",
@@ -62395,7 +62455,7 @@
     {
       "cell": "PK4G",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ4_qn",
       "raw": "PJ4_qn",
@@ -62649,7 +62709,7 @@
     {
       "cell": "PK4G",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PK4_q",
       "raw": "PK4_q",
@@ -62964,7 +63024,7 @@
   "east/PU5_local": [
     {
       "cell": "PU5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU5_local",
@@ -62996,7 +63056,7 @@
   "east/PU5_data": [
     {
       "cell": "PU5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PU5_data",
@@ -63123,7 +63183,7 @@
     {
       "cell": "PJ5G",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PJ5_q",
       "raw": "PJ5_q",
@@ -63170,7 +63230,7 @@
     {
       "cell": "PJ5G",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ5_set",
       "raw": "PJ5_set",
@@ -63249,7 +63309,7 @@
     {
       "cell": "PK5G",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ5_qn",
       "raw": "PJ5_qn",
@@ -63503,7 +63563,7 @@
     {
       "cell": "PK5G",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PK5_q",
       "raw": "PK5_q",
@@ -63741,7 +63801,7 @@
   "east/PU6_local": [
     {
       "cell": "PU6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU6_local",
@@ -63773,7 +63833,7 @@
   "east/PU6_data": [
     {
       "cell": "PU6L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PU6_data",
@@ -63900,7 +63960,7 @@
     {
       "cell": "PJ6G",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PJ6_q",
       "raw": "PJ6_q",
@@ -63947,7 +64007,7 @@
     {
       "cell": "PJ6G",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ6_set",
       "raw": "PJ6_set",
@@ -64026,7 +64086,7 @@
     {
       "cell": "PK6G",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ6_qn",
       "raw": "PJ6_qn",
@@ -64280,7 +64340,7 @@
     {
       "cell": "PK6G",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PK6_q",
       "raw": "PK6_q",
@@ -64518,7 +64578,7 @@
   "east/PU7_local": [
     {
       "cell": "PU7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU7_local",
@@ -64550,7 +64610,7 @@
   "east/PU7_data": [
     {
       "cell": "PU7L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PU7_data",
@@ -64677,7 +64737,7 @@
     {
       "cell": "PJ7G",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PJ7_q",
       "raw": "PJ7_q",
@@ -64724,7 +64784,7 @@
     {
       "cell": "PJ7G",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ7_set",
       "raw": "PJ7_set",
@@ -64803,7 +64863,7 @@
     {
       "cell": "PK7G",
       "kind": "OAI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PJ7_qn",
       "raw": "PJ7_qn",
@@ -65057,7 +65117,7 @@
     {
       "cell": "PK7G",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PK7_q",
       "raw": "PK7_q",
@@ -65295,7 +65355,7 @@
   "east/PU8_local": [
     {
       "cell": "PU8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU8_local",
@@ -65327,7 +65387,7 @@
   "east/IO7_read": [
     {
       "cell": "PU8L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/IO7_read",
@@ -65626,7 +65686,7 @@
     },
     {
       "cell": "PV3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV3_data",
@@ -65720,7 +65780,7 @@
     },
     {
       "cell": "PV3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV3_local",
@@ -65737,7 +65797,7 @@
   "east/PV3_select": [
     {
       "cell": "PV3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV3_select",
@@ -65752,7 +65812,7 @@
     },
     {
       "cell": "PV4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV3_select",
@@ -65767,7 +65827,7 @@
     },
     {
       "cell": "PV5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV3_select",
@@ -65799,7 +65859,7 @@
   "east/PV3_active": [
     {
       "cell": "PV3L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV3_active",
@@ -65814,7 +65874,7 @@
     },
     {
       "cell": "PV4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV3_active",
@@ -65829,7 +65889,7 @@
     },
     {
       "cell": "PV5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV3_active",
@@ -66004,7 +66064,7 @@
     },
     {
       "cell": "PV4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV4_data",
@@ -66098,7 +66158,7 @@
     },
     {
       "cell": "PV4L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV4_local",
@@ -66258,7 +66318,7 @@
     },
     {
       "cell": "PV5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV5_data",
@@ -66352,7 +66412,7 @@
     },
     {
       "cell": "PV5L",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV5_local",
@@ -66369,7 +66429,7 @@
   "east/PV6_q": [
     {
       "cell": "PV6Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV6_q",
@@ -66401,7 +66461,7 @@
   "east/PV_bus_a": [
     {
       "cell": "PV6Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66416,7 +66476,7 @@
     },
     {
       "cell": "PV1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66431,7 +66491,7 @@
     },
     {
       "cell": "PU4Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66446,7 +66506,7 @@
     },
     {
       "cell": "PU8Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66461,7 +66521,7 @@
     },
     {
       "cell": "PU1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66476,7 +66536,7 @@
     },
     {
       "cell": "MXQ",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66491,7 +66551,7 @@
     },
     {
       "cell": "JBPV3Q",
-      "kind": "OAI21",
+      "kind": "OAI21_SHORT",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66506,7 +66566,7 @@
     },
     {
       "cell": "S4N5421",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66521,7 +66581,7 @@
     },
     {
       "cell": "NE28710_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_a",
@@ -66538,7 +66598,7 @@
   "east/PV_bus_b": [
     {
       "cell": "PV6Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66568,7 +66628,7 @@
     },
     {
       "cell": "PV1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66598,7 +66658,7 @@
     },
     {
       "cell": "PU4Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66628,7 +66688,7 @@
     },
     {
       "cell": "PU8Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66658,7 +66718,7 @@
     },
     {
       "cell": "PU1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66688,7 +66748,7 @@
     },
     {
       "cell": "MXQ",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66733,7 +66793,7 @@
     },
     {
       "cell": "JBPV3Q",
-      "kind": "OAI21",
+      "kind": "OAI21_SHORT",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66748,7 +66808,7 @@
     },
     {
       "cell": "S4N5421",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66793,7 +66853,7 @@
     },
     {
       "cell": "NE28710_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV_bus_b",
@@ -66810,7 +66870,7 @@
   "east/PV6_z": [
     {
       "cell": "PV6Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV6_z",
@@ -66825,7 +66885,7 @@
     },
     {
       "cell": "PV6G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV6_z",
@@ -66887,7 +66947,7 @@
     },
     {
       "cell": "PV6G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV6_j",
@@ -66904,7 +66964,7 @@
   "east/PV6_g": [
     {
       "cell": "PV6G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV6_g",
@@ -66936,7 +66996,7 @@
   "east/PV_bus_d": [
     {
       "cell": "PV6G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
@@ -66951,7 +67011,7 @@
     },
     {
       "cell": "PV1G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
@@ -66966,7 +67026,7 @@
     },
     {
       "cell": "PU4G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
@@ -66981,7 +67041,7 @@
     },
     {
       "cell": "PU8G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
@@ -66996,8 +67056,8 @@
     },
     {
       "cell": "PU1G",
-      "kind": "AOI21",
-      "port": "in3",
+      "kind": "AOI21_RX",
+      "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
       "raw": "PV_bus_d",
@@ -67011,8 +67071,8 @@
     },
     {
       "cell": "MXG",
-      "kind": "AOI21",
-      "port": "in3",
+      "kind": "AOI21_RX",
+      "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
       "raw": "MX_d",
@@ -67026,7 +67086,7 @@
     },
     {
       "cell": "JBPV2G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
@@ -67056,7 +67116,7 @@
     },
     {
       "cell": "NE28278_7395",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PV_bus_d",
@@ -67073,7 +67133,7 @@
   "east/PV1_q": [
     {
       "cell": "PV1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV1_q",
@@ -67105,7 +67165,7 @@
   "east/PV1_z": [
     {
       "cell": "PV1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV1_z",
@@ -67120,7 +67180,7 @@
     },
     {
       "cell": "PV1G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV1_z",
@@ -67182,7 +67242,7 @@
     },
     {
       "cell": "PV1G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV1_j",
@@ -67199,7 +67259,7 @@
   "east/PV1_g": [
     {
       "cell": "PV1G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV1_g",
@@ -67231,7 +67291,7 @@
   "east/PU4_q": [
     {
       "cell": "PU4Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU4_q",
@@ -67263,7 +67323,7 @@
   "east/PU4_z": [
     {
       "cell": "PU4Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU4_z",
@@ -67278,7 +67338,7 @@
     },
     {
       "cell": "PU4G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU4_z",
@@ -67340,7 +67400,7 @@
     },
     {
       "cell": "PU4G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU4_j",
@@ -67357,7 +67417,7 @@
   "east/PU4_g": [
     {
       "cell": "PU4G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU4_g",
@@ -67389,7 +67449,7 @@
   "east/PU8_q": [
     {
       "cell": "PU8Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU8_q",
@@ -67421,7 +67481,7 @@
   "east/PU8_z": [
     {
       "cell": "PU8Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU8_z",
@@ -67436,7 +67496,7 @@
     },
     {
       "cell": "PU8G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU8_z",
@@ -67498,7 +67558,7 @@
     },
     {
       "cell": "PU8G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU8_j",
@@ -67515,7 +67575,7 @@
   "east/PU8_g": [
     {
       "cell": "PU8G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU8_g",
@@ -67547,7 +67607,7 @@
   "east/PU1_q": [
     {
       "cell": "PU1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU1_q",
@@ -67579,7 +67639,7 @@
   "east/PU1_z": [
     {
       "cell": "PU1Q",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PU1_z",
@@ -67594,7 +67654,7 @@
     },
     {
       "cell": "PU1G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PU1_z",
@@ -67656,8 +67716,8 @@
     },
     {
       "cell": "PU1G",
-      "kind": "AOI21",
-      "port": "in1",
+      "kind": "AOI21_RX",
+      "port": "in3",
       "direction": "in",
       "net": "east/PU1_j",
       "raw": "PU1_j",
@@ -67673,7 +67733,7 @@
   "east/PU1_g": [
     {
       "cell": "PU1G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PU1_g",
@@ -67705,7 +67765,7 @@
   "east/MX_q": [
     {
       "cell": "MXQ",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/MX_q",
@@ -67752,7 +67812,7 @@
     },
     {
       "cell": "MXQ",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/MD5_input",
@@ -67767,7 +67827,7 @@
     },
     {
       "cell": "MXG",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/MD5_input",
@@ -67799,7 +67859,7 @@
     },
     {
       "cell": "MXL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/MX_local2",
@@ -67846,8 +67906,8 @@
     },
     {
       "cell": "MXG",
-      "kind": "AOI21",
-      "port": "in1",
+      "kind": "AOI21_RX",
+      "port": "in3",
       "direction": "in",
       "net": "east/MX_j",
       "raw": "MX_j",
@@ -67895,7 +67955,7 @@
   "east/MX_g": [
     {
       "cell": "MXG",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/MX_g",
@@ -67942,7 +68002,7 @@
     },
     {
       "cell": "MXL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/MX_local3",
@@ -67959,7 +68019,7 @@
   "east/MX_local": [
     {
       "cell": "MXL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/MX_local",
@@ -67991,7 +68051,7 @@
   "east/MB_copy": [
     {
       "cell": "MXL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/MB_copy",
@@ -68644,7 +68704,7 @@
     },
     {
       "cell": "JBPV2G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PV3_z",
@@ -68659,7 +68719,7 @@
     },
     {
       "cell": "JBPV3Q",
-      "kind": "OAI21",
+      "kind": "OAI21_SHORT",
       "port": "in3",
       "direction": "in",
       "net": "east/PV3_z",
@@ -71921,7 +71981,7 @@
     {
       "cell": "PHJO",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PY4_n",
       "raw": "PHJ_x",
@@ -72301,7 +72361,7 @@
     {
       "cell": "PS3O",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PS3_v",
       "raw": "PS3_v",
@@ -72811,7 +72871,7 @@
     {
       "cell": "PSQA",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PSR_zero",
       "raw": "PSR_zero",
@@ -74025,7 +74085,7 @@
     {
       "cell": "PHDO",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PYH_v",
       "raw": "PHD_o1",
@@ -74264,7 +74324,7 @@
     {
       "cell": "PHGA",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PSQ_second",
       "raw": "PHG_east",
@@ -74356,7 +74416,7 @@
     {
       "cell": "PH4M",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PH4_m3",
       "raw": "PH4_m3",
@@ -74690,7 +74750,7 @@
     },
     {
       "cell": "PYDO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PYD_o",
@@ -74707,7 +74767,7 @@
   "east/PYD_z": [
     {
       "cell": "PYDO",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PYD_z",
@@ -75309,7 +75369,7 @@
     },
     {
       "cell": "PWCL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PWC_n",
@@ -75341,7 +75401,7 @@
   "east/PWC_zero": [
     {
       "cell": "PWCL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/PWC_zero",
@@ -75388,7 +75448,7 @@
   "east/PWC_both": [
     {
       "cell": "PWCL",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/PWC_both",
@@ -75450,7 +75510,7 @@
     },
     {
       "cell": "JB20771_18754",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "in2",
       "direction": "in",
       "net": "east/PWC_pair_n",
@@ -79227,7 +79287,7 @@
     {
       "cell": "PSQB",
       "kind": "AOI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PSQ_top",
       "raw": "PSQ_top",
@@ -81913,7 +81973,7 @@
     {
       "cell": "PHCA",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PSX_g",
       "raw": "PSX_g",
@@ -82295,7 +82355,7 @@
     {
       "cell": "PH4O",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PH4_vout",
       "raw": "PH4_vout",
@@ -82342,7 +82402,7 @@
     {
       "cell": "PH4V",
       "kind": "OAI21",
-      "port": "in1",
+      "port": "in3",
       "direction": "in",
       "net": "east/PH4_zero",
       "raw": "PH4_zero",
@@ -83663,7 +83723,7 @@
     {
       "cell": "PH1A",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/PH1_product",
       "raw": "PH1_product",
@@ -85693,7 +85753,7 @@
     },
     {
       "cell": "RCKA",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "out",
       "direction": "out",
       "net": "east/RCK_input",
@@ -85710,8 +85770,8 @@
   "east/RCK_gate1": [
     {
       "cell": "RCKA",
-      "kind": "AOI21",
-      "port": "in1",
+      "kind": "AOI21_BAR",
+      "port": "in3",
       "direction": "in",
       "net": "east/RCK_gate1",
       "raw": "RCK_gate1",
@@ -85727,7 +85787,7 @@
   "east/RCK_gate2": [
     {
       "cell": "RCKA",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "in2",
       "direction": "in",
       "net": "east/RCK_gate2",
@@ -85774,8 +85834,8 @@
   "east/RCK_gate3": [
     {
       "cell": "RCKA",
-      "kind": "AOI21",
-      "port": "in3",
+      "kind": "AOI21_BAR",
+      "port": "in1",
       "direction": "in",
       "net": "east/RCK_gate3",
       "raw": "RCK_gate3",
@@ -86561,7 +86621,7 @@
     },
     {
       "cell": "JBPV2G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/PV3_g",
@@ -86738,7 +86798,7 @@
     },
     {
       "cell": "JB18843_15127",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/JB18843_15127_out",
@@ -86787,7 +86847,7 @@
   "east/JB20770_18872_out": [
     {
       "cell": "JB20771_18754",
-      "kind": "AOI21",
+      "kind": "AOI21_BAR",
       "port": "in1",
       "direction": "in",
       "net": "east/JB20770_18872_out",
@@ -87415,7 +87475,7 @@
     {
       "cell": "JB23268_20398",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/JB23265_20538_out",
       "raw": "JB23268_20398_in3",
@@ -87560,7 +87620,7 @@
     {
       "cell": "JB24124_19276",
       "kind": "AOI21",
-      "port": "in3",
+      "port": "in1",
       "direction": "in",
       "net": "east/JB24122_19440_out",
       "raw": "JB24124_19276_in3",
@@ -88463,7 +88523,7 @@
   "east/PV3_j": [
     {
       "cell": "JBPV2G",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/PV3_j",
@@ -88525,7 +88585,7 @@
     },
     {
       "cell": "JBPV3Q",
-      "kind": "OAI21",
+      "kind": "OAI21_SHORT",
       "port": "out",
       "direction": "out",
       "net": "east/PV3_q",
@@ -97884,7 +97944,7 @@
   "east/S4N5538_out": [
     {
       "cell": "S4N5421",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/S4N5538_out",
@@ -97914,7 +97974,7 @@
     },
     {
       "cell": "S4N5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/S4N5538_out",
@@ -97929,7 +97989,7 @@
     },
     {
       "cell": "S4N6334",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/S4N5538_out",
@@ -97944,7 +98004,7 @@
     },
     {
       "cell": "S4N6890",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/S4N5538_out",
@@ -97959,7 +98019,7 @@
     },
     {
       "cell": "S4M5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/S4N5538_out",
@@ -97976,7 +98036,7 @@
   "east/S4N5421_out": [
     {
       "cell": "S4N5421",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/S4N5421_out",
@@ -98117,7 +98177,7 @@
   "east/S4N6234_out": [
     {
       "cell": "S4N5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/S4N6234_out",
@@ -98194,7 +98254,7 @@
   "east/S4N5246_out": [
     {
       "cell": "S4N5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/S4N5246_out",
@@ -98209,7 +98269,7 @@
     },
     {
       "cell": "S4N6334",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/S4N5246_out",
@@ -98224,7 +98284,7 @@
     },
     {
       "cell": "S4N6890",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/S4N5246_out",
@@ -98256,7 +98316,7 @@
   "east/S4N5737_out": [
     {
       "cell": "S4N5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/S4N5737_out",
@@ -98367,7 +98427,7 @@
     },
     {
       "cell": "S4M5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/S4N6116_out",
@@ -98463,7 +98523,7 @@
   "east/S4MB7412_out": [
     {
       "cell": "S4N6334",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in1",
       "direction": "in",
       "net": "east/S4MB7412_out",
@@ -98510,7 +98570,7 @@
   "east/S4N6334_out": [
     {
       "cell": "S4N6334",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/S4N6334_out",
@@ -98697,6 +98757,21 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred via rim-feeds.csv",
       "device_centers": "S4M6741_p3@6915,6826 S4M6741_n3@6916,6974"
+    },
+    {
+      "cell": "S4MB7412",
+      "kind": "folded pair",
+      "port": "in2",
+      "direction": "in",
+      "net": "east/S4N6833_out",
+      "raw": "S4MB7412_in2",
+      "x": "7418",
+      "y": "6836",
+      "feature": "data finger / folded pair",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "West contact (7426,6618) via x7310 to (6869,6524), provisional/inferred",
+      "device_centers": "S4MB7412_bp5@7418,6836 S4MB7412_bn5@7418,6940"
     }
   ],
   "east/S4N6760_out": [
@@ -98733,21 +98808,6 @@
   ],
   "east/S4M6741_out": [
     {
-      "cell": "S4N6890",
-      "kind": "OAI21",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4M6741_out",
-      "raw": "S4N6890_in1",
-      "x": "6969",
-      "y": "6359",
-      "feature": "projected gate stripe / north bank",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred shared gate line",
-      "device_centers": "S4N6890_p1@6969,6359 S4N6890_n1@6978,6249"
-    },
-    {
       "cell": "S4M6741",
       "kind": "AOI2222",
       "port": "out",
@@ -98761,36 +98821,6 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred from bank return",
       "device_centers": "S4M6741_p1@6977,6826 S4M6741_p2@6946,6826 S4M6741_n2@6946,6974 S4M6741_n3@6916,6974 S4M6741_n6@6823,6974 S4M6741_n7@6793,6974"
-    },
-    {
-      "cell": "S4N7173",
-      "kind": "NAND3",
-      "port": "in3",
-      "direction": "in",
-      "net": "east/S4M6741_out",
-      "raw": "S4N7173_in3",
-      "x": "7256",
-      "y": "6355",
-      "feature": "gate stripe / north-cuts",
-      "edge_y": "",
-      "source": "inputs/scans",
-      "status": "Gate contacts at (7256,6125) and (7256,6478). Return via x7395 provisional/inferred.",
-      "device_centers": "S4N7173_p3@7256,6355 S4N7173_n3@7256,6246"
-    },
-    {
-      "cell": "S4N8031",
-      "kind": "NAND2",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4M6741_out",
-      "raw": "S4N8031_in1",
-      "x": "8048",
-      "y": "6355",
-      "feature": "gate stripe / north-cuts",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4N8031_p1@8048,6355 S4N8031_n1@8048,6246"
     },
     {
       "cell": "S4M6990",
@@ -98811,7 +98841,7 @@
   "east/S4N6890_out": [
     {
       "cell": "S4N6890",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/S4N6890_out",
@@ -99045,49 +99075,19 @@
       "device_centers": "S4N7390_p1@7409,6359 S4N7390_n1@7409,6249"
     },
     {
-      "cell": "S4M6741",
-      "kind": "AOI2222",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4N7390_out",
-      "raw": "S4M6741_in1",
-      "x": "6977",
-      "y": "6826",
-      "feature": "projected gate stripe / north bank",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4M6741_p1@6977,6826 S4M6741_n1@6970,6974"
-    },
-    {
-      "cell": "S4N7008",
-      "kind": "INV",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4N7390_out",
-      "raw": "S4N7008_in1",
-      "x": "7039",
-      "y": "6355",
-      "feature": "gate stripe / north-cuts",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4N7008_p1@7039,6355 S4N7008_n1@7039,6246"
-    },
-    {
-      "cell": "S4MB7412",
+      "cell": "S4MB8119",
       "kind": "folded pair",
       "port": "in2",
       "direction": "in",
       "net": "east/S4N7390_out",
-      "raw": "S4MB7412_in2",
-      "x": "7418",
+      "raw": "S4MB8119_in2",
+      "x": "8136",
       "y": "6836",
       "feature": "data finger / folded pair",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4MB7412_bp5@7418,6836 S4MB7412_bn5@7418,6940"
+      "source": "inputs/scans",
+      "status": "East step at y6501 to (7450,6618) and (8052,6618), folded landing via y6688, provisional/inferred",
+      "device_centers": "S4MB8119_bp5@8136,6836 S4MB8119_bn5@8136,6940"
     }
   ],
   "east/S4N7317_out": [
@@ -100810,7 +100810,7 @@
   "east/S4M5737_in3": [
     {
       "cell": "S4M5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/S4M5737_in3",
@@ -100827,7 +100827,7 @@
   "east/S4M5737_out": [
     {
       "cell": "S4M5737",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/S4M5737_out",
@@ -100967,6 +100967,21 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred, see rim-feeds and north-branches",
       "device_centers": "S4M6741_p7@6791,6826 S4M6741_n7@6793,6974"
+    },
+    {
+      "cell": "S4N7008",
+      "kind": "INV",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/S4M6741_in7",
+      "raw": "S4N7008_in1",
+      "x": "7039",
+      "y": "6355",
+      "feature": "gate stripe / north-cuts",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "West arm from (7039,6594) to x5716, provisional/inferred",
+      "device_centers": "S4N7008_p1@7039,6355 S4N7008_n1@7039,6246"
     }
   ],
   "east/S4MB6416_out": [
@@ -104477,21 +104492,6 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred via rim-feeds.csv",
       "device_centers": "S4NB7705_bp5@7718,6355 S4NB7705_bn5@7718,6246"
-    },
-    {
-      "cell": "S4MB8119",
-      "kind": "folded pair",
-      "port": "in2",
-      "direction": "in",
-      "net": "east/S4N7442_out",
-      "raw": "S4MB8119_in2",
-      "x": "8136",
-      "y": "6836",
-      "feature": "data finger / folded pair",
-      "edge_y": "",
-      "source": "inputs/scans",
-      "status": "Turn at (8052,6618) to folded input via y6688, provisional/inferred",
-      "device_centers": "S4MB8119_bp5@8136,6836 S4MB8119_bn5@8136,6940"
     }
   ],
   "east/S4NB7705_out": [
@@ -104682,6 +104682,66 @@
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred end collar / folded pair",
       "device_centers": "S4MB8119_ap1@8423,6836 S4MB8119_an1@8423,6940"
+    },
+    {
+      "cell": "S4M6741",
+      "kind": "AOI2222",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/S4MB8119_out",
+      "raw": "S4M6741_in1",
+      "x": "6977",
+      "y": "6826",
+      "feature": "projected gate stripe / north bank",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "South gate finger to (6977,7090), x7395 return via y6594, provisional/inferred",
+      "device_centers": "S4M6741_p1@6977,6826 S4M6741_n1@6970,6974"
+    },
+    {
+      "cell": "S4N7173",
+      "kind": "NAND3",
+      "port": "in3",
+      "direction": "in",
+      "net": "east/S4MB8119_out",
+      "raw": "S4N7173_in3",
+      "x": "7256",
+      "y": "6355",
+      "feature": "gate stripe / north-cuts",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Gate contacts at (7256,6125) and (7256,6478), x7395 return via y6594, provisional/inferred",
+      "device_centers": "S4N7173_p3@7256,6355 S4N7173_n3@7256,6246"
+    },
+    {
+      "cell": "S4N6890",
+      "kind": "OAI21_RX",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/S4MB8119_out",
+      "raw": "S4N6890_in1",
+      "x": "6969",
+      "y": "6359",
+      "feature": "projected gate stripe / north bank",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Shared y6125 gate line with S4N7173.in3, provisional/inferred",
+      "device_centers": "S4N6890_p1@6969,6359 S4N6890_n1@6978,6249"
+    },
+    {
+      "cell": "S4N8031",
+      "kind": "NAND2",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/S4MB8119_out",
+      "raw": "S4N8031_in1",
+      "x": "8048",
+      "y": "6355",
+      "feature": "gate stripe / north-cuts",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Shared y6102 gate line via (6978,6478), provisional/inferred",
+      "device_centers": "S4N8031_p1@8048,6355 S4N8031_n1@8048,6246"
     }
   ],
   "east/S4MB7034_out": [
@@ -109143,7 +109203,7 @@
     },
     {
       "cell": "NE26627_7393",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/NE28645_7395_out",
@@ -109158,7 +109218,7 @@
     },
     {
       "cell": "NE27122_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/NE28645_7395_out",
@@ -109173,7 +109233,7 @@
     },
     {
       "cell": "NE27618_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/NE28645_7395_out",
@@ -109188,7 +109248,7 @@
     },
     {
       "cell": "NE28113_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/NE28645_7395_out",
@@ -109220,7 +109280,7 @@
     },
     {
       "cell": "NE26627_7393",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/NE28241_7396_out",
@@ -109235,7 +109295,7 @@
     },
     {
       "cell": "NE27122_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/NE28241_7396_out",
@@ -109250,7 +109310,7 @@
     },
     {
       "cell": "NE27618_7395",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/NE28241_7396_out",
@@ -109265,7 +109325,7 @@
     },
     {
       "cell": "NE28113_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/NE28241_7396_out",
@@ -109297,7 +109357,7 @@
     },
     {
       "cell": "NE28278_7395",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/NE28278_7395_out",
@@ -109314,7 +109374,7 @@
   "east/NE28710_7396_in3": [
     {
       "cell": "NE28710_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/NE28710_7396_in3",
@@ -109329,7 +109389,7 @@
     },
     {
       "cell": "NE28278_7395",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in2",
       "direction": "in",
       "net": "east/NE28710_7396_in3",
@@ -109346,7 +109406,7 @@
   "east/NE28710_7396_out": [
     {
       "cell": "NE28710_7396",
-      "kind": "OAI21",
+      "kind": "OAI21_RX",
       "port": "out",
       "direction": "out",
       "net": "east/NE28710_7396_out",
@@ -109393,7 +109453,7 @@
     },
     {
       "cell": "NE28278_7395",
-      "kind": "AOI21",
+      "kind": "AOI21_RX",
       "port": "in3",
       "direction": "in",
       "net": "east/NE28476_7396_out",
@@ -114382,6 +114442,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SA1R_s_load_p@26401,20199 SA1R_s_load_n@26559,20199"
+    },
+    {
+      "cell": "SA1R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SA1R_lower_control",
+      "raw": "SA1R_mf",
+      "x": "26446",
+      "y": "20607",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA1R_m_hold_p@26403,20586 SA1R_m_hold_n@26543,20586"
     }
   ],
   "east/SA2R_s": [
@@ -114478,6 +114553,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SA2R_s_load_p@26400,21657 SA2R_s_load_n@26556,21657"
+    },
+    {
+      "cell": "SA2R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SA2R_lower_control",
+      "raw": "SA2R_mf",
+      "x": "26444",
+      "y": "22065",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA2R_m_hold_p@26401,22044 SA2R_m_hold_n@26542,22044"
     }
   ],
   "east/SA3R_sx": [
@@ -114702,6 +114792,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SA4R_s_load_p@26401,24576 SA4R_s_load_n@26557,24576"
+    },
+    {
+      "cell": "SA4R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SA4R_lower_control",
+      "raw": "SA4R_mf",
+      "x": "26445",
+      "y": "24983",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA4R_m_hold_p@26403,24962 SA4R_m_hold_n@26544,24963"
     }
   ],
   "east/SB1R_s": [
@@ -114798,6 +114903,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SB1R_s_load_p@27508,20201 SB1R_s_load_n@27665,20201"
+    },
+    {
+      "cell": "SB1R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SB1R_lower_control",
+      "raw": "SB1R_mf",
+      "x": "27553",
+      "y": "20609",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB1R_m_hold_p@27510,20589 SB1R_m_hold_n@27651,20589"
     }
   ],
   "east/SB2R_sx": [
@@ -115118,6 +115238,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SB4R_s_load_p@27510,24582 SB4R_s_load_n@27666,24582"
+    },
+    {
+      "cell": "SB4R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SB4R_lower_control",
+      "raw": "SB4R_mf",
+      "x": "27555",
+      "y": "24990",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB4R_m_hold_p@27514,24968 SB4R_m_hold_n@27654,24969"
     }
   ],
   "east/SC1R_sx": [
@@ -115246,6 +115381,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SC1R_s_load_p@27873,20201 SC1R_s_load_n@28029,20202"
+    },
+    {
+      "cell": "SC1R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SC1R_lower_control",
+      "raw": "SC1R_mf",
+      "x": "27917",
+      "y": "20609",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC1R_m_hold_p@27875,20588 SC1R_m_hold_n@28014,20589"
     }
   ],
   "east/SC2R_sx": [
@@ -115374,6 +115524,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SC2R_s_load_p@27867,21655 SC2R_s_load_n@28023,21656"
+    },
+    {
+      "cell": "SC2R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SC2R_lower_control",
+      "raw": "SC2R_mf",
+      "x": "27912",
+      "y": "22064",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC2R_m_hold_p@27869,22042 SC2R_m_hold_n@28008,22042"
     }
   ],
   "east/SC3R_s": [
@@ -115470,6 +115635,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SC3R_s_load_p@27865,23113 SC3R_s_load_n@28021,23113"
+    },
+    {
+      "cell": "SC3R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SC3R_lower_control",
+      "raw": "SC3R_mf",
+      "x": "27910",
+      "y": "23520",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC3R_m_hold_p@27867,23498 SC3R_m_hold_n@28007,23499"
     }
   ],
   "east/SC4R_sx": [
@@ -115598,6 +115778,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SC4R_s_load_p@27874,24582 SC4R_s_load_n@28030,24582"
+    },
+    {
+      "cell": "SC4R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SC4R_lower_control",
+      "raw": "SC4R_mf",
+      "x": "27919",
+      "y": "24990",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC4R_m_hold_p@27878,24969 SC4R_m_hold_n@28018,24969"
     }
   ],
   "east/SD1R_s": [
@@ -115694,6 +115889,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SD1R_s_load_p@28999,20199 SD1R_s_load_n@29156,20200"
+    },
+    {
+      "cell": "SD1R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SD1R_lower_control",
+      "raw": "SD1R_mf",
+      "x": "29043",
+      "y": "20607",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD1R_m_hold_p@29000,20586 SD1R_m_hold_n@29140,20586"
     }
   ],
   "east/SD2R_sx": [
@@ -115822,6 +116032,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SD2R_s_load_p@28997,21657 SD2R_s_load_n@29153,21658"
+    },
+    {
+      "cell": "SD2R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SD2R_lower_control",
+      "raw": "SD2R_mf",
+      "x": "29041",
+      "y": "22065",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD2R_m_hold_p@28999,22044 SD2R_m_hold_n@29138,22044"
     }
   ],
   "east/SD3R_sx": [
@@ -115950,6 +116175,21 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SD3R_s_load_p@28994,23116 SD3R_s_load_n@29149,23116"
+    },
+    {
+      "cell": "SD3R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SD3R_lower_control",
+      "raw": "SD3R_mf",
+      "x": "29039",
+      "y": "23524",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD3R_m_hold_p@28999,23503 SD3R_m_hold_n@29138,23503"
     }
   ],
   "east/SD4R_sx": [
@@ -116078,6 +116318,990 @@
       "source": "reconstruction/devices.csv + inputs/scans",
       "status": "provisional/inferred C1 control feedback",
       "device_centers": "SD4R_s_load_p@29003,24581 SD4R_s_load_n@29159,24581"
+    },
+    {
+      "cell": "SD4R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SD4R_lower_control",
+      "raw": "SD4R_mf",
+      "x": "29047",
+      "y": "24989",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD4R_m_hold_p@29004,24968 SD4R_m_hold_n@29144,24968"
+    }
+  ],
+  "east/PL3R_strap": [
+    {
+      "cell": "PL3R",
+      "kind": "state candidate",
+      "port": "ctl_a",
+      "direction": "in",
+      "net": "east/PL3R_strap",
+      "raw": "vdd",
+      "x": "21047",
+      "y": "11030",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL3R_ctl_a_p@20833,11029 PL3R_ctl_a_n@20946,11037"
+    },
+    {
+      "cell": "PL3R",
+      "kind": "state candidate",
+      "port": "aux",
+      "direction": "in",
+      "net": "east/PL3R_strap",
+      "raw": "vdd",
+      "x": "21047",
+      "y": "10767",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL3R_aux_inv_p@20806,10764 PL3R_aux_inv_n@20962,10765"
+    },
+    {
+      "cell": "PL3R",
+      "kind": "state candidate",
+      "port": "ctl_b",
+      "direction": "in",
+      "net": "east/PL3R_strap",
+      "raw": "vdd",
+      "x": "21047",
+      "y": "10681",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL3R_ctl_b_p@20824,10672 PL3R_ctl_b_n@20959,10672"
+    }
+  ],
+  "east/PL3R_upper_control": [
+    {
+      "cell": "PL3R",
+      "kind": "state candidate",
+      "port": "lo",
+      "direction": "out",
+      "net": "east/PL3R_upper_control",
+      "raw": "PL3R_upper_control",
+      "x": "20863",
+      "y": "11078",
+      "feature": "Upper control drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL3R_sense_p@20833,11060 PL3R_ctl_a_p@20833,11029 PL3R_sense_n@20946,11060 PL3R_return_a_n@20946,11006"
+    },
+    {
+      "cell": "PL3R",
+      "kind": "state candidate",
+      "port": "sn",
+      "direction": "in",
+      "net": "east/PL3R_upper_control",
+      "raw": "PL3R_upper_control",
+      "x": "20898",
+      "y": "10814",
+      "feature": "Slave hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL3R_s_hold_p@20805,10835 PL3R_s_hold_n@20962,10836"
+    }
+  ],
+  "east/PL4R_strap": [
+    {
+      "cell": "PL4R",
+      "kind": "state candidate",
+      "port": "ctl_a",
+      "direction": "in",
+      "net": "east/PL4R_strap",
+      "raw": "vdd",
+      "x": "21042",
+      "y": "13962",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL4R_ctl_a_p@20828,13962 PL4R_ctl_a_n@20941,13970"
+    },
+    {
+      "cell": "PL4R",
+      "kind": "state candidate",
+      "port": "aux",
+      "direction": "in",
+      "net": "east/PL4R_strap",
+      "raw": "vdd",
+      "x": "21042",
+      "y": "13699",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL4R_aux_inv_p@20801,13697 PL4R_aux_inv_n@20957,13697"
+    },
+    {
+      "cell": "PL4R",
+      "kind": "state candidate",
+      "port": "ctl_b",
+      "direction": "in",
+      "net": "east/PL4R_strap",
+      "raw": "vdd",
+      "x": "21042",
+      "y": "13613",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL4R_ctl_b_p@20820,13606 PL4R_ctl_b_n@20954,13605"
+    }
+  ],
+  "east/PL4R_upper_control": [
+    {
+      "cell": "PL4R",
+      "kind": "state candidate",
+      "port": "lo",
+      "direction": "out",
+      "net": "east/PL4R_upper_control",
+      "raw": "PL4R_upper_control",
+      "x": "20858",
+      "y": "14010",
+      "feature": "Upper control drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL4R_sense_p@20828,13993 PL4R_ctl_a_p@20828,13962 PL4R_sense_n@20941,13993 PL4R_return_a_n@20941,13939"
+    },
+    {
+      "cell": "PL4R",
+      "kind": "state candidate",
+      "port": "sn",
+      "direction": "in",
+      "net": "east/PL4R_upper_control",
+      "raw": "PL4R_upper_control",
+      "x": "20893",
+      "y": "13746",
+      "feature": "Slave hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL4R_s_hold_p@20801,13768 PL4R_s_hold_n@20957,13769"
+    }
+  ],
+  "east/PL5R_strap": [
+    {
+      "cell": "PL5R",
+      "kind": "state candidate",
+      "port": "ctl_a",
+      "direction": "in",
+      "net": "east/PL5R_strap",
+      "raw": "vdd",
+      "x": "21990",
+      "y": "11031",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL5R_ctl_a_p@21776,11031 PL5R_ctl_a_n@21889,11039"
+    },
+    {
+      "cell": "PL5R",
+      "kind": "state candidate",
+      "port": "aux",
+      "direction": "in",
+      "net": "east/PL5R_strap",
+      "raw": "vdd",
+      "x": "21990",
+      "y": "10768",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL5R_aux_inv_p@21749,10766 PL5R_aux_inv_n@21904,10766"
+    },
+    {
+      "cell": "PL5R",
+      "kind": "state candidate",
+      "port": "ctl_b",
+      "direction": "in",
+      "net": "east/PL5R_strap",
+      "raw": "vdd",
+      "x": "21990",
+      "y": "10682",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL5R_ctl_b_p@21767,10674 PL5R_ctl_b_n@21901,10673"
+    }
+  ],
+  "east/PL5R_upper_control": [
+    {
+      "cell": "PL5R",
+      "kind": "state candidate",
+      "port": "lo",
+      "direction": "out",
+      "net": "east/PL5R_upper_control",
+      "raw": "PL5R_upper_control",
+      "x": "21806",
+      "y": "11079",
+      "feature": "Upper control drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL5R_sense_p@21776,11061 PL5R_ctl_a_p@21776,11031 PL5R_sense_n@21889,11062 PL5R_return_a_n@21889,11008"
+    },
+    {
+      "cell": "PL5R",
+      "kind": "state candidate",
+      "port": "sn",
+      "direction": "in",
+      "net": "east/PL5R_upper_control",
+      "raw": "PL5R_upper_control",
+      "x": "21841",
+      "y": "10815",
+      "feature": "Slave hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL5R_s_hold_p@21749,10837 PL5R_s_hold_n@21905,10838"
+    }
+  ],
+  "east/PL6R_strap": [
+    {
+      "cell": "PL6R",
+      "kind": "state candidate",
+      "port": "ctl_a",
+      "direction": "in",
+      "net": "east/PL6R_strap",
+      "raw": "vdd",
+      "x": "21986",
+      "y": "13963",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL6R_ctl_a_p@21770,13962 PL6R_ctl_a_n@21884,13970"
+    },
+    {
+      "cell": "PL6R",
+      "kind": "state candidate",
+      "port": "aux",
+      "direction": "in",
+      "net": "east/PL6R_strap",
+      "raw": "vdd",
+      "x": "21986",
+      "y": "13700",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL6R_aux_inv_p@21745,13698 PL6R_aux_inv_n@21899,13698"
+    },
+    {
+      "cell": "PL6R",
+      "kind": "state candidate",
+      "port": "ctl_b",
+      "direction": "in",
+      "net": "east/PL6R_strap",
+      "raw": "vdd",
+      "x": "21986",
+      "y": "13614",
+      "feature": "East strap contact",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred p-side supply tie",
+      "device_centers": "PL6R_ctl_b_p@21763,13607 PL6R_ctl_b_n@21897,13605"
+    }
+  ],
+  "east/PL6R_upper_control": [
+    {
+      "cell": "PL6R",
+      "kind": "state candidate",
+      "port": "lo",
+      "direction": "out",
+      "net": "east/PL6R_upper_control",
+      "raw": "PL6R_upper_control",
+      "x": "21802",
+      "y": "14011",
+      "feature": "Upper control drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL6R_sense_p@21770,13993 PL6R_ctl_a_p@21770,13962 PL6R_sense_n@21883,13993 PL6R_return_a_n@21884,13939"
+    },
+    {
+      "cell": "PL6R",
+      "kind": "state candidate",
+      "port": "sn",
+      "direction": "in",
+      "net": "east/PL6R_upper_control",
+      "raw": "PL6R_upper_control",
+      "x": "21837",
+      "y": "13747",
+      "feature": "Slave hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "PL6R_s_hold_p@21744,13769 PL6R_s_hold_n@21900,13769"
+    }
+  ],
+  "east/SA1R_mx": [
+    {
+      "cell": "SA1R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SA1R_mx",
+      "raw": "SA1R_mx",
+      "x": "26503",
+      "y": "20572",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA1R_m_hold_p@26403,20586 SA1R_m_load_p@26403,20555 SA1R_m_hold_n@26543,20586 SA1R_m_load_n@26543,20555"
+    },
+    {
+      "cell": "SA1R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SA1R_mx",
+      "raw": "SA1R_mx",
+      "x": "26502",
+      "y": "20503",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA1R_lower_inv_p@26402,20493 SA1R_lower_inv_n@26558,20492"
+    }
+  ],
+  "east/SA2R_mx": [
+    {
+      "cell": "SA2R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SA2R_mx",
+      "raw": "SA2R_mx",
+      "x": "26501",
+      "y": "22030",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA2R_m_hold_p@26401,22044 SA2R_m_load_p@26401,22013 SA2R_m_hold_n@26542,22044 SA2R_m_load_n@26542,22013"
+    },
+    {
+      "cell": "SA2R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SA2R_mx",
+      "raw": "SA2R_mx",
+      "x": "26500",
+      "y": "21961",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA2R_lower_inv_p@26400,21951 SA2R_lower_inv_n@26556,21950"
+    }
+  ],
+  "east/SA3R_lower_control": [
+    {
+      "cell": "SA3R",
+      "kind": "state candidate",
+      "port": "lower_control",
+      "direction": "out",
+      "net": "east/SA3R_lower_control",
+      "raw": "SA3R_lower_control",
+      "x": "26530",
+      "y": "23354",
+      "feature": "Lower control drain on east branch",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA3R_ctl_b_p@26412,23304 SA3R_drive_p@26412,23335 SA3R_return_b_n@26547,23273 SA3R_drive_n@26547,23327"
+    },
+    {
+      "cell": "SA3R",
+      "kind": "state candidate",
+      "port": "mn",
+      "direction": "in",
+      "net": "east/SA3R_lower_control",
+      "raw": "SA3R_mn",
+      "x": "26372",
+      "y": "23083",
+      "feature": "Slave load contact at west return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA3R_s_load_p@26398,23114 SA3R_s_load_n@26554,23115"
+    },
+    {
+      "cell": "SA3R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SA3R_lower_control",
+      "raw": "SA3R_mf",
+      "x": "26440",
+      "y": "23520",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA3R_m_hold_p@26395,23497 SA3R_m_hold_n@26535,23497"
+    }
+  ],
+  "east/SA3R_mx": [
+    {
+      "cell": "SA3R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SA3R_mx",
+      "raw": "SA3R_mx",
+      "x": "26497",
+      "y": "23485",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA3R_m_hold_p@26395,23497 SA3R_m_load_p@26395,23466 SA3R_m_hold_n@26535,23497 SA3R_m_load_n@26535,23466"
+    },
+    {
+      "cell": "SA3R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SA3R_mx",
+      "raw": "SA3R_mx",
+      "x": "26496",
+      "y": "23416",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA3R_lower_inv_p@26394,23404 SA3R_lower_inv_n@26550,23404"
+    }
+  ],
+  "east/SA4R_mx": [
+    {
+      "cell": "SA4R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SA4R_mx",
+      "raw": "SA4R_mx",
+      "x": "26502",
+      "y": "24948",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA4R_m_hold_p@26403,24962 SA4R_m_load_p@26403,24931 SA4R_m_hold_n@26544,24963 SA4R_m_load_n@26544,24932"
+    },
+    {
+      "cell": "SA4R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SA4R_mx",
+      "raw": "SA4R_mx",
+      "x": "26501",
+      "y": "24879",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SA4R_lower_inv_p@26403,24869 SA4R_lower_inv_n@26558,24869"
+    }
+  ],
+  "east/SB1R_mx": [
+    {
+      "cell": "SB1R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SB1R_mx",
+      "raw": "SB1R_mx",
+      "x": "27610",
+      "y": "20574",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB1R_m_hold_p@27510,20589 SB1R_m_load_p@27510,20558 SB1R_m_hold_n@27651,20589 SB1R_m_load_n@27651,20558"
+    },
+    {
+      "cell": "SB1R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SB1R_mx",
+      "raw": "SB1R_mx",
+      "x": "27609",
+      "y": "20505",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB1R_lower_inv_p@27509,20495 SB1R_lower_inv_n@27665,20495"
+    }
+  ],
+  "east/SB2R_lower_control": [
+    {
+      "cell": "SB2R",
+      "kind": "state candidate",
+      "port": "lower_control",
+      "direction": "out",
+      "net": "east/SB2R_lower_control",
+      "raw": "SB2R_lower_control",
+      "x": "27638",
+      "y": "21898",
+      "feature": "Lower control drain on east branch",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB2R_ctl_b_p@27521,21848 SB2R_drive_p@27521,21879 SB2R_return_b_n@27657,21817 SB2R_drive_n@27657,21871"
+    },
+    {
+      "cell": "SB2R",
+      "kind": "state candidate",
+      "port": "mn",
+      "direction": "in",
+      "net": "east/SB2R_lower_control",
+      "raw": "SB2R_mn",
+      "x": "27480",
+      "y": "21627",
+      "feature": "Slave load contact at west return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB2R_s_load_p@27502,21655 SB2R_s_load_n@27659,21655"
+    },
+    {
+      "cell": "SB2R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SB2R_lower_control",
+      "raw": "SB2R_mf",
+      "x": "27548",
+      "y": "22064",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB2R_m_hold_p@27504,22042 SB2R_m_hold_n@27644,22042"
+    }
+  ],
+  "east/SB2R_mx": [
+    {
+      "cell": "SB2R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SB2R_mx",
+      "raw": "SB2R_mx",
+      "x": "27605",
+      "y": "22029",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB2R_m_hold_p@27504,22042 SB2R_m_load_p@27504,22011 SB2R_m_hold_n@27644,22042 SB2R_m_load_n@27644,22011"
+    },
+    {
+      "cell": "SB2R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SB2R_mx",
+      "raw": "SB2R_mx",
+      "x": "27604",
+      "y": "21960",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB2R_lower_inv_p@27503,21948 SB2R_lower_inv_n@27659,21948"
+    }
+  ],
+  "east/SB3R_lower_control": [
+    {
+      "cell": "SB3R",
+      "kind": "state candidate",
+      "port": "lower_control",
+      "direction": "out",
+      "net": "east/SB3R_lower_control",
+      "raw": "SB3R_lower_control",
+      "x": "27636",
+      "y": "23354",
+      "feature": "Lower control drain on east branch",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB3R_ctl_b_p@27520,23305 SB3R_drive_p@27520,23336 SB3R_return_b_n@27655,23274 SB3R_drive_n@27655,23328"
+    },
+    {
+      "cell": "SB3R",
+      "kind": "state candidate",
+      "port": "mn",
+      "direction": "in",
+      "net": "east/SB3R_lower_control",
+      "raw": "SB3R_mn",
+      "x": "27478",
+      "y": "23083",
+      "feature": "Slave load contact at west return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB3R_s_load_p@27501,23113 SB3R_s_load_n@27657,23113"
+    },
+    {
+      "cell": "SB3R",
+      "kind": "state candidate",
+      "port": "mf",
+      "direction": "in",
+      "net": "east/SB3R_lower_control",
+      "raw": "SB3R_mf",
+      "x": "27546",
+      "y": "23520",
+      "feature": "Master hold return",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB3R_m_hold_p@27503,23498 SB3R_m_hold_n@27643,23498"
+    }
+  ],
+  "east/SB3R_mx": [
+    {
+      "cell": "SB3R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SB3R_mx",
+      "raw": "SB3R_mx",
+      "x": "27603",
+      "y": "23485",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB3R_m_hold_p@27503,23498 SB3R_m_load_p@27503,23467 SB3R_m_hold_n@27643,23498 SB3R_m_load_n@27643,23467"
+    },
+    {
+      "cell": "SB3R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SB3R_mx",
+      "raw": "SB3R_mx",
+      "x": "27602",
+      "y": "23416",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB3R_lower_inv_p@27502,23405 SB3R_lower_inv_n@27658,23404"
+    }
+  ],
+  "east/SB4R_mx": [
+    {
+      "cell": "SB4R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SB4R_mx",
+      "raw": "SB4R_mx",
+      "x": "27612",
+      "y": "24955",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB4R_m_hold_p@27514,24968 SB4R_m_load_p@27514,24937 SB4R_m_hold_n@27654,24969 SB4R_m_load_n@27654,24938"
+    },
+    {
+      "cell": "SB4R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SB4R_mx",
+      "raw": "SB4R_mx",
+      "x": "27611",
+      "y": "24886",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SB4R_lower_inv_p@27513,24875 SB4R_lower_inv_n@27668,24875"
+    }
+  ],
+  "east/SC1R_mx": [
+    {
+      "cell": "SC1R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SC1R_mx",
+      "raw": "SC1R_mx",
+      "x": "27974",
+      "y": "20574",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC1R_m_hold_p@27875,20588 SC1R_m_load_p@27875,20557 SC1R_m_hold_n@28014,20589 SC1R_m_load_n@28014,20558"
+    },
+    {
+      "cell": "SC1R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SC1R_mx",
+      "raw": "SC1R_mx",
+      "x": "27973",
+      "y": "20505",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC1R_lower_inv_p@27874,20495 SC1R_lower_inv_n@28028,20495"
+    }
+  ],
+  "east/SC2R_mx": [
+    {
+      "cell": "SC2R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SC2R_mx",
+      "raw": "SC2R_mx",
+      "x": "27969",
+      "y": "22029",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC2R_m_hold_p@27869,22042 SC2R_m_load_p@27869,22011 SC2R_m_hold_n@28008,22042 SC2R_m_load_n@28008,22011"
+    },
+    {
+      "cell": "SC2R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SC2R_mx",
+      "raw": "SC2R_mx",
+      "x": "27968",
+      "y": "21960",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC2R_lower_inv_p@27868,21949 SC2R_lower_inv_n@28023,21949"
+    }
+  ],
+  "east/SC3R_mx": [
+    {
+      "cell": "SC3R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SC3R_mx",
+      "raw": "SC3R_mx",
+      "x": "27967",
+      "y": "23485",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC3R_m_hold_p@27867,23498 SC3R_m_load_p@27867,23467 SC3R_m_hold_n@28007,23499 SC3R_m_load_n@28007,23468"
+    },
+    {
+      "cell": "SC3R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SC3R_mx",
+      "raw": "SC3R_mx",
+      "x": "27966",
+      "y": "23416",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC3R_lower_inv_p@27867,23405 SC3R_lower_inv_n@28022,23404"
+    }
+  ],
+  "east/SC4R_mx": [
+    {
+      "cell": "SC4R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SC4R_mx",
+      "raw": "SC4R_mx",
+      "x": "27976",
+      "y": "24955",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC4R_m_hold_p@27878,24969 SC4R_m_load_p@27878,24938 SC4R_m_hold_n@28018,24969 SC4R_m_load_n@28018,24938"
+    },
+    {
+      "cell": "SC4R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SC4R_mx",
+      "raw": "SC4R_mx",
+      "x": "27975",
+      "y": "24886",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SC4R_lower_inv_p@27876,24876 SC4R_lower_inv_n@28032,24875"
+    }
+  ],
+  "east/SD1R_mx": [
+    {
+      "cell": "SD1R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SD1R_mx",
+      "raw": "SD1R_mx",
+      "x": "29100",
+      "y": "20572",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD1R_m_hold_p@29000,20586 SD1R_m_load_p@29000,20555 SD1R_m_hold_n@29140,20586 SD1R_m_load_n@29140,20555"
+    },
+    {
+      "cell": "SD1R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SD1R_mx",
+      "raw": "SD1R_mx",
+      "x": "29099",
+      "y": "20503",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD1R_lower_inv_p@28999,20493 SD1R_lower_inv_n@29154,20493"
+    }
+  ],
+  "east/SD2R_mx": [
+    {
+      "cell": "SD2R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SD2R_mx",
+      "raw": "SD2R_mx",
+      "x": "29098",
+      "y": "22030",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD2R_m_hold_p@28999,22044 SD2R_m_load_p@28999,22013 SD2R_m_hold_n@29138,22044 SD2R_m_load_n@29138,22013"
+    },
+    {
+      "cell": "SD2R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SD2R_mx",
+      "raw": "SD2R_mx",
+      "x": "29097",
+      "y": "21961",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD2R_lower_inv_p@28998,21951 SD2R_lower_inv_n@29153,21950"
+    }
+  ],
+  "east/SD3R_mx": [
+    {
+      "cell": "SD3R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SD3R_mx",
+      "raw": "SD3R_mx",
+      "x": "29096",
+      "y": "23489",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD3R_m_hold_p@28999,23503 SD3R_m_load_p@28999,23472 SD3R_m_hold_n@29138,23503 SD3R_m_load_n@29138,23472"
+    },
+    {
+      "cell": "SD3R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SD3R_mx",
+      "raw": "SD3R_mx",
+      "x": "29095",
+      "y": "23420",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD3R_lower_inv_p@28997,23410 SD3R_lower_inv_n@29154,23410"
+    }
+  ],
+  "east/SD4R_mx": [
+    {
+      "cell": "SD4R",
+      "kind": "state candidate",
+      "port": "mx",
+      "direction": "out",
+      "net": "east/SD4R_mx",
+      "raw": "SD4R_mx",
+      "x": "29104",
+      "y": "24954",
+      "feature": "Master common drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD4R_m_hold_p@29004,24968 SD4R_m_load_p@29004,24937 SD4R_m_hold_n@29144,24968 SD4R_m_load_n@29144,24937"
+    },
+    {
+      "cell": "SD4R",
+      "kind": "state candidate",
+      "port": "lower_in",
+      "direction": "in",
+      "net": "east/SD4R_mx",
+      "raw": "SD4R_mx",
+      "x": "29103",
+      "y": "24885",
+      "feature": "Lower inverter gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "provisional/inferred MJR feedback projection",
+      "device_centers": "SD4R_lower_inv_p@29003,24874 SD4R_lower_inv_n@29158,24874"
     }
   ]
 }

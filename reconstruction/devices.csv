@@ -7049,8 +7049,8 @@ SA1R,SA1R_slave_inv_p,p,SA1R_s,vdd,SA1R_sx,26402,20129,partial C1 projection sen
 SA1R,SA1R_slave_inv_n,n,SA1R_s,vss,SA1R_sx,26558,20130,partial C1 projection sense,35.39,-1,26.06,1,10.0,-1,0
 SA1R,SA1R_aux_inv_p,p,SA1R_aux_n,vdd,SA1_K_out,26402,20300,partial C1 projection auxiliary,19.67,0,14.94,2,26.67,-1,0
 SA1R,SA1R_aux_inv_n,n,SA1R_aux_n,vss,SA1_K_out,26558,20301,partial C1 projection auxiliary,26.02,-1,3.19,1,16.61,-1,0
-SA1R,SA1R_lower_inv_p,p,SA1R_lower_out,vdd,SA1R_lower_in,26402,20493,partial C1 projection lower from master,26.91,1,9.96,1,35.5,2,0
-SA1R,SA1R_lower_inv_n,n,SA1R_lower_out,vss,SA1R_lower_in,26558,20492,partial C1 projection lower from master,39.65,1,13.61,3,0.46,1,0
+SA1R,SA1R_lower_inv_p,p,SA1R_lower_out,vdd,SA1R_mx,26402,20493,partial C1 projection lower from master,26.91,1,9.96,1,35.5,2,0
+SA1R,SA1R_lower_inv_n,n,SA1R_lower_out,vss,SA1R_mx,26558,20492,partial C1 projection lower from master,39.65,1,13.61,3,0.46,1,0
 SA1R,SA1R_buf_hi_p,p,SA1_tap,vdd,SA1R_sn,26430,19917,partial C1 projection output,31.09,0,28.85,3,17.69,0,0
 SA1R,SA1R_buf_lo_p,p,SA1R_lo,vdd,SA1R_s,26430,19885,partial C1 projection output,26.72,1,12.2,3,26.22,1,0
 SA1R,SA1R_buf_hi_n,n,SA1_tap,vss,SA1R_sn,26545,19917,partial C1 projection output,14.3,0,5.17,3,0.44,2,1
@@ -7071,8 +7071,8 @@ SA2R,SA2R_slave_inv_p,p,SA2R_s,vdd,SA2R_sx,26400,21587,partial C1 projection sen
 SA2R,SA2R_slave_inv_n,n,SA2R_s,vss,SA2R_sx,26557,21589,partial C1 projection sense,22.59,1,16.46,-1,4.17,-1,0
 SA2R,SA2R_aux_inv_p,p,SA2R_aux_n,vdd,SA2_K_out,26400,21758,partial C1 projection auxiliary,19.76,0,20.09,0,27.24,1,0
 SA2R,SA2R_aux_inv_n,n,SA2R_aux_n,vss,SA2_K_out,26557,21759,partial C1 projection auxiliary,29.85,-1,3.04,-1,12.94,1,0
-SA2R,SA2R_lower_inv_p,p,SA2R_lower_out,vdd,SA2R_lower_in,26400,21951,partial C1 projection lower from master,18.83,1,8.24,2,31.74,1,0
-SA2R,SA2R_lower_inv_n,n,SA2R_lower_out,vss,SA2R_lower_in,26556,21950,partial C1 projection lower from master,36.5,1,22.19,1,16.33,0,0
+SA2R,SA2R_lower_inv_p,p,SA2R_lower_out,vdd,SA2R_mx,26400,21951,partial C1 projection lower from master,18.83,1,8.24,2,31.74,1,0
+SA2R,SA2R_lower_inv_n,n,SA2R_lower_out,vss,SA2R_mx,26556,21950,partial C1 projection lower from master,36.5,1,22.19,1,16.33,0,0
 SA2R,SA2R_buf_hi_p,p,SA2_tap,vdd,SA2R_sn,26426,21374,partial C1 projection output,31.06,0,21.74,1,2.48,-1,0
 SA2R,SA2R_buf_lo_p,p,SA2R_lo,vdd,SA2R_s,26426,21342,partial C1 projection output,23.33,0,18.0,1,18.59,0,0
 SA2R,SA2R_buf_hi_n,n,SA2_tap,vss,SA2R_sn,26542,21374,partial C1 projection output,20.65,0,7.07,2,6.02,-2,0
@@ -7093,8 +7093,8 @@ SA3R,SA3R_slave_inv_p,p,SA3R_s,vdd,SA3R_sx,26398,23045,partial C1 projection sen
 SA3R,SA3R_slave_inv_n,n,SA3R_s,vss,SA3R_sx,26554,23047,partial C1 projection sense,28.48,-2,18.35,-2,7.85,0,0
 SA3R,SA3R_aux_inv_p,p,SA3R_aux_n,vdd,SA3_K_out,26394,23212,partial C1 projection auxiliary,15.78,-1,5.3,1,46.15,-3,0
 SA3R,SA3R_aux_inv_n,n,SA3R_aux_n,vss,SA3_K_out,26551,23212,partial C1 projection auxiliary,22.22,-1,11.07,1,31.24,-4,0
-SA3R,SA3R_lower_inv_p,p,SA3R_lower_out,vdd,SA3R_lower_in,26394,23404,partial C1 projection lower from master,18.87,0,12.89,0,16.33,1,0
-SA3R,SA3R_lower_inv_n,n,SA3R_lower_out,vss,SA3R_lower_in,26550,23404,partial C1 projection lower from master,22.44,0,9.33,0,1.85,1,0
+SA3R,SA3R_lower_inv_p,p,SA3R_lower_out,vdd,SA3R_mx,26394,23404,partial C1 projection lower from master,18.87,0,12.89,0,16.33,1,0
+SA3R,SA3R_lower_inv_n,n,SA3R_lower_out,vss,SA3R_mx,26550,23404,partial C1 projection lower from master,22.44,0,9.33,0,1.85,1,0
 SA3R,SA3R_buf_hi_p,p,SA3_tap,vdd,SA3R_sn,26423,22829,partial C1 projection output,26.06,0,13.93,2,28.8,-2,0
 SA3R,SA3R_buf_lo_p,p,SA3R_lo,vdd,SA3R_s,26423,22797,partial C1 projection output,19.83,0,6.22,2,32.2,-1,0
 SA3R,SA3R_buf_hi_n,n,SA3_tap,vss,SA3R_sn,26538,22829,partial C1 projection output,18.39,0,9.89,2,8.35,-1,0
@@ -7115,8 +7115,8 @@ SA4R,SA4R_slave_inv_p,p,SA4R_s,vdd,SA4R_sx,26401,24506,partial C1 projection sen
 SA4R,SA4R_slave_inv_n,n,SA4R_s,vss,SA4R_sx,26557,24507,partial C1 projection sense,25.43,-1,6.35,1,2.37,-1,0
 SA4R,SA4R_aux_inv_p,p,SA4R_aux_n,vdd,SA4_K_out,26401,24677,partial C1 projection auxiliary,25.93,0,16.48,2,29.04,1,0
 SA4R,SA4R_aux_inv_n,n,SA4R_aux_n,vss,SA4_K_out,26557,24678,partial C1 projection auxiliary,24.09,-1,3.96,-1,9.56,0,0
-SA4R,SA4R_lower_inv_p,p,SA4R_lower_out,vdd,SA4R_lower_in,26403,24869,partial C1 projection lower from master,20.87,1,0.37,1,27.09,1,0
-SA4R,SA4R_lower_inv_n,n,SA4R_lower_out,vss,SA4R_lower_in,26558,24869,partial C1 projection lower from master,25.07,1,4.11,0,17.06,1,0
+SA4R,SA4R_lower_inv_p,p,SA4R_lower_out,vdd,SA4R_mx,26403,24869,partial C1 projection lower from master,20.87,1,0.37,1,27.09,1,0
+SA4R,SA4R_lower_inv_n,n,SA4R_lower_out,vss,SA4R_mx,26558,24869,partial C1 projection lower from master,25.07,1,4.11,0,17.06,1,0
 SA4R,SA4R_buf_hi_p,p,SA4_tap,vdd,SA4R_sn,26426,24289,partial C1 projection output,22.35,1,17.17,3,25.19,-1,0
 SA4R,SA4R_buf_lo_p,p,SA4R_lo,vdd,SA4R_s,26426,24257,partial C1 projection output,25.28,1,11.02,4,9.72,2,0
 SA4R,SA4R_buf_hi_n,n,SA4_tap,vss,SA4R_sn,26541,24290,partial C1 projection output,16.56,0,2.44,0,-6.35,1,0
@@ -7137,8 +7137,8 @@ SB1R,SB1R_slave_inv_p,p,SB1R_s,vdd,SB1R_sx,27509,20131,partial C1 projection sen
 SB1R,SB1R_slave_inv_n,n,SB1R_s,vss,SB1R_sx,27665,20133,partial C1 projection sense,35.7,-1,24.02,0,12.41,-1,0
 SB1R,SB1R_aux_inv_p,p,SB1R_aux_n,vdd,SB1_K_out,27509,20303,partial C1 projection auxiliary,26.31,-1,26.07,1,40.76,-4,0
 SB1R,SB1R_aux_inv_n,n,SB1R_aux_n,vss,SB1_K_out,27666,20303,partial C1 projection auxiliary,37.7,-1,18.57,1,36.52,-2,0
-SB1R,SB1R_lower_inv_p,p,SB1R_lower_out,vdd,SB1R_lower_in,27509,20495,partial C1 projection lower from master,23.56,1,12.09,4,31.63,2,0
-SB1R,SB1R_lower_inv_n,n,SB1R_lower_out,vss,SB1R_lower_in,27665,20495,partial C1 projection lower from master,38.94,1,19.87,2,12.02,1,0
+SB1R,SB1R_lower_inv_p,p,SB1R_lower_out,vdd,SB1R_mx,27509,20495,partial C1 projection lower from master,23.56,1,12.09,4,31.63,2,0
+SB1R,SB1R_lower_inv_n,n,SB1R_lower_out,vss,SB1R_mx,27665,20495,partial C1 projection lower from master,38.94,1,19.87,2,12.02,1,0
 SB1R,SB1R_buf_hi_p,p,SB1_tap,vdd,SB1R_sn,27538,19919,partial C1 projection output,31.07,0,25.59,2,19.63,0,0
 SB1R,SB1R_buf_lo_p,p,SB1R_lo,vdd,SB1R_s,27538,19887,partial C1 projection output,28.83,1,20.81,2,23.54,2,0
 SB1R,SB1R_buf_hi_n,n,SB1_tap,vss,SB1R_sn,27653,19919,partial C1 projection output,14.04,0,3.63,3,-1.96,-4,1
@@ -7159,8 +7159,8 @@ SB2R,SB2R_slave_inv_p,p,SB2R_s,vdd,SB2R_sx,27503,21587,partial C1 projection sen
 SB2R,SB2R_slave_inv_n,n,SB2R_s,vss,SB2R_sx,27660,21586,partial C1 projection sense,29.78,-1,25.41,1,0.56,0,0
 SB2R,SB2R_aux_inv_p,p,SB2R_aux_n,vdd,SB2_K_out,27503,21756,partial C1 projection auxiliary,27.46,0,25.57,2,27.02,-1,0
 SB2R,SB2R_aux_inv_n,n,SB2R_aux_n,vss,SB2_K_out,27660,21757,partial C1 projection auxiliary,31.17,-1,7.56,-2,1.3,-1,0
-SB2R,SB2R_lower_inv_p,p,SB2R_lower_out,vdd,SB2R_lower_in,27503,21948,partial C1 projection lower from master,27.83,1,10.0,1,28.91,1,0
-SB2R,SB2R_lower_inv_n,n,SB2R_lower_out,vss,SB2R_lower_in,27659,21948,partial C1 projection lower from master,27.76,1,15.02,1,25.33,2,0
+SB2R,SB2R_lower_inv_p,p,SB2R_lower_out,vdd,SB2R_mx,27503,21948,partial C1 projection lower from master,27.83,1,10.0,1,28.91,1,0
+SB2R,SB2R_lower_inv_n,n,SB2R_lower_out,vss,SB2R_mx,27659,21948,partial C1 projection lower from master,27.76,1,15.02,1,25.33,2,0
 SB2R,SB2R_buf_hi_p,p,SB2_tap,vdd,SB2R_sn,27531,21374,partial C1 projection output,29.15,0,19.74,0,21.76,-4,0
 SB2R,SB2R_buf_lo_p,p,SB2R_lo,vdd,SB2R_s,27531,21342,partial C1 projection output,26.39,0,14.94,1,18.89,-2,0
 SB2R,SB2R_buf_hi_n,n,SB2_tap,vss,SB2R_sn,27647,21374,partial C1 projection output,17.43,0,8.83,0,0.83,-4,0
@@ -7181,8 +7181,8 @@ SB3R,SB3R_slave_inv_p,p,SB3R_s,vdd,SB3R_sx,27502,23043,partial C1 projection sen
 SB3R,SB3R_slave_inv_n,n,SB3R_s,vss,SB3R_sx,27657,23044,partial C1 projection sense,25.91,0,5.13,3,6.8,0,0
 SB3R,SB3R_aux_inv_p,p,SB3R_aux_n,vdd,SB3_K_out,27501,23214,partial C1 projection auxiliary,23.43,1,18.59,1,22.76,1,0
 SB3R,SB3R_aux_inv_n,n,SB3R_aux_n,vss,SB3_K_out,27658,23213,partial C1 projection auxiliary,18.65,-1,1.11,2,-4.26,1,0
-SB3R,SB3R_lower_inv_p,p,SB3R_lower_out,vdd,SB3R_lower_in,27502,23405,partial C1 projection lower from master,22.46,1,8.19,0,0.94,0,0
-SB3R,SB3R_lower_inv_n,n,SB3R_lower_out,vss,SB3R_lower_in,27658,23404,partial C1 projection lower from master,27.15,1,5.8,2,0.15,-4,0
+SB3R,SB3R_lower_inv_p,p,SB3R_lower_out,vdd,SB3R_mx,27502,23405,partial C1 projection lower from master,22.46,1,8.19,0,0.94,0,0
+SB3R,SB3R_lower_inv_n,n,SB3R_lower_out,vss,SB3R_mx,27658,23404,partial C1 projection lower from master,27.15,1,5.8,2,0.15,-4,0
 SB3R,SB3R_buf_hi_p,p,SB3_tap,vdd,SB3R_sn,27526,22827,partial C1 projection output,22.13,0,13.56,2,31.57,0,0
 SB3R,SB3R_buf_lo_p,p,SB3R_lo,vdd,SB3R_s,27526,22795,partial C1 projection output,22.74,1,10.44,2,32.61,1,0
 SB3R,SB3R_buf_hi_n,n,SB3_tap,vss,SB3R_sn,27642,22827,partial C1 projection output,19.43,0,7.37,2,14.09,-4,0
@@ -7203,8 +7203,8 @@ SB4R,SB4R_slave_inv_p,p,SB4R_s,vdd,SB4R_sx,27510,24512,partial C1 projection sen
 SB4R,SB4R_slave_inv_n,n,SB4R_s,vss,SB4R_sx,27666,24513,partial C1 projection sense,26.44,-1,11.65,1,9.46,0,0
 SB4R,SB4R_aux_inv_p,p,SB4R_aux_n,vdd,SB4_K_out,27510,24683,partial C1 projection auxiliary,21.09,0,12.28,2,26.0,2,0
 SB4R,SB4R_aux_inv_n,n,SB4R_aux_n,vss,SB4_K_out,27667,24684,partial C1 projection auxiliary,22.19,-1,3.94,-1,3.48,1,0
-SB4R,SB4R_lower_inv_p,p,SB4R_lower_out,vdd,SB4R_lower_in,27513,24875,partial C1 projection lower from master,17.52,1,2.35,2,21.0,1,0
-SB4R,SB4R_lower_inv_n,n,SB4R_lower_out,vss,SB4R_lower_in,27668,24875,partial C1 projection lower from master,27.83,1,5.96,1,5.44,-4,0
+SB4R,SB4R_lower_inv_p,p,SB4R_lower_out,vdd,SB4R_mx,27513,24875,partial C1 projection lower from master,17.52,1,2.35,2,21.0,1,0
+SB4R,SB4R_lower_inv_n,n,SB4R_lower_out,vss,SB4R_mx,27668,24875,partial C1 projection lower from master,27.83,1,5.96,1,5.44,-4,0
 SB4R,SB4R_buf_hi_p,p,SB4_tap,vdd,SB4R_sn,27535,24295,partial C1 projection output,24.91,1,9.74,2,7.44,-3,0
 SB4R,SB4R_buf_lo_p,p,SB4R_lo,vdd,SB4R_s,27535,24263,partial C1 projection output,23.67,1,8.93,2,30.67,-2,0
 SB4R,SB4R_buf_hi_n,n,SB4_tap,vss,SB4R_sn,27651,24296,partial C1 projection output,14.52,0,6.61,0,2.98,-4,1
@@ -7225,8 +7225,8 @@ SC1R,SC1R_slave_inv_p,p,SC1R_s,vdd,SC1R_sx,27874,20131,partial C1 projection sen
 SC1R,SC1R_slave_inv_n,n,SC1R_s,vss,SC1R_sx,28029,20133,partial C1 projection sense,30.59,0,26.0,0,7.43,-2,0
 SC1R,SC1R_aux_inv_p,p,SC1R_aux_n,vdd,SC1_K_out,27873,20303,partial C1 projection auxiliary,21.78,-1,23.48,1,37.7,-4,0
 SC1R,SC1R_aux_inv_n,n,SC1R_aux_n,vss,SC1_K_out,28030,20303,partial C1 projection auxiliary,30.65,0,11.37,1,24.0,-3,0
-SC1R,SC1R_lower_inv_p,p,SC1R_lower_out,vdd,SC1R_lower_in,27874,20495,partial C1 projection lower from master,22.59,1,14.7,3,37.24,1,0
-SC1R,SC1R_lower_inv_n,n,SC1R_lower_out,vss,SC1R_lower_in,28028,20495,partial C1 projection lower from master,36.72,1,18.96,3,10.91,1,0
+SC1R,SC1R_lower_inv_p,p,SC1R_lower_out,vdd,SC1R_mx,27874,20495,partial C1 projection lower from master,22.59,1,14.7,3,37.24,1,0
+SC1R,SC1R_lower_inv_n,n,SC1R_lower_out,vss,SC1R_mx,28028,20495,partial C1 projection lower from master,36.72,1,18.96,3,10.91,1,0
 SC1R,SC1R_buf_hi_p,p,SC1_tap,vdd,SC1R_sn,27902,19919,partial C1 projection output,29.56,0,28.72,2,21.87,-1,0
 SC1R,SC1R_buf_lo_p,p,SC1R_lo,vdd,SC1R_s,27902,19887,partial C1 projection output,23.48,1,20.2,2,19.7,0,0
 SC1R,SC1R_buf_hi_n,n,SC1_tap,vss,SC1R_sn,28017,19919,partial C1 projection output,15.0,0,18.15,2,6.19,-4,0
@@ -7247,8 +7247,8 @@ SC2R,SC2R_slave_inv_p,p,SC2R_s,vdd,SC2R_sx,27867,21587,partial C1 projection sen
 SC2R,SC2R_slave_inv_n,n,SC2R_s,vss,SC2R_sx,28025,21588,partial C1 projection sense,10.07,0,22.26,0,16.94,-3,0
 SC2R,SC2R_aux_inv_p,p,SC2R_aux_n,vdd,SC2_K_out,27867,21756,partial C1 projection auxiliary,20.0,0,22.76,1,41.0,-3,0
 SC2R,SC2R_aux_inv_n,n,SC2R_aux_n,vss,SC2_K_out,28024,21757,partial C1 projection auxiliary,28.22,0,17.85,1,15.78,-3,0
-SC2R,SC2R_lower_inv_p,p,SC2R_lower_out,vdd,SC2R_lower_in,27868,21949,partial C1 projection lower from master,22.72,0,15.74,1,23.44,0,0
-SC2R,SC2R_lower_inv_n,n,SC2R_lower_out,vss,SC2R_lower_in,28023,21949,partial C1 projection lower from master,35.11,0,16.87,1,3.85,0,0
+SC2R,SC2R_lower_inv_p,p,SC2R_lower_out,vdd,SC2R_mx,27868,21949,partial C1 projection lower from master,22.72,0,15.74,1,23.44,0,0
+SC2R,SC2R_lower_inv_n,n,SC2R_lower_out,vss,SC2R_mx,28023,21949,partial C1 projection lower from master,35.11,0,16.87,1,3.85,0,0
 SC2R,SC2R_buf_hi_p,p,SC2_tap,vdd,SC2R_sn,27896,21374,partial C1 projection output,27.11,0,19.69,0,4.52,-2,0
 SC2R,SC2R_buf_lo_p,p,SC2R_lo,vdd,SC2R_s,27896,21342,partial C1 projection output,23.96,0,16.15,0,3.35,-2,0
 SC2R,SC2R_buf_hi_n,n,SC2_tap,vss,SC2R_sn,28010,21373,partial C1 projection output,19.8,1,15.91,3,-0.5,-4,0
@@ -7269,8 +7269,8 @@ SC3R,SC3R_slave_inv_p,p,SC3R_s,vdd,SC3R_sx,27866,23043,partial C1 projection sen
 SC3R,SC3R_slave_inv_n,n,SC3R_s,vss,SC3R_sx,28021,23044,partial C1 projection sense,23.61,-1,10.19,2,3.52,1,0
 SC3R,SC3R_aux_inv_p,p,SC3R_aux_n,vdd,SC3_K_out,27866,23213,partial C1 projection auxiliary,17.89,0,17.81,1,28.0,4,0
 SC3R,SC3R_aux_inv_n,n,SC3R_aux_n,vss,SC3_K_out,28022,23214,partial C1 projection auxiliary,18.52,-1,12.2,0,1.61,0,0
-SC3R,SC3R_lower_inv_p,p,SC3R_lower_out,vdd,SC3R_lower_in,27867,23405,partial C1 projection lower from master,21.98,1,9.0,2,44.67,1,0
-SC3R,SC3R_lower_inv_n,n,SC3R_lower_out,vss,SC3R_lower_in,28022,23404,partial C1 projection lower from master,28.26,2,11.72,2,-2.3,1,0
+SC3R,SC3R_lower_inv_p,p,SC3R_lower_out,vdd,SC3R_mx,27867,23405,partial C1 projection lower from master,21.98,1,9.0,2,44.67,1,0
+SC3R,SC3R_lower_inv_n,n,SC3R_lower_out,vss,SC3R_mx,28022,23404,partial C1 projection lower from master,28.26,2,11.72,2,-2.3,1,0
 SC3R,SC3R_buf_hi_p,p,SC3_tap,vdd,SC3R_sn,27891,22827,partial C1 projection output,24.72,0,19.74,1,24.76,-4,0
 SC3R,SC3R_buf_lo_p,p,SC3R_lo,vdd,SC3R_s,27891,22795,partial C1 projection output,21.35,1,14.22,2,39.43,-1,0
 SC3R,SC3R_buf_hi_n,n,SC3_tap,vss,SC3R_sn,28006,22827,partial C1 projection output,13.78,0,0.46,1,-10.33,-4,1
@@ -7291,8 +7291,8 @@ SC4R,SC4R_slave_inv_p,p,SC4R_s,vdd,SC4R_sx,27875,24512,partial C1 projection sen
 SC4R,SC4R_slave_inv_n,n,SC4R_s,vss,SC4R_sx,28030,24514,partial C1 projection sense,20.67,-2,8.57,-2,7.52,-3,0
 SC4R,SC4R_aux_inv_p,p,SC4R_aux_n,vdd,SC4_K_out,27875,24683,partial C1 projection auxiliary,21.74,0,15.24,2,39.74,-3,0
 SC4R,SC4R_aux_inv_n,n,SC4R_aux_n,vss,SC4_K_out,28031,24684,partial C1 projection auxiliary,20.04,-1,2.17,-2,33.33,-3,0
-SC4R,SC4R_lower_inv_p,p,SC4R_lower_out,vdd,SC4R_lower_in,27876,24876,partial C1 projection lower from master,21.28,1,19.13,1,20.74,0,0
-SC4R,SC4R_lower_inv_n,n,SC4R_lower_out,vss,SC4R_lower_in,28032,24875,partial C1 projection lower from master,28.81,1,4.37,4,4.72,0,0
+SC4R,SC4R_lower_inv_p,p,SC4R_lower_out,vdd,SC4R_mx,27876,24876,partial C1 projection lower from master,21.28,1,19.13,1,20.74,0,0
+SC4R,SC4R_lower_inv_n,n,SC4R_lower_out,vss,SC4R_mx,28032,24875,partial C1 projection lower from master,28.81,1,4.37,4,4.72,0,0
 SC4R,SC4R_buf_hi_p,p,SC4_tap,vdd,SC4R_sn,27900,24296,partial C1 projection output,20.48,0,12.39,0,27.87,-2,0
 SC4R,SC4R_buf_lo_p,p,SC4R_lo,vdd,SC4R_s,27900,24264,partial C1 projection output,20.85,0,8.24,1,4.5,1,0
 SC4R,SC4R_buf_hi_n,n,SC4_tap,vss,SC4R_sn,28015,24296,partial C1 projection output,18.67,0,15.72,-1,-25.83,-4,0
@@ -7313,8 +7313,8 @@ SD1R,SD1R_slave_inv_p,p,SD1R_s,vdd,SD1R_sx,28999,20129,partial C1 projection sen
 SD1R,SD1R_slave_inv_n,n,SD1R_s,vss,SD1R_sx,29155,20132,partial C1 projection sense,27.93,0,17.0,-1,1.17,-1,0
 SD1R,SD1R_aux_inv_p,p,SD1R_aux_n,vdd,SD1_K_out,28999,20300,partial C1 projection auxiliary,23.65,0,22.43,3,31.85,1,0
 SD1R,SD1R_aux_inv_n,n,SD1R_aux_n,vss,SD1_K_out,29156,20302,partial C1 projection auxiliary,29.52,-1,14.09,-1,11.44,-2,0
-SD1R,SD1R_lower_inv_p,p,SD1R_lower_out,vdd,SD1R_lower_in,28999,20493,partial C1 projection lower from master,21.76,1,6.63,2,23.93,1,0
-SD1R,SD1R_lower_inv_n,n,SD1R_lower_out,vss,SD1R_lower_in,29154,20493,partial C1 projection lower from master,32.0,0,8.39,1,8.57,1,0
+SD1R,SD1R_lower_inv_p,p,SD1R_lower_out,vdd,SD1R_mx,28999,20493,partial C1 projection lower from master,21.76,1,6.63,2,23.93,1,0
+SD1R,SD1R_lower_inv_n,n,SD1R_lower_out,vss,SD1R_mx,29154,20493,partial C1 projection lower from master,32.0,0,8.39,1,8.57,1,0
 SD1R,SD1R_buf_hi_p,p,SD1_tap,vdd,SD1R_sn,29028,19917,partial C1 projection output,24.8,-1,17.22,0,23.02,-2,0
 SD1R,SD1R_buf_lo_p,p,SD1R_lo,vdd,SD1R_s,29028,19885,partial C1 projection output,19.35,0,14.69,0,25.61,0,0
 SD1R,SD1R_buf_hi_n,n,SD1_tap,vss,SD1R_sn,29142,19917,partial C1 projection output,15.65,-1,12.67,0,3.06,-2,0
@@ -7335,8 +7335,8 @@ SD2R,SD2R_slave_inv_p,p,SD2R_s,vdd,SD2R_sx,28997,21588,partial C1 projection sen
 SD2R,SD2R_slave_inv_n,n,SD2R_s,vss,SD2R_sx,29152,21590,partial C1 projection sense,29.83,-1,21.07,0,2.39,-2,0
 SD2R,SD2R_aux_inv_p,p,SD2R_aux_n,vdd,SD2_K_out,28997,21758,partial C1 projection auxiliary,21.13,0,18.41,0,21.3,1,0
 SD2R,SD2R_aux_inv_n,n,SD2R_aux_n,vss,SD2_K_out,29154,21759,partial C1 projection auxiliary,30.19,0,11.59,0,3.94,-3,0
-SD2R,SD2R_lower_inv_p,p,SD2R_lower_out,vdd,SD2R_lower_in,28998,21951,partial C1 projection lower from master,19.74,1,8.67,2,28.61,0,0
-SD2R,SD2R_lower_inv_n,n,SD2R_lower_out,vss,SD2R_lower_in,29153,21950,partial C1 projection lower from master,28.41,1,11.91,2,-2.28,0,0
+SD2R,SD2R_lower_inv_p,p,SD2R_lower_out,vdd,SD2R_mx,28998,21951,partial C1 projection lower from master,19.74,1,8.67,2,28.61,0,0
+SD2R,SD2R_lower_inv_n,n,SD2R_lower_out,vss,SD2R_mx,29153,21950,partial C1 projection lower from master,28.41,1,11.91,2,-2.28,0,0
 SD2R,SD2R_buf_hi_p,p,SD2_tap,vdd,SD2R_sn,29022,21372,partial C1 projection output,26.33,1,26.48,2,14.59,-1,0
 SD2R,SD2R_buf_lo_p,p,SD2R_lo,vdd,SD2R_s,29022,21340,partial C1 projection output,20.83,1,13.65,2,25.46,0,0
 SD2R,SD2R_buf_hi_n,n,SD2_tap,vss,SD2R_sn,29137,21372,partial C1 projection output,17.35,0,6.94,2,1.52,-4,0
@@ -7357,8 +7357,8 @@ SD3R,SD3R_slave_inv_p,p,SD3R_s,vdd,SD3R_sx,28994,23046,partial C1 projection sen
 SD3R,SD3R_slave_inv_n,n,SD3R_s,vss,SD3R_sx,29150,23048,partial C1 projection sense,19.07,-2,13.54,-1,3.0,-3,0
 SD3R,SD3R_aux_inv_p,p,SD3R_aux_n,vdd,SD3_K_out,28997,23218,partial C1 projection auxiliary,20.33,0,14.46,-1,22.63,0,0
 SD3R,SD3R_aux_inv_n,n,SD3R_aux_n,vss,SD3_K_out,29154,23219,partial C1 projection auxiliary,17.83,-1,8.2,-1,20.81,0,0
-SD3R,SD3R_lower_inv_p,p,SD3R_lower_out,vdd,SD3R_lower_in,28997,23410,partial C1 projection lower from master,17.78,1,10.2,1,36.52,2,0
-SD3R,SD3R_lower_inv_n,n,SD3R_lower_out,vss,SD3R_lower_in,29154,23410,partial C1 projection lower from master,24.91,1,10.11,0,26.93,-2,0
+SD3R,SD3R_lower_inv_p,p,SD3R_lower_out,vdd,SD3R_mx,28997,23410,partial C1 projection lower from master,17.78,1,10.2,1,36.52,2,0
+SD3R,SD3R_lower_inv_n,n,SD3R_lower_out,vss,SD3R_mx,29154,23410,partial C1 projection lower from master,24.91,1,10.11,0,26.93,-2,0
 SD3R,SD3R_buf_hi_p,p,SD3_tap,vdd,SD3R_sn,29020,22830,partial C1 projection output,19.85,0,15.7,3,6.52,-1,0
 SD3R,SD3R_buf_lo_p,p,SD3R_lo,vdd,SD3R_s,29020,22798,partial C1 projection output,19.94,1,11.09,4,-6.61,-1,0
 SD3R,SD3R_buf_hi_n,n,SD3_tap,vss,SD3R_sn,29134,22830,partial C1 projection output,9.85,0,4.31,3,-3.11,-3,1
@@ -7379,8 +7379,8 @@ SD4R,SD4R_slave_inv_p,p,SD4R_s,vdd,SD4R_sx,29004,24511,partial C1 projection sen
 SD4R,SD4R_slave_inv_n,n,SD4R_s,vss,SD4R_sx,29159,24513,partial C1 projection sense,20.26,-1,16.11,0,2.04,-3,0
 SD4R,SD4R_aux_inv_p,p,SD4R_aux_n,vdd,SD4_K_out,29004,24683,partial C1 projection auxiliary,20.81,0,16.5,1,43.78,-3,0
 SD4R,SD4R_aux_inv_n,n,SD4R_aux_n,vss,SD4_K_out,29159,24683,partial C1 projection auxiliary,20.06,-1,3.11,0,36.11,-2,0
-SD4R,SD4R_lower_inv_p,p,SD4R_lower_out,vdd,SD4R_lower_in,29003,24874,partial C1 projection lower from master,17.81,1,9.76,4,26.26,0,0
-SD4R,SD4R_lower_inv_n,n,SD4R_lower_out,vss,SD4R_lower_in,29158,24874,partial C1 projection lower from master,28.07,1,3.96,2,-4.28,0,0
+SD4R,SD4R_lower_inv_p,p,SD4R_lower_out,vdd,SD4R_mx,29003,24874,partial C1 projection lower from master,17.81,1,9.76,4,26.26,0,0
+SD4R,SD4R_lower_inv_n,n,SD4R_lower_out,vss,SD4R_mx,29158,24874,partial C1 projection lower from master,28.07,1,3.96,2,-4.28,0,0
 SD4R,SD4R_buf_hi_p,p,SD4_tap,vdd,SD4R_sn,29028,24295,partial C1 projection output,18.8,1,15.48,2,23.31,-2,0
 SD4R,SD4R_buf_lo_p,p,SD4R_lo,vdd,SD4R_s,29028,24263,partial C1 projection output,16.33,1,9.44,2,5.19,-1,0
 SD4R,SD4R_buf_hi_n,n,SD4_tap,vss,SD4R_sn,29143,24296,partial C1 projection output,12.76,0,10.33,1,-10.15,-2,0
@@ -7836,337 +7836,337 @@ SA1R,SA1R_ctl_a_p,p,SA1R_upper_control,SA1R_upper_control_p,SA1_H_out,26428,2003
 SA1R,SA1R_return_a_p,p,SA1R_upper_control_p,vdd,SA1R_aux_n,26392,20068,control AOI21 hypothesis,35.3,0,22.69,3,36.39,3,0
 SA1R,SA1R_return_b_p,p,SA1R_lower_control_p,vdd,SA1R_aux_n,26384,20362,control AOI21 hypothesis,31.44,0,13.11,2,33.19,2,0
 SA1R,SA1R_ctl_b_p,p,SA1R_lower_control,SA1R_lower_control_p,SA1_H_out,26420,20393,control AOI21 hypothesis,35.83,0,7.98,1,30.8,2,0
-SA1R,SA1R_drive_p,p,SA1R_lower_control,SA1R_lower_control_p,SA1R_drive,26420,20424,control AOI21 hypothesis,33.61,1,17.74,3,41.37,3,0
+SA1R,SA1R_drive_p,p,SA1R_lower_control,SA1R_lower_control_p,SA1R_lower_out,26420,20424,control AOI21 hypothesis,33.61,1,17.74,3,41.37,3,0
 SA1R,SA1R_sense_n,n,SA1R_upper_control,SA1R_upper_control_n,SA1R_s,26542,20005,control AOI21 hypothesis,29.85,1,2.26,1,17.59,-4,0
 SA1R,SA1R_ctl_a_n,n,SA1R_upper_control_n,vss,SA1_H_out,26542,20028,control AOI21 hypothesis,31.94,0,28.91,1,51.5,0,0
 SA1R,SA1R_return_a_n,n,SA1R_upper_control,vss,SA1R_aux_n,26542,20059,control AOI21 hypothesis,28.52,1,14.15,3,9.24,3,0
 SA1R,SA1R_return_b_n,n,SA1R_lower_control,vss,SA1R_aux_n,26555,20362,control AOI21 hypothesis,38.28,0,14.56,1,-9.8,-4,0
 SA1R,SA1R_ctl_b_n,n,SA1R_lower_control_n,vss,SA1_H_out,26555,20393,control AOI21 hypothesis,32.41,0,-2.19,0,-17.43,4,0
-SA1R,SA1R_drive_n,n,SA1R_lower_control,SA1R_lower_control_n,SA1R_drive,26555,20416,control AOI21 hypothesis,47.61,-1,21.31,0,54.7,0,0
+SA1R,SA1R_drive_n,n,SA1R_lower_control,SA1R_lower_control_n,SA1R_lower_out,26555,20416,control AOI21 hypothesis,47.61,-1,21.31,0,54.7,0,0
 SB1R,SB1R_sense_p,p,SB1R_upper_control,SB1R_upper_control_p,SB1R_s,27535,20008,control AOI21 hypothesis,31.94,0,7.48,2,29.69,1,0
 SB1R,SB1R_ctl_a_p,p,SB1R_upper_control,SB1R_upper_control_p,SB1_H_out,27535,20039,control AOI21 hypothesis,30.19,1,22.85,3,28.67,1,0
 SB1R,SB1R_return_a_p,p,SB1R_upper_control_p,vdd,SB1R_aux_n,27499,20070,control AOI21 hypothesis,32.0,0,23.3,2,42.52,1,0
 SB1R,SB1R_return_b_p,p,SB1R_lower_control_p,vdd,SB1R_aux_n,27491,20364,control AOI21 hypothesis,29.09,1,18.87,2,37.39,2,0
 SB1R,SB1R_ctl_b_p,p,SB1R_lower_control,SB1R_lower_control_p,SB1_H_out,27527,20395,control AOI21 hypothesis,38.09,0,20.46,1,36.94,2,0
-SB1R,SB1R_drive_p,p,SB1R_lower_control,SB1R_lower_control_p,SB1R_drive,27527,20426,control AOI21 hypothesis,38.72,1,29.56,3,43.39,2,0
+SB1R,SB1R_drive_p,p,SB1R_lower_control,SB1R_lower_control_p,SB1R_lower_out,27527,20426,control AOI21 hypothesis,38.72,1,29.56,3,43.39,2,0
 SB1R,SB1R_sense_n,n,SB1R_upper_control,SB1R_upper_control_n,SB1R_s,27649,20007,control AOI21 hypothesis,26.78,2,6.8,2,-20.54,4,0
 SB1R,SB1R_ctl_a_n,n,SB1R_upper_control_n,vss,SB1_H_out,27649,20030,control AOI21 hypothesis,31.8,1,28.19,1,42.54,-1,0
 SB1R,SB1R_return_a_n,n,SB1R_upper_control,vss,SB1R_aux_n,27649,20061,control AOI21 hypothesis,33.11,1,21.69,2,9.57,1,0
 SB1R,SB1R_return_b_n,n,SB1R_lower_control,vss,SB1R_aux_n,27662,20364,control AOI21 hypothesis,35.11,1,14.78,1,32.89,-4,0
 SB1R,SB1R_ctl_b_n,n,SB1R_lower_control_n,vss,SB1_H_out,27662,20395,control AOI21 hypothesis,30.37,0,10.07,1,34.28,-4,0
-SB1R,SB1R_drive_n,n,SB1R_lower_control,SB1R_lower_control_n,SB1R_drive,27662,20418,control AOI21 hypothesis,45.07,0,30.0,-1,34.0,3,0
+SB1R,SB1R_drive_n,n,SB1R_lower_control,SB1R_lower_control_n,SB1R_lower_out,27662,20418,control AOI21 hypothesis,45.07,0,30.0,-1,34.0,3,0
 SC1R,SC1R_sense_p,p,SC1R_upper_control,SC1R_upper_control_p,SC1R_s,27899,20008,control AOI21 hypothesis,25.83,0,11.28,1,27.46,0,0
 SC1R,SC1R_ctl_a_p,p,SC1R_upper_control,SC1R_upper_control_p,SC1_H_out,27899,20039,control AOI21 hypothesis,25.2,1,17.39,3,23.91,0,0
 SC1R,SC1R_return_a_p,p,SC1R_upper_control_p,vdd,SC1R_aux_n,27863,20070,control AOI21 hypothesis,31.57,0,21.17,2,31.57,0,0
 SC1R,SC1R_return_b_p,p,SC1R_lower_control_p,vdd,SC1R_aux_n,27855,20364,control AOI21 hypothesis,28.91,1,19.69,3,26.22,2,0
 SC1R,SC1R_ctl_b_p,p,SC1R_lower_control,SC1R_lower_control_p,SC1_H_out,27891,20395,control AOI21 hypothesis,30.65,0,14.8,3,28.19,2,0
-SC1R,SC1R_drive_p,p,SC1R_lower_control,SC1R_lower_control_p,SC1R_drive,27891,20426,control AOI21 hypothesis,30.85,1,26.78,4,26.37,3,0
+SC1R,SC1R_drive_p,p,SC1R_lower_control,SC1R_lower_control_p,SC1R_lower_out,27891,20426,control AOI21 hypothesis,30.85,1,26.78,4,26.37,3,0
 SC1R,SC1R_sense_n,n,SC1R_upper_control,SC1R_upper_control_n,SC1R_s,28012,20008,control AOI21 hypothesis,25.57,1,4.89,1,-24.54,-4,0
 SC1R,SC1R_ctl_a_n,n,SC1R_upper_control_n,vss,SC1_H_out,28012,20031,control AOI21 hypothesis,32.43,1,25.41,1,23.5,-3,0
 SC1R,SC1R_return_a_n,n,SC1R_upper_control,vss,SC1R_aux_n,28012,20062,control AOI21 hypothesis,33.93,1,17.41,2,18.44,0,0
 SC1R,SC1R_return_b_n,n,SC1R_lower_control,vss,SC1R_aux_n,28026,20364,control AOI21 hypothesis,32.09,1,11.72,4,16.57,-4,0
 SC1R,SC1R_ctl_b_n,n,SC1R_lower_control_n,vss,SC1_H_out,28026,20395,control AOI21 hypothesis,27.76,0,6.78,3,40.02,-4,0
-SC1R,SC1R_drive_n,n,SC1R_lower_control,SC1R_lower_control_n,SC1R_drive,28026,20418,control AOI21 hypothesis,38.8,0,25.33,2,48.11,3,0
+SC1R,SC1R_drive_n,n,SC1R_lower_control,SC1R_lower_control_n,SC1R_lower_out,28026,20418,control AOI21 hypothesis,38.8,0,25.33,2,48.11,3,0
 SD1R,SD1R_sense_p,p,SD1R_upper_control,SD1R_upper_control_p,SD1R_s,29025,20006,control AOI21 hypothesis,28.44,0,14.33,3,29.28,0,0
 SD1R,SD1R_ctl_a_p,p,SD1R_upper_control,SD1R_upper_control_p,SD1_H_out,29025,20037,control AOI21 hypothesis,23.65,1,14.63,4,26.39,1,0
 SD1R,SD1R_return_a_p,p,SD1R_upper_control_p,vdd,SD1R_aux_n,28989,20068,control AOI21 hypothesis,28.26,0,14.96,3,35.35,0,0
 SD1R,SD1R_return_b_p,p,SD1R_lower_control_p,vdd,SD1R_aux_n,28981,20362,control AOI21 hypothesis,28.98,1,16.7,2,28.76,2,0
 SD1R,SD1R_ctl_b_p,p,SD1R_lower_control,SD1R_lower_control_p,SD1_H_out,29017,20393,control AOI21 hypothesis,35.17,0,16.02,2,39.39,2,0
-SD1R,SD1R_drive_p,p,SD1R_lower_control,SD1R_lower_control_p,SD1R_drive,29017,20424,control AOI21 hypothesis,33.52,1,28.06,3,23.15,1,0
+SD1R,SD1R_drive_p,p,SD1R_lower_control,SD1R_lower_control_p,SD1R_lower_out,29017,20424,control AOI21 hypothesis,33.52,1,28.06,3,23.15,1,0
 SD1R,SD1R_sense_n,n,SD1R_upper_control,SD1R_upper_control_n,SD1R_s,29138,20006,control AOI21 hypothesis,24.46,1,9.3,2,-26.46,4,0
 SD1R,SD1R_ctl_a_n,n,SD1R_upper_control_n,vss,SD1_H_out,29138,20029,control AOI21 hypothesis,31.22,0,19.78,2,38.48,-2,0
 SD1R,SD1R_return_a_n,n,SD1R_upper_control,vss,SD1R_aux_n,29138,20060,control AOI21 hypothesis,28.93,1,16.8,4,10.26,0,0
 SD1R,SD1R_return_b_n,n,SD1R_lower_control,vss,SD1R_aux_n,29152,20362,control AOI21 hypothesis,27.48,0,12.83,2,21.76,-4,0
 SD1R,SD1R_ctl_b_n,n,SD1R_lower_control_n,vss,SD1_H_out,29152,20393,control AOI21 hypothesis,28.56,0,1.81,2,38.0,-4,0
-SD1R,SD1R_drive_n,n,SD1R_lower_control,SD1R_lower_control_n,SD1R_drive,29152,20416,control AOI21 hypothesis,38.81,-1,28.52,1,29.8,3,0
+SD1R,SD1R_drive_n,n,SD1R_lower_control,SD1R_lower_control_n,SD1R_lower_out,29152,20416,control AOI21 hypothesis,38.81,-1,28.52,1,29.8,3,0
 SA2R,SA2R_sense_p,p,SA2R_upper_control,SA2R_upper_control_p,SA2R_s,26428,21466,control AOI21 hypothesis,34.67,1,9.83,0,36.56,0,0
 SA2R,SA2R_ctl_a_p,p,SA2R_upper_control,SA2R_upper_control_p,SA2_H_out,26428,21497,control AOI21 hypothesis,32.44,1,17.07,2,30.52,0,0
 SA2R,SA2R_return_a_p,p,SA2R_upper_control_p,vdd,SA2R_aux_n,26392,21528,control AOI21 hypothesis,36.43,1,22.7,1,32.09,0,0
 SA2R,SA2R_return_b_p,p,SA2R_lower_control_p,vdd,SA2R_aux_n,26382,21820,control AOI21 hypothesis,32.65,0,12.43,2,26.11,1,0
 SA2R,SA2R_ctl_b_p,p,SA2R_lower_control,SA2R_lower_control_p,SA2_H_out,26418,21851,control AOI21 hypothesis,33.33,0,4.96,2,32.41,0,0
-SA2R,SA2R_drive_p,p,SA2R_lower_control,SA2R_lower_control_p,SA2R_drive,26418,21882,control AOI21 hypothesis,33.72,0,22.31,4,35.5,2,0
+SA2R,SA2R_drive_p,p,SA2R_lower_control,SA2R_lower_control_p,SA2R_lower_out,26418,21882,control AOI21 hypothesis,33.72,0,22.31,4,35.5,2,0
 SA2R,SA2R_sense_n,n,SA2R_upper_control,SA2R_upper_control_n,SA2R_s,26541,21466,control AOI21 hypothesis,27.85,1,12.5,0,-8.85,4,0
 SA2R,SA2R_ctl_a_n,n,SA2R_upper_control_n,vss,SA2_H_out,26541,21489,control AOI21 hypothesis,43.63,0,29.56,0,59.43,-3,0
 SA2R,SA2R_return_a_n,n,SA2R_upper_control,vss,SA2R_aux_n,26541,21520,control AOI21 hypothesis,29.11,1,11.87,1,-21.17,0,0
 SA2R,SA2R_return_b_n,n,SA2R_lower_control,vss,SA2R_aux_n,26553,21820,control AOI21 hypothesis,30.26,0,13.28,2,11.22,4,0
 SA2R,SA2R_ctl_b_n,n,SA2R_lower_control_n,vss,SA2_H_out,26553,21851,control AOI21 hypothesis,24.89,0,3.46,2,26.09,-4,0
-SA2R,SA2R_drive_n,n,SA2R_lower_control,SA2R_lower_control_n,SA2R_drive,26553,21874,control AOI21 hypothesis,42.89,-1,23.22,1,34.8,2,0
+SA2R,SA2R_drive_n,n,SA2R_lower_control,SA2R_lower_control_n,SA2R_lower_out,26553,21874,control AOI21 hypothesis,42.89,-1,23.22,1,34.8,2,0
 SB2R,SB2R_sense_p,p,SB2R_upper_control,SB2R_upper_control_p,SB2R_s,27533,21466,control AOI21 hypothesis,33.15,0,15.91,3,32.19,1,0
 SB2R,SB2R_ctl_a_p,p,SB2R_upper_control,SB2R_upper_control_p,SB2_H_out,27533,21497,control AOI21 hypothesis,34.59,1,20.22,4,33.04,2,0
 SB2R,SB2R_return_a_p,p,SB2R_upper_control_p,vdd,SB2R_aux_n,27497,21528,control AOI21 hypothesis,32.3,0,21.46,3,32.91,1,0
 SB2R,SB2R_return_b_p,p,SB2R_lower_control_p,vdd,SB2R_aux_n,27485,21817,control AOI21 hypothesis,36.8,1,13.56,1,36.65,2,0
 SB2R,SB2R_ctl_b_p,p,SB2R_lower_control,SB2R_lower_control_p,SB2_H_out,27521,21848,control AOI21 hypothesis,38.91,0,9.07,1,38.85,2,0
-SB2R,SB2R_drive_p,p,SB2R_lower_control,SB2R_lower_control_p,SB2R_drive,27521,21879,control AOI21 hypothesis,34.8,1,24.06,3,38.0,2,0
+SB2R,SB2R_drive_p,p,SB2R_lower_control,SB2R_lower_control_p,SB2R_lower_out,27521,21879,control AOI21 hypothesis,34.8,1,24.06,3,38.0,2,0
 SB2R,SB2R_sense_n,n,SB2R_upper_control,SB2R_upper_control_n,SB2R_s,27646,21466,control AOI21 hypothesis,24.61,0,6.7,3,-14.2,2,0
 SB2R,SB2R_ctl_a_n,n,SB2R_upper_control_n,vss,SB2_H_out,27646,21489,control AOI21 hypothesis,45.46,0,33.31,2,33.04,-3,0
 SB2R,SB2R_return_a_n,n,SB2R_upper_control,vss,SB2R_aux_n,27646,21520,control AOI21 hypothesis,28.54,0,11.2,3,-14.09,-4,0
 SB2R,SB2R_return_b_n,n,SB2R_lower_control,vss,SB2R_aux_n,27657,21817,control AOI21 hypothesis,28.35,1,9.8,1,0.5,2,0
 SB2R,SB2R_ctl_b_n,n,SB2R_lower_control_n,vss,SB2_H_out,27657,21848,control AOI21 hypothesis,24.15,1,8.02,1,1.19,-4,0
-SB2R,SB2R_drive_n,n,SB2R_lower_control,SB2R_lower_control_n,SB2R_drive,27657,21871,control AOI21 hypothesis,40.96,0,24.15,0,39.31,0,0
+SB2R,SB2R_drive_n,n,SB2R_lower_control,SB2R_lower_control_n,SB2R_lower_out,27657,21871,control AOI21 hypothesis,40.96,0,24.15,0,39.31,0,0
 SC2R,SC2R_sense_p,p,SC2R_upper_control,SC2R_upper_control_p,SC2R_s,27897,21466,control AOI21 hypothesis,30.39,0,14.91,2,18.48,-3,0
 SC2R,SC2R_ctl_a_p,p,SC2R_upper_control,SC2R_upper_control_p,SC2_H_out,27897,21497,control AOI21 hypothesis,28.91,1,18.87,3,22.31,-3,0
 SC2R,SC2R_return_a_p,p,SC2R_upper_control_p,vdd,SC2R_aux_n,27861,21528,control AOI21 hypothesis,34.39,0,20.52,3,16.85,-3,0
 SC2R,SC2R_return_b_p,p,SC2R_lower_control_p,vdd,SC2R_aux_n,27849,21818,control AOI21 hypothesis,27.0,0,20.24,1,20.3,1,0
 SC2R,SC2R_ctl_b_p,p,SC2R_lower_control,SC2R_lower_control_p,SC2_H_out,27885,21849,control AOI21 hypothesis,31.54,-1,17.93,1,22.31,0,0
-SC2R,SC2R_drive_p,p,SC2R_lower_control,SC2R_lower_control_p,SC2R_drive,27885,21880,control AOI21 hypothesis,28.67,1,29.59,3,21.48,1,0
+SC2R,SC2R_drive_p,p,SC2R_lower_control,SC2R_lower_control_p,SC2R_lower_out,27885,21880,control AOI21 hypothesis,28.67,1,29.59,3,21.48,1,0
 SC2R,SC2R_sense_n,n,SC2R_upper_control,SC2R_upper_control_n,SC2R_s,28010,21465,control AOI21 hypothesis,25.56,1,13.67,2,-17.78,4,0
 SC2R,SC2R_ctl_a_n,n,SC2R_upper_control_n,vss,SC2_H_out,28010,21488,control AOI21 hypothesis,38.56,1,22.11,1,26.02,-2,0
 SC2R,SC2R_return_a_n,n,SC2R_upper_control,vss,SC2R_aux_n,28010,21519,control AOI21 hypothesis,33.44,1,21.06,3,11.98,0,0
 SC2R,SC2R_return_b_n,n,SC2R_lower_control,vss,SC2R_aux_n,28020,21818,control AOI21 hypothesis,27.15,0,19.76,1,10.83,-4,0
 SC2R,SC2R_ctl_b_n,n,SC2R_lower_control_n,vss,SC2_H_out,28020,21849,control AOI21 hypothesis,24.19,0,8.04,0,26.46,-4,0
-SC2R,SC2R_drive_n,n,SC2R_lower_control,SC2R_lower_control_n,SC2R_drive,28020,21872,control AOI21 hypothesis,36.63,-1,30.04,0,23.8,-4,0
+SC2R,SC2R_drive_n,n,SC2R_lower_control,SC2R_lower_control_n,SC2R_lower_out,28020,21872,control AOI21 hypothesis,36.63,-1,30.04,0,23.8,-4,0
 SD2R,SD2R_sense_p,p,SD2R_upper_control,SD2R_upper_control_p,SD2R_s,29023,21465,control AOI21 hypothesis,30.46,0,16.69,1,25.22,0,0
 SD2R,SD2R_ctl_a_p,p,SD2R_upper_control,SD2R_upper_control_p,SD2_H_out,29023,21496,control AOI21 hypothesis,31.5,1,20.13,2,20.31,0,0
 SD2R,SD2R_return_a_p,p,SD2R_upper_control_p,vdd,SD2R_aux_n,28987,21527,control AOI21 hypothesis,36.07,0,20.35,2,25.65,0,0
 SD2R,SD2R_return_b_p,p,SD2R_lower_control_p,vdd,SD2R_aux_n,28979,21820,control AOI21 hypothesis,28.44,0,19.15,3,23.87,1,0
 SD2R,SD2R_ctl_b_p,p,SD2R_lower_control,SD2R_lower_control_p,SD2_H_out,29015,21851,control AOI21 hypothesis,29.63,0,5.76,2,28.67,1,0
-SD2R,SD2R_drive_p,p,SD2R_lower_control,SD2R_lower_control_p,SD2R_drive,29015,21882,control AOI21 hypothesis,30.72,1,29.41,4,23.7,1,0
+SD2R,SD2R_drive_p,p,SD2R_lower_control,SD2R_lower_control_p,SD2R_lower_out,29015,21882,control AOI21 hypothesis,30.72,1,29.41,4,23.7,1,0
 SD2R,SD2R_sense_n,n,SD2R_upper_control,SD2R_upper_control_n,SD2R_s,29136,21464,control AOI21 hypothesis,23.85,1,9.5,0,-27.3,-4,0
 SD2R,SD2R_ctl_a_n,n,SD2R_upper_control_n,vss,SD2_H_out,29136,21487,control AOI21 hypothesis,41.76,0,27.91,0,26.02,-3,0
 SD2R,SD2R_return_a_n,n,SD2R_upper_control,vss,SD2R_aux_n,29136,21518,control AOI21 hypothesis,31.5,1,17.65,2,3.22,0,0
 SD2R,SD2R_return_b_n,n,SD2R_lower_control,vss,SD2R_aux_n,29150,21820,control AOI21 hypothesis,28.94,0,11.33,4,10.94,-4,0
 SD2R,SD2R_ctl_b_n,n,SD2R_lower_control_n,vss,SD2_H_out,29150,21851,control AOI21 hypothesis,26.98,0,1.87,3,27.07,-4,0
-SD2R,SD2R_drive_n,n,SD2R_lower_control,SD2R_lower_control_n,SD2R_drive,29150,21874,control AOI21 hypothesis,34.19,-1,30.5,2,36.37,2,0
+SD2R,SD2R_drive_n,n,SD2R_lower_control,SD2R_lower_control_n,SD2R_lower_out,29150,21874,control AOI21 hypothesis,34.19,-1,30.5,2,36.37,2,0
 SA3R,SA3R_sense_p,p,SA3R_upper_control,SA3R_upper_control_p,SA3R_s,26424,22921,control AOI21 hypothesis,32.74,0,2.02,2,33.48,1,0
 SA3R,SA3R_ctl_a_p,p,SA3R_upper_control,SA3R_upper_control_p,SA3_H_out,26424,22952,control AOI21 hypothesis,35.96,1,10.31,3,36.67,2,0
 SA3R,SA3R_return_a_p,p,SA3R_upper_control_p,vdd,SA3R_aux_n,26388,22983,control AOI21 hypothesis,40.28,1,17.81,2,33.89,2,0
 SA3R,SA3R_return_b_p,p,SA3R_lower_control_p,vdd,SA3R_aux_n,26376,23273,control AOI21 hypothesis,27.02,0,14.41,2,32.65,2,0
 SA3R,SA3R_ctl_b_p,p,SA3R_lower_control,SA3R_lower_control_p,SA3_H_out,26412,23304,control AOI21 hypothesis,30.22,0,13.65,1,28.61,-2,0
-SA3R,SA3R_drive_p,p,SA3R_lower_control,SA3R_lower_control_p,SA3R_drive,26412,23335,control AOI21 hypothesis,26.56,1,20.91,2,26.96,-1,0
+SA3R,SA3R_drive_p,p,SA3R_lower_control,SA3R_lower_control_p,SA3R_lower_out,26412,23335,control AOI21 hypothesis,26.56,1,20.91,2,26.96,-1,0
 SA3R,SA3R_sense_n,n,SA3R_upper_control,SA3R_upper_control_n,SA3R_s,26538,22921,control AOI21 hypothesis,25.17,1,9.93,2,-20.22,3,0
 SA3R,SA3R_ctl_a_n,n,SA3R_upper_control_n,vss,SA3_H_out,26538,22944,control AOI21 hypothesis,41.76,0,19.17,2,31.35,-1,0
 SA3R,SA3R_return_a_n,n,SA3R_upper_control,vss,SA3R_aux_n,26538,22975,control AOI21 hypothesis,28.39,1,7.41,3,28.87,2,0
 SA3R,SA3R_return_b_n,n,SA3R_lower_control,vss,SA3R_aux_n,26547,23273,control AOI21 hypothesis,22.76,0,3.28,1,13.04,3,0
 SA3R,SA3R_ctl_b_n,n,SA3R_lower_control_n,vss,SA3_H_out,26547,23304,control AOI21 hypothesis,22.19,0,5.98,1,-6.44,-4,0
-SA3R,SA3R_drive_n,n,SA3R_lower_control,SA3R_lower_control_n,SA3R_drive,26547,23327,control AOI21 hypothesis,33.09,-1,17.52,0,54.04,0,0
+SA3R,SA3R_drive_n,n,SA3R_lower_control,SA3R_lower_control_n,SA3R_lower_out,26547,23327,control AOI21 hypothesis,33.09,-1,17.52,0,54.04,0,0
 SB3R,SB3R_sense_p,p,SB3R_upper_control,SB3R_upper_control_p,SB3R_s,27528,22919,control AOI21 hypothesis,33.87,1,17.02,2,38.02,3,0
 SB3R,SB3R_ctl_a_p,p,SB3R_upper_control,SB3R_upper_control_p,SB3_H_out,27528,22950,control AOI21 hypothesis,38.15,1,12.37,2,26.07,4,0
 SB3R,SB3R_return_a_p,p,SB3R_upper_control_p,vdd,SB3R_aux_n,27492,22981,control AOI21 hypothesis,36.94,1,18.7,2,40.33,3,0
 SB3R,SB3R_return_b_p,p,SB3R_lower_control_p,vdd,SB3R_aux_n,27484,23274,control AOI21 hypothesis,26.72,1,13.81,2,29.43,4,0
 SB3R,SB3R_ctl_b_p,p,SB3R_lower_control,SB3R_lower_control_p,SB3_H_out,27520,23305,control AOI21 hypothesis,29.3,0,9.48,-1,31.54,4,0
-SB3R,SB3R_drive_p,p,SB3R_lower_control,SB3R_lower_control_p,SB3R_drive,27520,23336,control AOI21 hypothesis,27.15,0,18.81,2,30.43,4,0
+SB3R,SB3R_drive_p,p,SB3R_lower_control,SB3R_lower_control_p,SB3R_lower_out,27520,23336,control AOI21 hypothesis,27.15,0,18.81,2,30.43,4,0
 SB3R,SB3R_sense_n,n,SB3R_upper_control,SB3R_upper_control_n,SB3R_s,27642,22919,control AOI21 hypothesis,24.39,1,2.74,3,-4.93,-4,0
 SB3R,SB3R_ctl_a_n,n,SB3R_upper_control_n,vss,SB3_H_out,27642,22942,control AOI21 hypothesis,44.31,0,27.26,3,36.72,-1,0
 SB3R,SB3R_return_a_n,n,SB3R_upper_control,vss,SB3R_aux_n,27642,22973,control AOI21 hypothesis,29.48,1,8.02,4,0.44,2,0
 SB3R,SB3R_return_b_n,n,SB3R_lower_control,vss,SB3R_aux_n,27655,23274,control AOI21 hypothesis,26.26,0,2.94,1,22.65,-4,0
 SB3R,SB3R_ctl_b_n,n,SB3R_lower_control_n,vss,SB3_H_out,27655,23305,control AOI21 hypothesis,23.91,0,4.87,1,16.39,-4,0
-SB3R,SB3R_drive_n,n,SB3R_lower_control,SB3R_lower_control_n,SB3R_drive,27655,23328,control AOI21 hypothesis,30.65,-1,15.02,-1,21.31,2,0
+SB3R,SB3R_drive_n,n,SB3R_lower_control,SB3R_lower_control_n,SB3R_lower_out,27655,23328,control AOI21 hypothesis,30.65,-1,15.02,-1,21.31,2,0
 SC3R,SC3R_sense_p,p,SC3R_upper_control,SC3R_upper_control_p,SC3R_s,27892,22919,control AOI21 hypothesis,27.09,1,3.13,1,31.98,2,0
 SC3R,SC3R_ctl_a_p,p,SC3R_upper_control,SC3R_upper_control_p,SC3_H_out,27892,22950,control AOI21 hypothesis,31.69,1,18.04,2,25.5,2,0
 SC3R,SC3R_return_a_p,p,SC3R_upper_control_p,vdd,SC3R_aux_n,27856,22981,control AOI21 hypothesis,33.61,1,16.28,2,28.52,2,0
 SC3R,SC3R_return_b_p,p,SC3R_lower_control_p,vdd,SC3R_aux_n,27848,23274,control AOI21 hypothesis,22.7,1,19.35,4,22.15,3,0
 SC3R,SC3R_ctl_b_p,p,SC3R_lower_control,SC3R_lower_control_p,SC3_H_out,27884,23305,control AOI21 hypothesis,24.24,0,7.93,2,20.78,2,0
-SC3R,SC3R_drive_p,p,SC3R_lower_control,SC3R_lower_control_p,SC3R_drive,27884,23336,control AOI21 hypothesis,21.57,1,19.91,4,27.48,3,0
+SC3R,SC3R_drive_p,p,SC3R_lower_control,SC3R_lower_control_p,SC3R_lower_out,27884,23336,control AOI21 hypothesis,21.57,1,19.91,4,27.48,3,0
 SC3R,SC3R_sense_n,n,SC3R_upper_control,SC3R_upper_control_n,SC3R_s,28005,22919,control AOI21 hypothesis,23.69,1,6.44,2,-10.46,-4,0
 SC3R,SC3R_ctl_a_n,n,SC3R_upper_control_n,vss,SC3_H_out,28005,22942,control AOI21 hypothesis,41.24,0,25.33,3,53.56,0,0
 SC3R,SC3R_return_a_n,n,SC3R_upper_control,vss,SC3R_aux_n,28005,22973,control AOI21 hypothesis,26.09,1,7.11,4,-8.98,3,0
 SC3R,SC3R_return_b_n,n,SC3R_lower_control,vss,SC3R_aux_n,28019,23275,control AOI21 hypothesis,22.19,0,5.7,0,10.5,3,0
 SC3R,SC3R_ctl_b_n,n,SC3R_lower_control_n,vss,SC3_H_out,28019,23306,control AOI21 hypothesis,23.78,0,9.06,0,9.11,-4,0
-SC3R,SC3R_drive_n,n,SC3R_lower_control,SC3R_lower_control_n,SC3R_drive,28019,23329,control AOI21 hypothesis,28.37,-1,17.26,-1,40.31,1,0
+SC3R,SC3R_drive_n,n,SC3R_lower_control,SC3R_lower_control_n,SC3R_lower_out,28019,23329,control AOI21 hypothesis,28.37,-1,17.26,-1,40.31,1,0
 SD3R,SD3R_sense_p,p,SD3R_upper_control,SD3R_upper_control_p,SD3R_s,29021,22923,control AOI21 hypothesis,30.94,0,1.31,3,19.0,1,0
 SD3R,SD3R_ctl_a_p,p,SD3R_upper_control,SD3R_upper_control_p,SD3_H_out,29021,22954,control AOI21 hypothesis,32.2,0,9.94,3,23.59,2,0
 SD3R,SD3R_return_a_p,p,SD3R_upper_control_p,vdd,SD3R_aux_n,28985,22985,control AOI21 hypothesis,32.37,0,14.0,3,17.19,1,0
 SD3R,SD3R_return_b_p,p,SD3R_lower_control_p,vdd,SD3R_aux_n,28979,23279,control AOI21 hypothesis,25.09,1,16.02,3,25.87,3,0
 SD3R,SD3R_ctl_b_p,p,SD3R_lower_control,SD3R_lower_control_p,SD3_H_out,29015,23310,control AOI21 hypothesis,24.52,0,7.96,2,20.63,2,0
-SD3R,SD3R_drive_p,p,SD3R_lower_control,SD3R_lower_control_p,SD3R_drive,29015,23341,control AOI21 hypothesis,26.76,1,16.72,4,20.43,1,0
+SD3R,SD3R_drive_p,p,SD3R_lower_control,SD3R_lower_control_p,SD3R_lower_out,29015,23341,control AOI21 hypothesis,26.76,1,16.72,4,20.43,1,0
 SD3R,SD3R_sense_n,n,SD3R_upper_control,SD3R_upper_control_n,SD3R_s,29134,22922,control AOI21 hypothesis,18.3,1,4.11,1,-16.33,-4,0
 SD3R,SD3R_ctl_a_n,n,SD3R_upper_control_n,vss,SD3_H_out,29134,22945,control AOI21 hypothesis,39.59,0,28.2,1,31.22,0,0
 SD3R,SD3R_return_a_n,n,SD3R_upper_control,vss,SD3R_aux_n,29134,22976,control AOI21 hypothesis,26.61,1,4.0,3,39.15,2,0
 SD3R,SD3R_return_b_n,n,SD3R_lower_control,vss,SD3R_aux_n,29153,23283,control AOI21 hypothesis,25.09,-3,14.96,-1,5.22,3,0
 SD3R,SD3R_ctl_b_n,n,SD3R_lower_control_n,vss,SD3_H_out,29153,23314,control AOI21 hypothesis,20.0,-3,9.43,0,12.46,-4,0
-SD3R,SD3R_drive_n,n,SD3R_lower_control,SD3R_lower_control_n,SD3R_drive,29153,23337,control AOI21 hypothesis,30.48,-4,21.31,-2,31.63,1,0
+SD3R,SD3R_drive_n,n,SD3R_lower_control,SD3R_lower_control_n,SD3R_lower_out,29153,23337,control AOI21 hypothesis,30.48,-4,21.31,-2,31.63,1,0
 SA4R,SA4R_sense_p,p,SA4R_upper_control,SA4R_upper_control_p,SA4R_s,26428,24382,control AOI21 hypothesis,30.8,0,8.48,3,27.52,0,0
 SA4R,SA4R_ctl_a_p,p,SA4R_upper_control,SA4R_upper_control_p,SA4_H_out,26428,24413,control AOI21 hypothesis,35.09,1,16.43,4,27.72,0,0
 SA4R,SA4R_return_a_p,p,SA4R_upper_control_p,vdd,SA4R_aux_n,26392,24444,control AOI21 hypothesis,36.39,0,18.8,3,22.96,0,0
 SA4R,SA4R_return_b_p,p,SA4R_lower_control_p,vdd,SA4R_aux_n,26383,24739,control AOI21 hypothesis,32.57,0,14.48,3,36.46,2,0
 SA4R,SA4R_ctl_b_p,p,SA4R_lower_control,SA4R_lower_control_p,SA4_H_out,26419,24770,control AOI21 hypothesis,34.93,0,1.06,2,28.3,1,0
-SA4R,SA4R_drive_p,p,SA4R_lower_control,SA4R_lower_control_p,SA4R_drive,26419,24801,control AOI21 hypothesis,29.48,1,25.39,4,31.15,2,0
+SA4R,SA4R_drive_p,p,SA4R_lower_control,SA4R_lower_control_p,SA4R_lower_out,26419,24801,control AOI21 hypothesis,29.48,1,25.39,4,31.15,2,0
 SA4R,SA4R_sense_n,n,SA4R_upper_control,SA4R_upper_control_n,SA4R_s,26541,24382,control AOI21 hypothesis,26.56,1,1.85,2,-26.46,-4,0
 SA4R,SA4R_ctl_a_n,n,SA4R_upper_control_n,vss,SA4_H_out,26541,24405,control AOI21 hypothesis,43.57,0,24.57,2,50.11,-1,0
 SA4R,SA4R_return_a_n,n,SA4R_upper_control,vss,SA4R_aux_n,26541,24436,control AOI21 hypothesis,34.39,0,6.98,3,37.74,0,0
 SA4R,SA4R_return_b_n,n,SA4R_lower_control,vss,SA4R_aux_n,26555,24738,control AOI21 hypothesis,29.39,1,0.8,2,14.22,-4,0
 SA4R,SA4R_ctl_b_n,n,SA4R_lower_control_n,vss,SA4_H_out,26555,24769,control AOI21 hypothesis,25.37,0,-0.13,0,35.31,-4,0
-SA4R,SA4R_drive_n,n,SA4R_lower_control,SA4R_lower_control_n,SA4R_drive,26555,24792,control AOI21 hypothesis,38.24,0,15.83,0,54.11,2,0
+SA4R,SA4R_drive_n,n,SA4R_lower_control,SA4R_lower_control_n,SA4R_lower_out,26555,24792,control AOI21 hypothesis,38.24,0,15.83,0,54.11,2,0
 SB4R,SB4R_sense_p,p,SB4R_upper_control,SB4R_upper_control_p,SB4R_s,27537,24388,control AOI21 hypothesis,33.2,0,10.09,1,12.35,1,0
 SB4R,SB4R_ctl_a_p,p,SB4R_upper_control,SB4R_upper_control_p,SB4_H_out,27537,24419,control AOI21 hypothesis,32.61,1,12.85,1,29.04,1,0
 SB4R,SB4R_return_a_p,p,SB4R_upper_control_p,vdd,SB4R_aux_n,27501,24450,control AOI21 hypothesis,36.2,0,8.37,2,31.33,1,0
 SB4R,SB4R_return_b_p,p,SB4R_lower_control_p,vdd,SB4R_aux_n,27493,24745,control AOI21 hypothesis,25.04,0,15.44,2,34.11,1,0
 SB4R,SB4R_ctl_b_p,p,SB4R_lower_control,SB4R_lower_control_p,SB4_H_out,27529,24776,control AOI21 hypothesis,26.15,0,8.56,2,23.63,3,0
-SB4R,SB4R_drive_p,p,SB4R_lower_control,SB4R_lower_control_p,SB4R_drive,27529,24807,control AOI21 hypothesis,27.93,0,18.76,3,23.83,4,0
+SB4R,SB4R_drive_p,p,SB4R_lower_control,SB4R_lower_control_p,SB4R_lower_out,27529,24807,control AOI21 hypothesis,27.93,0,18.76,3,23.83,4,0
 SB4R,SB4R_sense_n,n,SB4R_upper_control,SB4R_upper_control_n,SB4R_s,27650,24388,control AOI21 hypothesis,27.74,1,5.44,2,-20.65,4,0
 SB4R,SB4R_ctl_a_n,n,SB4R_upper_control_n,vss,SB4_H_out,27650,24411,control AOI21 hypothesis,40.72,0,27.54,2,30.63,-3,0
 SB4R,SB4R_return_a_n,n,SB4R_upper_control,vss,SB4R_aux_n,27650,24442,control AOI21 hypothesis,30.13,1,12.41,4,35.67,1,0
 SB4R,SB4R_return_b_n,n,SB4R_lower_control,vss,SB4R_aux_n,27665,24745,control AOI21 hypothesis,26.33,0,6.33,3,5.89,3,0
 SB4R,SB4R_ctl_b_n,n,SB4R_lower_control_n,vss,SB4_H_out,27665,24776,control AOI21 hypothesis,23.89,0,-0.7,2,32.04,-4,0
-SB4R,SB4R_drive_n,n,SB4R_lower_control,SB4R_lower_control_n,SB4R_drive,27665,24799,control AOI21 hypothesis,34.2,-1,20.74,0,24.61,-4,0
+SB4R,SB4R_drive_n,n,SB4R_lower_control,SB4R_lower_control_n,SB4R_lower_out,27665,24799,control AOI21 hypothesis,34.2,-1,20.74,0,24.61,-4,0
 SC4R,SC4R_sense_p,p,SC4R_upper_control,SC4R_upper_control_p,SC4R_s,27901,24388,control AOI21 hypothesis,27.46,0,7.35,3,26.96,-1,0
 SC4R,SC4R_ctl_a_p,p,SC4R_upper_control,SC4R_upper_control_p,SC4_H_out,27901,24419,control AOI21 hypothesis,30.07,1,21.39,4,24.72,-1,0
 SC4R,SC4R_return_a_p,p,SC4R_upper_control_p,vdd,SC4R_aux_n,27865,24450,control AOI21 hypothesis,33.57,1,14.17,3,6.37,-1,0
 SC4R,SC4R_return_b_p,p,SC4R_lower_control_p,vdd,SC4R_aux_n,27857,24745,control AOI21 hypothesis,21.19,0,6.41,2,29.98,1,0
 SC4R,SC4R_ctl_b_p,p,SC4R_lower_control,SC4R_lower_control_p,SC4_H_out,27893,24776,control AOI21 hypothesis,23.89,-1,1.33,1,29.61,1,0
-SC4R,SC4R_drive_p,p,SC4R_lower_control,SC4R_lower_control_p,SC4R_drive,27893,24807,control AOI21 hypothesis,29.5,0,24.57,3,22.98,1,0
+SC4R,SC4R_drive_p,p,SC4R_lower_control,SC4R_lower_control_p,SC4R_lower_out,27893,24807,control AOI21 hypothesis,29.5,0,24.57,3,22.98,1,0
 SC4R,SC4R_sense_n,n,SC4R_upper_control,SC4R_upper_control_n,SC4R_s,28014,24388,control AOI21 hypothesis,22.33,1,6.94,2,-9.0,4,0
 SC4R,SC4R_ctl_a_n,n,SC4R_upper_control_n,vss,SC4_H_out,28014,24411,control AOI21 hypothesis,33.24,0,26.33,1,44.15,-4,0
 SC4R,SC4R_return_a_n,n,SC4R_upper_control,vss,SC4R_aux_n,28014,24442,control AOI21 hypothesis,26.65,1,12.8,3,22.3,-1,0
 SC4R,SC4R_return_b_n,n,SC4R_lower_control,vss,SC4R_aux_n,28028,24744,control AOI21 hypothesis,24.48,0,8.85,1,10.67,4,0
 SC4R,SC4R_ctl_b_n,n,SC4R_lower_control_n,vss,SC4_H_out,28028,24775,control AOI21 hypothesis,22.07,0,-6.3,1,10.54,-4,0
-SC4R,SC4R_drive_n,n,SC4R_lower_control,SC4R_lower_control_n,SC4R_drive,28028,24798,control AOI21 hypothesis,33.7,1,24.74,0,25.22,2,0
+SC4R,SC4R_drive_n,n,SC4R_lower_control,SC4R_lower_control_n,SC4R_lower_out,28028,24798,control AOI21 hypothesis,33.7,1,24.74,0,25.22,2,0
 SD4R,SD4R_sense_p,p,SD4R_upper_control,SD4R_upper_control_p,SD4R_s,29030,24388,control AOI21 hypothesis,27.94,0,13.02,2,16.09,2,0
 SD4R,SD4R_ctl_a_p,p,SD4R_upper_control,SD4R_upper_control_p,SD4_H_out,29030,24419,control AOI21 hypothesis,27.02,0,15.46,2,34.0,2,0
 SD4R,SD4R_return_a_p,p,SD4R_upper_control_p,vdd,SD4R_aux_n,28994,24450,control AOI21 hypothesis,31.13,0,17.48,3,30.94,3,0
 SD4R,SD4R_return_b_p,p,SD4R_lower_control_p,vdd,SD4R_aux_n,28985,24744,control AOI21 hypothesis,27.65,1,11.22,4,38.02,3,0
 SD4R,SD4R_ctl_b_p,p,SD4R_lower_control,SD4R_lower_control_p,SD4_H_out,29021,24775,control AOI21 hypothesis,27.19,0,7.0,3,27.0,3,0
-SD4R,SD4R_drive_p,p,SD4R_lower_control,SD4R_lower_control_p,SD4R_drive,29021,24806,control AOI21 hypothesis,24.37,1,18.72,4,26.57,4,0
+SD4R,SD4R_drive_p,p,SD4R_lower_control,SD4R_lower_control_p,SD4R_lower_out,29021,24806,control AOI21 hypothesis,24.37,1,18.72,4,26.57,4,0
 SD4R,SD4R_sense_n,n,SD4R_upper_control,SD4R_upper_control_n,SD4R_s,29143,24388,control AOI21 hypothesis,18.65,1,2.02,1,-18.07,4,0
 SD4R,SD4R_ctl_a_n,n,SD4R_upper_control_n,vss,SD4_H_out,29143,24411,control AOI21 hypothesis,31.33,0,29.76,0,45.5,-2,0
 SD4R,SD4R_return_a_n,n,SD4R_upper_control,vss,SD4R_aux_n,29143,24442,control AOI21 hypothesis,21.87,0,14.93,2,10.61,0,0
 SD4R,SD4R_return_b_n,n,SD4R_lower_control,vss,SD4R_aux_n,29156,24744,control AOI21 hypothesis,23.28,0,4.24,4,6.98,3,0
 SD4R,SD4R_ctl_b_n,n,SD4R_lower_control_n,vss,SD4_H_out,29156,24775,control AOI21 hypothesis,20.09,0,-0.54,2,32.7,-4,0
-SD4R,SD4R_drive_n,n,SD4R_lower_control,SD4R_lower_control_n,SD4R_drive,29156,24798,control AOI21 hypothesis,31.28,0,26.96,2,44.72,2,0
+SD4R,SD4R_drive_n,n,SD4R_lower_control,SD4R_lower_control_n,SD4R_lower_out,29156,24798,control AOI21 hypothesis,31.28,0,26.96,2,44.72,2,0
 EE1R,EE1R_sense_p,p,EE1R_upper_control,EE1R_upper_control_p,EE1R_s,29028,11186,control AOI21 hypothesis,25.07,1,-0.15,1,29.67,1,0
 EE1R,EE1R_ctl_a_p,p,EE1R_upper_control,EE1R_upper_control_p,EE1R_ctl,29028,11217,control AOI21 hypothesis,29.63,1,16.44,2,30.78,1,0
 EE1R,EE1R_return_a_p,p,EE1R_upper_control_p,vdd,EE1R_aux_n,28992,11248,control AOI21 hypothesis,29.35,0,13.72,1,28.94,1,0
 EE1R,EE1R_return_b_p,p,EE1R_lower_control_p,vdd,EE1R_aux_n,28984,11542,control AOI21 hypothesis,27.65,1,19.22,3,26.17,2,0
 EE1R,EE1R_ctl_b_p,p,EE1R_lower_control,EE1R_lower_control_p,EE1R_ctl,29020,11573,control AOI21 hypothesis,28.46,0,6.02,2,34.06,2,0
-EE1R,EE1R_drive_p,p,EE1R_lower_control,EE1R_lower_control_p,EE1R_drive,29020,11604,control AOI21 hypothesis,27.24,1,26.61,4,24.59,2,0
+EE1R,EE1R_drive_p,p,EE1R_lower_control,EE1R_lower_control_p,EE1R_lower_out,29020,11604,control AOI21 hypothesis,27.24,1,26.61,4,24.59,2,0
 EE1R,EE1R_sense_n,n,EE1R_upper_control,EE1R_upper_control_n,EE1R_s,29141,11187,control AOI21 hypothesis,27.37,0,6.54,3,-12.89,-4,0
 EE1R,EE1R_ctl_a_n,n,EE1R_upper_control_n,vss,EE1R_ctl,29141,11210,control AOI21 hypothesis,43.96,-1,24.59,2,37.48,-1,0
 EE1R,EE1R_return_a_n,n,EE1R_upper_control,vss,EE1R_aux_n,29141,11241,control AOI21 hypothesis,33.39,0,14.54,4,5.04,1,0
 EE1R,EE1R_return_b_n,n,EE1R_lower_control,vss,EE1R_aux_n,29157,11545,control AOI21 hypothesis,33.93,1,0.93,-1,-3.07,2,0
 EE1R,EE1R_ctl_b_n,n,EE1R_lower_control_n,vss,EE1R_ctl,29157,11576,control AOI21 hypothesis,32.63,1,5.19,0,5.22,-4,0
-EE1R,EE1R_drive_n,n,EE1R_lower_control,EE1R_lower_control_n,EE1R_drive,29157,11599,control AOI21 hypothesis,48.33,1,27.98,-2,46.8,0,0
+EE1R,EE1R_drive_n,n,EE1R_lower_control,EE1R_lower_control_n,EE1R_lower_out,29157,11599,control AOI21 hypothesis,48.33,1,27.98,-2,46.8,0,0
 EE2R,EE2R_sense_p,p,EE2R_upper_control,EE2R_upper_control_p,EE2R_s,29032,12689,control AOI21 hypothesis,22.94,0,5.02,1,36.87,0,0
 EE2R,EE2R_ctl_a_p,p,EE2R_upper_control,EE2R_upper_control_p,SD2_G_out,29032,12720,control AOI21 hypothesis,27.24,0,13.52,1,22.67,0,0
 EE2R,EE2R_return_a_p,p,EE2R_upper_control_p,vdd,EE2R_aux_n,28996,12751,control AOI21 hypothesis,29.89,0,15.72,0,26.15,0,0
 EE2R,EE2R_return_b_p,p,EE2R_lower_control_p,vdd,EE2R_aux_n,28989,13044,control AOI21 hypothesis,32.02,1,11.43,2,36.8,1,0
 EE2R,EE2R_ctl_b_p,p,EE2R_lower_control,EE2R_lower_control_p,SD2_G_out,29025,13075,control AOI21 hypothesis,31.2,0,3.41,1,24.74,2,0
-EE2R,EE2R_drive_p,p,EE2R_lower_control,EE2R_lower_control_p,EE2R_drive,29025,13106,control AOI21 hypothesis,28.98,1,23.35,2,21.06,2,0
+EE2R,EE2R_drive_p,p,EE2R_lower_control,EE2R_lower_control_p,EE2R_lower_out,29025,13106,control AOI21 hypothesis,28.98,1,23.35,2,21.06,2,0
 EE2R,EE2R_sense_n,n,EE2R_upper_control,EE2R_upper_control_n,EE2R_s,29145,12689,control AOI21 hypothesis,24.15,0,9.24,3,-30.65,4,0
 EE2R,EE2R_ctl_a_n,n,EE2R_upper_control_n,vss,SD2_G_out,29145,12712,control AOI21 hypothesis,39.85,0,26.69,2,18.41,-1,0
 EE2R,EE2R_return_a_n,n,EE2R_upper_control,vss,EE2R_aux_n,29145,12743,control AOI21 hypothesis,33.83,1,17.48,4,-19.5,3,0
 EE2R,EE2R_return_b_n,n,EE2R_lower_control,vss,EE2R_aux_n,29159,13045,control AOI21 hypothesis,36.09,0,19.43,1,-7.13,2,0
 EE2R,EE2R_ctl_b_n,n,EE2R_lower_control_n,vss,SD2_G_out,29159,13076,control AOI21 hypothesis,32.35,-1,14.74,0,-2.76,-4,0
-EE2R,EE2R_drive_n,n,EE2R_lower_control,EE2R_lower_control_n,EE2R_drive,29159,13099,control AOI21 hypothesis,39.74,-1,29.91,0,34.3,0,0
+EE2R,EE2R_drive_n,n,EE2R_lower_control,EE2R_lower_control_n,EE2R_lower_out,29159,13099,control AOI21 hypothesis,39.74,-1,29.91,0,34.3,0,0
 EE3R,EE3R_sense_p,p,EE3R_upper_control,EE3R_upper_control_p,EE3R_s,29032,14189,control AOI21 hypothesis,21.46,0,5.69,1,21.96,1,0
 EE3R,EE3R_ctl_a_p,p,EE3R_upper_control,EE3R_upper_control_p,SD3_G_out,29032,14220,control AOI21 hypothesis,25.59,0,27.35,3,34.44,2,0
 EE3R,EE3R_return_a_p,p,EE3R_upper_control_p,vdd,EE3R_aux_n,28996,14251,control AOI21 hypothesis,24.93,0,13.24,2,20.85,2,0
 EE3R,EE3R_return_b_p,p,EE3R_lower_control_p,vdd,EE3R_aux_n,28984,14540,control AOI21 hypothesis,26.54,1,17.85,3,32.89,3,0
 EE3R,EE3R_ctl_b_p,p,EE3R_lower_control,EE3R_lower_control_p,SD3_G_out,29020,14571,control AOI21 hypothesis,28.63,0,6.22,2,31.89,3,0
-EE3R,EE3R_drive_p,p,EE3R_lower_control,EE3R_lower_control_p,EE3R_drive,29020,14602,control AOI21 hypothesis,28.5,1,27.24,4,34.41,4,0
+EE3R,EE3R_drive_p,p,EE3R_lower_control,EE3R_lower_control_p,EE3R_lower_out,29020,14602,control AOI21 hypothesis,28.5,1,27.24,4,34.41,4,0
 EE3R,EE3R_sense_n,n,EE3R_upper_control,EE3R_upper_control_n,EE3R_s,29145,14188,control AOI21 hypothesis,27.13,2,8.85,4,-21.85,4,0
 EE3R,EE3R_ctl_a_n,n,EE3R_upper_control_n,vss,SD3_G_out,29145,14211,control AOI21 hypothesis,29.59,0,18.17,2,42.57,-3,0
 EE3R,EE3R_return_a_n,n,EE3R_upper_control,vss,EE3R_aux_n,29145,14242,control AOI21 hypothesis,27.02,1,10.31,4,7.09,-1,0
 EE3R,EE3R_return_b_n,n,EE3R_lower_control,vss,EE3R_aux_n,29155,14542,control AOI21 hypothesis,36.24,1,0.67,3,3.31,3,0
 EE3R,EE3R_ctl_b_n,n,EE3R_lower_control_n,vss,SD3_G_out,29155,14573,control AOI21 hypothesis,28.15,-2,-1.81,2,12.06,-4,0
-EE3R,EE3R_drive_n,n,EE3R_lower_control,EE3R_lower_control_n,EE3R_drive,29155,14596,control AOI21 hypothesis,38.22,-2,26.87,1,63.96,2,0
+EE3R,EE3R_drive_n,n,EE3R_lower_control,EE3R_lower_control_n,EE3R_lower_out,29155,14596,control AOI21 hypothesis,38.22,-2,26.87,1,63.96,2,0
 EM1R,EM1R_sense_p,p,EM1R_upper_control,EM1R_upper_control_p,EM1R_s,28159,11189,control AOI21 hypothesis,18.06,1,0.3,0,24.09,-2,0
 EM1R,EM1R_ctl_a_p,p,EM1R_upper_control,EM1R_upper_control_p,SC1_G_out,28159,11220,control AOI21 hypothesis,13.07,2,19.07,3,27.91,-2,0
 EM1R,EM1R_return_a_p,p,EM1R_upper_control_p,vdd,EM1R_aux_n,28123,11251,control AOI21 hypothesis,24.24,1,13.48,2,18.15,-1,0
 EM1R,EM1R_return_b_p,p,EM1R_lower_control_p,vdd,EM1R_aux_n,28115,11544,control AOI21 hypothesis,26.43,2,13.2,-1,27.37,2,0
 EM1R,EM1R_ctl_b_p,p,EM1R_lower_control,EM1R_lower_control_p,SC1_G_out,28151,11575,control AOI21 hypothesis,27.24,1,14.83,0,22.48,2,0
-EM1R,EM1R_drive_p,p,EM1R_lower_control,EM1R_lower_control_p,EM1R_drive,28151,11606,control AOI21 hypothesis,22.8,2,24.3,1,26.43,3,0
+EM1R,EM1R_drive_p,p,EM1R_lower_control,EM1R_lower_control_p,EM1R_lower_out,28151,11606,control AOI21 hypothesis,22.8,2,24.3,1,26.43,3,0
 EM1R,EM1R_sense_n,n,EM1R_upper_control,EM1R_upper_control_n,EM1R_s,28266,11185,control AOI21 hypothesis,33.48,2,12.33,1,-7.37,-4,0
 EM1R,EM1R_ctl_a_n,n,EM1R_upper_control_n,vss,SC1_G_out,28266,11208,control AOI21 hypothesis,33.7,-1,13.43,-1,26.78,-1,0
 EM1R,EM1R_return_a_n,n,EM1R_upper_control,vss,EM1R_aux_n,28266,11239,control AOI21 hypothesis,45.28,1,17.46,1,10.28,2,0
 EM1R,EM1R_return_b_n,n,EM1R_lower_control,vss,EM1R_aux_n,28280,11542,control AOI21 hypothesis,41.98,0,10.44,3,27.56,1,0
 EM1R,EM1R_ctl_b_n,n,EM1R_lower_control_n,vss,SC1_G_out,28280,11573,control AOI21 hypothesis,32.67,0,1.72,3,27.0,0,0
-EM1R,EM1R_drive_n,n,EM1R_lower_control,EM1R_lower_control_n,EM1R_drive,28280,11596,control AOI21 hypothesis,51.19,-1,32.74,2,31.11,1,0
+EM1R,EM1R_drive_n,n,EM1R_lower_control,EM1R_lower_control_n,EM1R_lower_out,28280,11596,control AOI21 hypothesis,51.19,-1,32.74,2,31.11,1,0
 EM2R,EM2R_sense_p,p,EM2R_upper_control,EM2R_upper_control_p,EM2R_s,28159,12689,control AOI21 hypothesis,19.93,0,10.04,1,38.02,1,0
 EM2R,EM2R_ctl_a_p,p,EM2R_upper_control,EM2R_upper_control_p,SC2_G_out,28159,12720,control AOI21 hypothesis,26.61,2,10.76,1,17.13,0,0
 EM2R,EM2R_return_a_p,p,EM2R_upper_control_p,vdd,EM2R_aux_n,28123,12751,control AOI21 hypothesis,24.74,1,16.96,1,20.11,0,0
 EM2R,EM2R_return_b_p,p,EM2R_lower_control_p,vdd,EM2R_aux_n,28115,13045,control AOI21 hypothesis,30.8,1,17.35,3,23.78,3,0
 EM2R,EM2R_ctl_b_p,p,EM2R_lower_control,EM2R_lower_control_p,SC2_G_out,28151,13076,control AOI21 hypothesis,24.33,0,6.44,2,18.41,2,0
-EM2R,EM2R_drive_p,p,EM2R_lower_control,EM2R_lower_control_p,EM2R_drive,28151,13107,control AOI21 hypothesis,30.93,0,22.54,3,15.07,3,0
+EM2R,EM2R_drive_p,p,EM2R_lower_control,EM2R_lower_control_p,EM2R_lower_out,28151,13107,control AOI21 hypothesis,30.93,0,22.54,3,15.07,3,0
 EM2R,EM2R_sense_n,n,EM2R_upper_control,EM2R_upper_control_n,EM2R_s,28270,12688,control AOI21 hypothesis,31.2,1,9.39,3,9.7,-4,0
 EM2R,EM2R_ctl_a_n,n,EM2R_upper_control_n,vss,SC2_G_out,28270,12711,control AOI21 hypothesis,45.39,0,23.5,2,30.54,1,0
 EM2R,EM2R_return_a_n,n,EM2R_upper_control,vss,EM2R_aux_n,28270,12742,control AOI21 hypothesis,30.93,1,8.52,4,15.24,4,0
 EM2R,EM2R_return_b_n,n,EM2R_lower_control,vss,EM2R_aux_n,28284,13044,control AOI21 hypothesis,38.54,1,13.04,2,30.24,1,0
 EM2R,EM2R_ctl_b_n,n,EM2R_lower_control_n,vss,SC2_G_out,28284,13075,control AOI21 hypothesis,39.26,0,13.13,1,24.37,0,0
-EM2R,EM2R_drive_n,n,EM2R_lower_control,EM2R_lower_control_n,EM2R_drive,28284,13098,control AOI21 hypothesis,52.35,0,31.91,1,31.78,0,0
+EM2R,EM2R_drive_n,n,EM2R_lower_control,EM2R_lower_control_n,EM2R_lower_out,28284,13098,control AOI21 hypothesis,52.35,0,31.91,1,31.78,0,0
 EM3R,EM3R_sense_p,p,EM3R_upper_control,EM3R_upper_control_p,EM3R_s,28158,14188,control AOI21 hypothesis,24.33,1,8.8,3,32.89,2,0
 EM3R,EM3R_ctl_a_p,p,EM3R_upper_control,EM3R_upper_control_p,SC3_G_out,28158,14219,control AOI21 hypothesis,26.17,2,21.59,4,28.69,2,0
 EM3R,EM3R_return_a_p,p,EM3R_upper_control_p,vdd,EM3R_aux_n,28122,14250,control AOI21 hypothesis,22.67,0,22.09,2,30.91,2,0
 EM3R,EM3R_return_b_p,p,EM3R_lower_control_p,vdd,EM3R_aux_n,28113,14543,control AOI21 hypothesis,27.7,1,12.43,1,37.56,1,0
 EM3R,EM3R_ctl_b_p,p,EM3R_lower_control,EM3R_lower_control_p,SC3_G_out,28149,14574,control AOI21 hypothesis,37.37,-3,17.11,1,25.89,0,0
-EM3R,EM3R_drive_p,p,EM3R_lower_control,EM3R_lower_control_p,EM3R_drive,28149,14605,control AOI21 hypothesis,33.87,-2,25.63,3,34.46,1,0
+EM3R,EM3R_drive_p,p,EM3R_lower_control,EM3R_lower_control_p,EM3R_lower_out,28149,14605,control AOI21 hypothesis,33.87,-2,25.63,3,34.46,1,0
 EM3R,EM3R_sense_n,n,EM3R_upper_control,EM3R_upper_control_n,EM3R_s,28271,14188,control AOI21 hypothesis,40.81,2,21.7,1,-28.76,4,0
 EM3R,EM3R_ctl_a_n,n,EM3R_upper_control_n,vss,SC3_G_out,28271,14211,control AOI21 hypothesis,46.76,0,25.07,0,46.22,-3,0
 EM3R,EM3R_return_a_n,n,EM3R_upper_control,vss,EM3R_aux_n,28271,14242,control AOI21 hypothesis,38.65,1,11.74,2,20.11,0,0
 EM3R,EM3R_return_b_n,n,EM3R_lower_control,vss,EM3R_aux_n,28280,14540,control AOI21 hypothesis,40.93,0,12.26,1,16.81,4,0
 EM3R,EM3R_ctl_b_n,n,EM3R_lower_control_n,vss,SC3_G_out,28280,14571,control AOI21 hypothesis,36.69,0,-3.59,1,14.3,-4,0
-EM3R,EM3R_drive_n,n,EM3R_lower_control,EM3R_lower_control_n,EM3R_drive,28280,14594,control AOI21 hypothesis,46.81,0,22.83,0,48.39,2,0
+EM3R,EM3R_drive_n,n,EM3R_lower_control,EM3R_lower_control_n,EM3R_lower_out,28280,14594,control AOI21 hypothesis,46.81,0,22.83,0,48.39,2,0
 EM4R,EM4R_sense_p,p,EM4R_upper_control,EM4R_upper_control_p,EM4R_s,28158,15687,control AOI21 hypothesis,23.3,1,8.93,3,23.57,-2,0
 EM4R,EM4R_ctl_a_p,p,EM4R_upper_control,EM4R_upper_control_p,SD4_G_out,28158,15718,control AOI21 hypothesis,29.15,-1,18.65,4,22.46,-2,0
 EM4R,EM4R_return_a_p,p,EM4R_upper_control_p,vdd,EM4R_aux_n,28122,15749,control AOI21 hypothesis,22.04,1,17.56,3,27.46,-2,0
 EM4R,EM4R_return_b_p,p,EM4R_lower_control_p,vdd,EM4R_aux_n,28113,16041,control AOI21 hypothesis,24.44,1,20.93,2,36.69,3,0
 EM4R,EM4R_ctl_b_p,p,EM4R_lower_control,EM4R_lower_control_p,EM4R_ctl_b,28149,16072,control AOI21 hypothesis,24.35,0,12.43,2,30.41,2,0
-EM4R,EM4R_drive_p,p,EM4R_lower_control,EM4R_lower_control_p,EM4R_drive,28149,16103,control AOI21 hypothesis,24.91,1,39.5,4,27.81,3,0
+EM4R,EM4R_drive_p,p,EM4R_lower_control,EM4R_lower_control_p,EM4R_lower_out,28149,16103,control AOI21 hypothesis,24.91,1,39.5,4,27.81,3,0
 EM4R,EM4R_sense_n,n,EM4R_upper_control,EM4R_upper_control_n,EM4R_s,28267,15685,control AOI21 hypothesis,28.83,1,11.26,2,1.78,-4,0
 EM4R,EM4R_ctl_a_n,n,EM4R_upper_control_n,vss,SD4_G_out,28267,15708,control AOI21 hypothesis,44.04,-1,18.59,0,39.7,-1,0
 EM4R,EM4R_return_a_n,n,EM4R_upper_control,vss,EM4R_aux_n,28267,15739,control AOI21 hypothesis,35.72,1,22.93,3,16.39,1,0
 EM4R,EM4R_return_b_n,n,EM4R_lower_control,vss,EM4R_aux_n,28281,16040,control AOI21 hypothesis,38.89,1,11.2,1,17.46,3,0
 EM4R,EM4R_ctl_b_n,n,EM4R_lower_control_n,vss,EM4R_ctl_b,28281,16071,control AOI21 hypothesis,38.87,0,4.67,1,15.89,-4,0
-EM4R,EM4R_drive_n,n,EM4R_lower_control,EM4R_lower_control_n,EM4R_drive,28281,16094,control AOI21 hypothesis,47.0,0,26.43,0,45.57,1,0
+EM4R,EM4R_drive_n,n,EM4R_lower_control,EM4R_lower_control_n,EM4R_lower_out,28281,16094,control AOI21 hypothesis,47.0,0,26.43,0,45.57,1,0
 EE0R,EE0R_sense_p,p,EE0R_upper_control,EE0R_upper_control_p,EE0R_s,29033,9691,control AOI21 hypothesis,28.89,0,8.37,1,18.24,2,0
 EE0R,EE0R_ctl_a_p,p,EE0R_upper_control,EE0R_upper_control_p,EE0R_ctl,29033,9722,control AOI21 hypothesis,33.74,1,24.85,3,26.06,2,0
 EE0R,EE0R_return_a_p,p,EE0R_upper_control_p,vdd,EE0R_aux_n,28997,9753,control AOI21 hypothesis,35.98,0,16.94,2,31.06,2,0
 EE0R,EE0R_return_b_p,p,EE0R_lower_control_p,vdd,EE0R_aux_n,28988,10047,control AOI21 hypothesis,31.94,1,15.56,4,30.87,0,0
 EE0R,EE0R_ctl_b_p,p,EE0R_lower_control,EE0R_lower_control_p,EE0R_ctl,29024,10078,control AOI21 hypothesis,27.87,0,0.31,3,16.57,0,0
-EE0R,EE0R_drive_p,p,EE0R_lower_control,EE0R_lower_control_p,EE0R_drive,29024,10109,control AOI21 hypothesis,26.13,1,15.96,4,18.02,0,0
+EE0R,EE0R_drive_p,p,EE0R_lower_control,EE0R_lower_control_p,EE0R_lower_out,29024,10109,control AOI21 hypothesis,26.13,1,15.96,4,18.02,0,0
 EE0R,EE0R_sense_n,n,EE0R_upper_control,EE0R_upper_control_n,EE0R_s,29147,9692,control AOI21 hypothesis,37.17,2,5.81,0,-11.13,-4,0
 EE0R,EE0R_ctl_a_n,n,EE0R_upper_control_n,vss,EE0R_ctl,29147,9715,control AOI21 hypothesis,46.8,1,22.54,0,47.59,0,0
 EE0R,EE0R_return_a_n,n,EE0R_upper_control,vss,EE0R_aux_n,29147,9746,control AOI21 hypothesis,23.8,-1,7.28,2,22.2,1,0
 EE0R,EE0R_return_b_n,n,EE0R_lower_control,vss,EE0R_aux_n,29160,10047,control AOI21 hypothesis,24.69,0,11.89,3,2.0,3,0
 EE0R,EE0R_ctl_b_n,n,EE0R_lower_control_n,vss,EE0R_ctl,29160,10078,control AOI21 hypothesis,23.43,0,-1.5,3,8.15,-4,0
-EE0R,EE0R_drive_n,n,EE0R_lower_control,EE0R_lower_control_n,EE0R_drive,29160,10101,control AOI21 hypothesis,40.33,-1,24.52,2,24.94,1,0
+EE0R,EE0R_drive_n,n,EE0R_lower_control,EE0R_lower_control_n,EE0R_lower_out,29160,10101,control AOI21 hypothesis,40.33,-1,24.52,2,24.94,1,0
 EM0R,EM0R_sense_p,p,EM0R_upper_control,EM0R_upper_control_p,EM0R_s,28158,9691,control AOI21 hypothesis,32.69,0,5.2,3,20.26,1,0
 EM0R,EM0R_ctl_a_p,p,EM0R_upper_control,EM0R_upper_control_p,SB4_G_out,28158,9722,control AOI21 hypothesis,29.89,1,18.56,3,23.24,2,0
 EM0R,EM0R_return_a_p,p,EM0R_upper_control_p,vdd,EM0R_aux_n,28122,9753,control AOI21 hypothesis,34.09,0,26.02,3,11.76,2,0
 EM0R,EM0R_return_b_p,p,EM0R_lower_control_p,vdd,EM0R_aux_n,28113,10047,control AOI21 hypothesis,23.98,0,18.57,3,29.98,0,0
 EM0R,EM0R_ctl_b_p,p,EM0R_lower_control,EM0R_lower_control_p,SB4_G_out,28149,10078,control AOI21 hypothesis,34.7,0,2.63,2,26.15,1,0
-EM0R,EM0R_drive_p,p,EM0R_lower_control,EM0R_lower_control_p,EM0R_drive,28149,10109,control AOI21 hypothesis,38.37,1,22.83,3,33.67,1,0
+EM0R,EM0R_drive_p,p,EM0R_lower_control,EM0R_lower_control_p,EM0R_lower_out,28149,10109,control AOI21 hypothesis,38.37,1,22.83,3,33.67,1,0
 EM0R,EM0R_sense_n,n,EM0R_upper_control,EM0R_upper_control_n,EM0R_s,28271,9690,control AOI21 hypothesis,29.65,1,9.76,2,-3.72,-4,0
 EM0R,EM0R_ctl_a_n,n,EM0R_upper_control_n,vss,SB4_G_out,28271,9713,control AOI21 hypothesis,36.06,-1,13.48,1,22.54,0,0
 EM0R,EM0R_return_a_n,n,EM0R_upper_control,vss,EM0R_aux_n,28271,9744,control AOI21 hypothesis,41.46,1,15.35,2,1.61,-4,0
 EM0R,EM0R_return_b_n,n,EM0R_lower_control,vss,EM0R_aux_n,28284,10047,control AOI21 hypothesis,34.09,0,12.98,2,11.78,3,0
 EM0R,EM0R_ctl_b_n,n,EM0R_lower_control_n,vss,SB4_G_out,28284,10078,control AOI21 hypothesis,33.17,0,-0.63,1,15.59,-4,0
-EM0R,EM0R_drive_n,n,EM0R_lower_control,EM0R_lower_control_n,EM0R_drive,28284,10101,control AOI21 hypothesis,54.61,-1,32.39,0,47.41,1,0
+EM0R,EM0R_drive_n,n,EM0R_lower_control,EM0R_lower_control_n,EM0R_lower_out,28284,10101,control AOI21 hypothesis,54.61,-1,32.39,0,47.41,1,0
 EW0R,EW0R_sense_p,p,EW0R_upper_control,EW0R_upper_control_p,EW0R_s,27400,9690,control AOI21 hypothesis,31.44,0,7.63,2,31.19,-1,0
 EW0R,EW0R_ctl_a_p,p,EW0R_upper_control,EW0R_upper_control_p,SB3_G_out,27400,9721,control AOI21 hypothesis,38.67,1,22.69,2,35.39,0,0
 EW0R,EW0R_return_a_p,p,EW0R_upper_control_p,vdd,EW0R_aux_n,27364,9752,control AOI21 hypothesis,37.89,0,12.96,1,27.28,0,0
 EW0R,EW0R_return_b_p,p,EW0R_lower_control_p,vdd,EW0R_aux_n,27356,10047,control AOI21 hypothesis,34.98,0,13.61,2,43.5,1,0
 EW0R,EW0R_ctl_b_p,p,EW0R_lower_control,EW0R_lower_control_p,SB3_G_out,27392,10078,control AOI21 hypothesis,38.37,0,10.44,2,37.22,0,0
-EW0R,EW0R_drive_p,p,EW0R_lower_control,EW0R_lower_control_p,EW0R_drive,27392,10109,control AOI21 hypothesis,33.37,1,24.28,4,23.28,0,0
+EW0R,EW0R_drive_p,p,EW0R_lower_control,EW0R_lower_control_p,EW0R_lower_out,27392,10109,control AOI21 hypothesis,33.37,1,24.28,4,23.28,0,0
 EW0R,EW0R_sense_n,n,EW0R_upper_control,EW0R_upper_control_n,EW0R_s,27514,9690,control AOI21 hypothesis,31.5,1,13.61,3,-24.35,4,0
 EW0R,EW0R_ctl_a_n,n,EW0R_upper_control_n,vss,SB3_G_out,27514,9713,control AOI21 hypothesis,37.3,-1,14.17,1,36.11,-2,0
 EW0R,EW0R_return_a_n,n,EW0R_upper_control,vss,EW0R_aux_n,27514,9744,control AOI21 hypothesis,41.17,0,11.85,3,12.83,0,0
 EW0R,EW0R_return_b_n,n,EW0R_lower_control,vss,EW0R_aux_n,27527,10047,control AOI21 hypothesis,36.52,0,11.24,3,10.63,3,0
 EW0R,EW0R_ctl_b_n,n,EW0R_lower_control_n,vss,SB3_G_out,27527,10078,control AOI21 hypothesis,30.39,-1,-0.13,3,19.78,-4,0
-EW0R,EW0R_drive_n,n,EW0R_lower_control,EW0R_lower_control_n,EW0R_drive,27527,10101,control AOI21 hypothesis,50.65,-1,29.96,1,48.72,2,0
+EW0R,EW0R_drive_n,n,EW0R_lower_control,EW0R_lower_control_n,EW0R_lower_out,27527,10101,control AOI21 hypothesis,50.65,-1,29.96,1,48.72,2,0
 EW1R,EW1R_sense_p,p,EW1R_upper_control,EW1R_upper_control_p,EW1R_s,27402,11188,control AOI21 hypothesis,29.44,1,10.17,3,26.57,3,0
 EW1R,EW1R_ctl_a_p,p,EW1R_upper_control,EW1R_upper_control_p,SB2_G_out,27402,11219,control AOI21 hypothesis,39.07,1,20.33,4,31.3,3,0
 EW1R,EW1R_return_a_p,p,EW1R_upper_control_p,vdd,EW1R_aux_n,27366,11250,control AOI21 hypothesis,34.56,1,13.44,4,39.87,3,0
 EW1R,EW1R_return_b_p,p,EW1R_lower_control_p,vdd,EW1R_aux_n,27358,11545,control AOI21 hypothesis,29.19,0,14.56,1,41.67,1,0
 EW1R,EW1R_ctl_b_p,p,EW1R_lower_control,EW1R_lower_control_p,SB2_G_out,27394,11576,control AOI21 hypothesis,33.41,0,10.52,1,25.44,1,0
-EW1R,EW1R_drive_p,p,EW1R_lower_control,EW1R_lower_control_p,EW1R_drive,27394,11607,control AOI21 hypothesis,38.39,1,28.63,3,26.3,1,0
+EW1R,EW1R_drive_p,p,EW1R_lower_control,EW1R_lower_control_p,EW1R_lower_out,27394,11607,control AOI21 hypothesis,38.39,1,28.63,3,26.3,1,0
 EW1R,EW1R_sense_n,n,EW1R_upper_control,EW1R_upper_control_n,EW1R_s,27516,11188,control AOI21 hypothesis,38.13,2,16.26,3,-8.8,4,0
 EW1R,EW1R_ctl_a_n,n,EW1R_upper_control_n,vss,SB2_G_out,27516,11211,control AOI21 hypothesis,50.57,-1,26.87,0,44.22,-3,0
 EW1R,EW1R_return_a_n,n,EW1R_upper_control,vss,EW1R_aux_n,27516,11242,control AOI21 hypothesis,41.26,1,20.24,2,13.8,0,0
 EW1R,EW1R_return_b_n,n,EW1R_lower_control,vss,EW1R_aux_n,27529,11545,control AOI21 hypothesis,39.85,0,19.17,1,17.76,-4,0
 EW1R,EW1R_ctl_b_n,n,EW1R_lower_control_n,vss,SB2_G_out,27529,11576,control AOI21 hypothesis,40.11,0,12.31,1,8.8,3,0
-EW1R,EW1R_drive_n,n,EW1R_lower_control,EW1R_lower_control_n,EW1R_drive,27529,11599,control AOI21 hypothesis,54.2,0,26.78,0,17.19,2,0
+EW1R,EW1R_drive_n,n,EW1R_lower_control,EW1R_lower_control_n,EW1R_lower_out,27529,11599,control AOI21 hypothesis,54.2,0,26.78,0,17.19,2,0
 MBR,MBR_sense_p,p,MBR_upper_control,MBR_upper_control_p,MBR_s,19562,13068,control AOI21 hypothesis,35.74,-1,6.17,-4,39.63,-1,0
 MBR,MBR_ctl_a_p,p,MBR_upper_control,MBR_upper_control_p,MBR_ctl_a,19562,13037,control AOI21 hypothesis,43.43,0,12.72,-3,17.59,-1,0
 MBR,MBR_return_a_p,p,MBR_upper_control_p,vdd,MBR_aux_n,19526,13006,control AOI21 hypothesis,45.2,0,28.87,-3,42.7,-1,0
 MBR,MBR_return_b_p,p,MBR_lower_control_p,vdd,MBR_aux_n,19523,12716,control AOI21 hypothesis,26.76,0,12.24,0,62.06,-1,0
 MBR,MBR_ctl_b_p,p,MBR_lower_control,MBR_lower_control_p,MBR_ctl_b,19559,12685,control AOI21 hypothesis,29.85,-1,11.04,-3,47.37,0,0
-MBR,MBR_drive_p,p,MBR_lower_control,MBR_lower_control_p,MBR_drive,19559,12654,control AOI21 hypothesis,25.33,0,4.48,-2,47.35,-4,0
+MBR,MBR_drive_p,p,MBR_lower_control,MBR_lower_control_p,MBR_lower_out,19559,12654,control AOI21 hypothesis,25.33,0,4.48,-2,47.35,-4,0
 MBR,MBR_sense_n,n,MBR_upper_control,MBR_upper_control_n,MBR_s,19675,13068,control AOI21 hypothesis,68.35,1,38.91,0,38.28,2,0
 MBR,MBR_ctl_a_n,n,MBR_upper_control_n,vss,MBR_ctl_a,19675,13045,control AOI21 hypothesis,57.44,0,18.28,-2,-13.22,-2,0
 MBR,MBR_return_a_n,n,MBR_upper_control,vss,MBR_aux_n,19675,13014,control AOI21 hypothesis,46.2,0,20.37,-1,-0.83,-1,0
 MBR,MBR_return_b_n,n,MBR_lower_control,vss,MBR_aux_n,19693,12717,control AOI21 hypothesis,40.94,-1,7.28,0,36.2,4,0
 MBR,MBR_ctl_b_n,n,MBR_lower_control_n,vss,MBR_ctl_b,19693,12686,control AOI21 hypothesis,63.28,0,34.2,1,45.37,4,0
-MBR,MBR_drive_n,n,MBR_lower_control,MBR_lower_control_n,MBR_drive,19693,12663,control AOI21 hypothesis,53.22,-1,17.54,-1,34.56,4,0
+MBR,MBR_drive_n,n,MBR_lower_control,MBR_lower_control_n,MBR_lower_out,19693,12663,control AOI21 hypothesis,53.22,-1,17.54,-1,34.56,4,0
 MJR,MJR_sense_p,p,MJR_upper_control,MJR_upper_control_p,MJR_s,18930,19802,control AOI21 hypothesis,36.26,1,7.24,2,46.35,2,0
 MJR,MJR_ctl_a_p,p,MJR_upper_control,MJR_upper_control_p,MJ_ctl,18930,19833,control AOI21 hypothesis,39.35,1,12.96,2,40.57,2,0
 MJR,MJR_return_a_p,p,MJR_upper_control_p,vdd,MJR_aux_n,18894,19864,control AOI21 hypothesis,37.69,1,25.93,2,47.81,2,0
@@ -8184,121 +8184,121 @@ PHM3R,PHM3R_ctl_a_p,p,PHM3R_upper_control,PHM3R_upper_control_p,PHM3R_ctl_a,2334
 PHM3R,PHM3R_return_a_p,p,PHM3R_upper_control_p,vdd,PHM3R_aux_n,23306,22473,control AOI21 hypothesis,36.11,0,19.26,3,40.37,2,0
 PHM3R,PHM3R_return_b_p,p,PHM3R_lower_control_p,vdd,PHM3R_aux_n,23298,22767,control AOI21 hypothesis,34.04,1,17.93,4,29.61,-1,0
 PHM3R,PHM3R_ctl_b_p,p,PHM3R_lower_control,PHM3R_lower_control_p,PHM3R_ctl_b,23334,22798,control AOI21 hypothesis,35.35,0,9.72,3,38.28,-2,0
-PHM3R,PHM3R_drive_p,p,PHM3R_lower_control,PHM3R_lower_control_p,PHM3R_drive,23334,22829,control AOI21 hypothesis,37.28,1,25.48,4,62.63,1,0
+PHM3R,PHM3R_drive_p,p,PHM3R_lower_control,PHM3R_lower_control_p,PHM3R_lower_out,23334,22829,control AOI21 hypothesis,37.28,1,25.48,4,62.63,1,0
 PHM3R,PHM3R_sense_n,n,PHM3R_upper_control,PHM3R_upper_control_n,PHM3R_s,23456,22411,control AOI21 hypothesis,21.41,1,6.02,2,-19.96,4,0
 PHM3R,PHM3R_ctl_a_n,n,PHM3R_upper_control_n,vss,PHM3R_ctl_a,23456,22434,control AOI21 hypothesis,30.33,0,31.91,1,41.61,-1,0
 PHM3R,PHM3R_return_a_n,n,PHM3R_upper_control,vss,PHM3R_aux_n,23456,22465,control AOI21 hypothesis,25.26,1,12.02,2,11.5,2,0
 PHM3R,PHM3R_return_b_n,n,PHM3R_lower_control,vss,PHM3R_aux_n,23469,22767,control AOI21 hypothesis,29.63,0,8.96,4,32.02,3,0
 PHM3R,PHM3R_ctl_b_n,n,PHM3R_lower_control_n,vss,PHM3R_ctl_b,23469,22798,control AOI21 hypothesis,25.63,0,2.96,3,2.65,-4,0
-PHM3R,PHM3R_drive_n,n,PHM3R_lower_control,PHM3R_lower_control_n,PHM3R_drive,23469,22821,control AOI21 hypothesis,41.83,0,24.65,2,46.81,0,0
+PHM3R,PHM3R_drive_n,n,PHM3R_lower_control,PHM3R_lower_control_n,PHM3R_lower_out,23469,22821,control AOI21 hypothesis,41.83,0,24.65,2,46.81,0,0
 PHM4R,PHM4R_sense_p,p,PHM4R_upper_control,PHM4R_upper_control_p,PHM4R_s,23345,23433,control AOI21 hypothesis,31.69,0,14.65,3,36.7,3,0
 PHM4R,PHM4R_ctl_a_p,p,PHM4R_upper_control,PHM4R_upper_control_p,PHM4R_ctl_a,23345,23464,control AOI21 hypothesis,29.78,1,15.28,4,37.48,3,0
 PHM4R,PHM4R_return_a_p,p,PHM4R_upper_control_p,vdd,PHM4R_aux_n,23309,23495,control AOI21 hypothesis,31.83,1,20.54,3,33.87,3,0
 PHM4R,PHM4R_return_b_p,p,PHM4R_lower_control_p,vdd,PHM4R_aux_n,23300,23790,control AOI21 hypothesis,30.7,1,11.98,2,23.61,3,0
 PHM4R,PHM4R_ctl_b_p,p,PHM4R_lower_control,PHM4R_lower_control_p,PHM4R_ctl_b,23336,23821,control AOI21 hypothesis,31.57,0,17.93,2,40.41,4,0
-PHM4R,PHM4R_drive_p,p,PHM4R_lower_control,PHM4R_lower_control_p,PHM4R_drive,23336,23852,control AOI21 hypothesis,30.22,1,23.22,4,42.59,4,0
+PHM4R,PHM4R_drive_p,p,PHM4R_lower_control,PHM4R_lower_control_p,PHM4R_lower_out,23336,23852,control AOI21 hypothesis,30.22,1,23.22,4,42.59,4,0
 PHM4R,PHM4R_sense_n,n,PHM4R_upper_control,PHM4R_upper_control_n,PHM4R_s,23459,23433,control AOI21 hypothesis,20.17,1,16.81,3,16.2,-4,0
 PHM4R,PHM4R_ctl_a_n,n,PHM4R_upper_control_n,vss,PHM4R_ctl_a,23459,23456,control AOI21 hypothesis,36.8,0,25.8,2,42.37,-3,0
 PHM4R,PHM4R_return_a_n,n,PHM4R_upper_control,vss,PHM4R_aux_n,23459,23487,control AOI21 hypothesis,28.56,1,11.87,3,3.35,1,0
 PHM4R,PHM4R_return_b_n,n,PHM4R_lower_control,vss,PHM4R_aux_n,23472,23790,control AOI21 hypothesis,31.96,0,11.43,2,12.67,4,0
 PHM4R,PHM4R_ctl_b_n,n,PHM4R_lower_control_n,vss,PHM4R_ctl_b,23472,23821,control AOI21 hypothesis,22.74,0,5.44,2,20.33,-4,0
-PHM4R,PHM4R_drive_n,n,PHM4R_lower_control,PHM4R_lower_control_n,PHM4R_drive,23472,23844,control AOI21 hypothesis,41.06,0,29.07,1,56.39,2,0
+PHM4R,PHM4R_drive_n,n,PHM4R_lower_control,PHM4R_lower_control_n,PHM4R_lower_out,23472,23844,control AOI21 hypothesis,41.06,0,29.07,1,56.39,2,0
 PHM5R,PHM5R_sense_p,p,PHM5R_upper_control,PHM5R_upper_control_p,PHM5R_s,23346,24453,control AOI21 hypothesis,29.02,0,8.26,4,35.02,3,0
 PHM5R,PHM5R_ctl_a_p,p,PHM5R_upper_control,PHM5R_upper_control_p,PHM5R_ctl_a,23346,24484,control AOI21 hypothesis,38.83,1,17.69,4,37.07,3,0
 PHM5R,PHM5R_return_a_p,p,PHM5R_upper_control_p,vdd,PHM5R_aux_n,23310,24515,control AOI21 hypothesis,37.44,1,20.83,4,42.43,3,0
 PHM5R,PHM5R_return_b_p,p,PHM5R_lower_control_p,vdd,PHM5R_aux_n,23310,24819,control AOI21 hypothesis,28.7,1,15.37,3,36.3,4,0
 PHM5R,PHM5R_ctl_b_p,p,PHM5R_lower_control,PHM5R_lower_control_p,PHM5R_ctl_b,23346,24850,control AOI21 hypothesis,29.26,0,13.24,2,24.09,4,0
-PHM5R,PHM5R_drive_p,p,PHM5R_lower_control,PHM5R_lower_control_p,PHM5R_drive,23346,24881,control AOI21 hypothesis,28.61,1,25.83,4,37.89,4,0
+PHM5R,PHM5R_drive_p,p,PHM5R_lower_control,PHM5R_lower_control_p,PHM5R_lower_out,23346,24881,control AOI21 hypothesis,28.61,1,25.83,4,37.89,4,0
 PHM5R,PHM5R_sense_n,n,PHM5R_upper_control,PHM5R_upper_control_n,PHM5R_s,23459,24453,control AOI21 hypothesis,25.98,1,9.63,3,-24.31,4,0
 PHM5R,PHM5R_ctl_a_n,n,PHM5R_upper_control_n,vss,PHM5R_ctl_a,23459,24476,control AOI21 hypothesis,40.78,0,25.7,2,53.81,-3,0
 PHM5R,PHM5R_return_a_n,n,PHM5R_upper_control,vss,PHM5R_aux_n,23459,24507,control AOI21 hypothesis,35.06,1,17.69,4,11.78,1,0
 PHM5R,PHM5R_return_b_n,n,PHM5R_lower_control,vss,PHM5R_aux_n,23482,24820,control AOI21 hypothesis,25.56,0,11.35,3,26.48,4,0
 PHM5R,PHM5R_ctl_b_n,n,PHM5R_lower_control_n,vss,PHM5R_ctl_b,23482,24851,control AOI21 hypothesis,23.61,0,11.91,0,44.94,-4,0
-PHM5R,PHM5R_drive_n,n,PHM5R_lower_control,PHM5R_lower_control_n,PHM5R_drive,23482,24874,control AOI21 hypothesis,30.33,-1,22.54,1,68.54,2,0
+PHM5R,PHM5R_drive_n,n,PHM5R_lower_control,PHM5R_lower_control_n,PHM5R_lower_out,23482,24874,control AOI21 hypothesis,30.33,-1,22.54,1,68.54,2,0
 PHVR,PHVR_sense_p,p,PHVR_upper_control,PHVR_upper_control_p,PHVR_s,21724,18880,control AOI21 hypothesis,41.0,1,6.3,3,46.61,1,0
 PHVR,PHVR_ctl_a_p,p,PHVR_upper_control,PHVR_upper_control_p,PHVR_ctl_a,21724,18911,control AOI21 hypothesis,44.15,1,9.65,4,42.8,1,0
 PHVR,PHVR_return_a_p,p,PHVR_upper_control_p,vdd,PHVR_aux_n,21688,18942,control AOI21 hypothesis,35.81,0,18.48,3,51.26,1,0
 PHVR,PHVR_return_b_p,p,PHVR_lower_control_p,vdd,PHVR_aux_n,21679,19235,control AOI21 hypothesis,27.09,1,13.35,2,45.81,2,0
 PHVR,PHVR_ctl_b_p,p,PHVR_lower_control,PHVR_lower_control_p,PHVR_ctl_b,21715,19266,control AOI21 hypothesis,32.83,-1,15.2,2,44.39,2,0
-PHVR,PHVR_drive_p,p,PHVR_lower_control,PHVR_lower_control_p,PHVR_drive,21715,19297,control AOI21 hypothesis,24.07,1,24.74,3,45.17,2,0
+PHVR,PHVR_drive_p,p,PHVR_lower_control,PHVR_lower_control_p,PHVR_lower_out,21715,19297,control AOI21 hypothesis,24.07,1,24.74,3,45.17,2,0
 PHVR,PHVR_sense_n,n,PHVR_upper_control,PHVR_upper_control_n,PHVR_s,21838,18880,control AOI21 hypothesis,33.3,1,5.54,2,-3.48,3,0
 PHVR,PHVR_ctl_a_n,n,PHVR_upper_control_n,vss,PHVR_ctl_a,21838,18903,control AOI21 hypothesis,45.83,0,25.52,2,36.57,-2,0
 PHVR,PHVR_return_a_n,n,PHVR_upper_control,vss,PHVR_aux_n,21838,18934,control AOI21 hypothesis,36.94,1,9.04,3,12.41,3,0
 PHVR,PHVR_return_b_n,n,PHVR_lower_control,vss,PHVR_aux_n,21849,19233,control AOI21 hypothesis,27.41,0,11.15,2,20.85,-4,0
 PHVR,PHVR_ctl_b_n,n,PHVR_lower_control_n,vss,PHVR_ctl_b,21849,19264,control AOI21 hypothesis,29.37,0,13.76,2,16.7,-4,0
-PHVR,PHVR_drive_n,n,PHVR_lower_control,PHVR_lower_control_n,PHVR_drive,21849,19287,control AOI21 hypothesis,38.31,-1,23.7,1,32.94,3,0
+PHVR,PHVR_drive_n,n,PHVR_lower_control,PHVR_lower_control_n,PHVR_lower_out,21849,19287,control AOI21 hypothesis,38.31,-1,23.7,1,32.94,3,0
 PHUR,PHUR_sense_p,p,PHUR_upper_control,PHUR_upper_control_p,PHUR_s,22623,19043,control AOI21 hypothesis,31.0,0,15.94,2,32.19,1,0
 PHUR,PHUR_ctl_a_p,p,PHUR_upper_control,PHUR_upper_control_p,PHUR_ctl_a,22623,19074,control AOI21 hypothesis,37.54,1,20.02,2,35.93,1,0
 PHUR,PHUR_return_a_p,p,PHUR_upper_control_p,vdd,PHUR_aux_n,22587,19105,control AOI21 hypothesis,35.0,0,17.83,2,36.39,1,0
 PHUR,PHUR_return_b_p,p,PHUR_lower_control_p,vdd,PHUR_aux_n,22576,19396,control AOI21 hypothesis,29.59,1,14.78,3,34.07,2,0
 PHUR,PHUR_ctl_b_p,p,PHUR_lower_control,PHUR_lower_control_p,PHUR_ctl_b,22612,19427,control AOI21 hypothesis,25.83,0,3.02,2,36.59,2,0
-PHUR,PHUR_drive_p,p,PHUR_lower_control,PHUR_lower_control_p,PHUR_drive,22612,19458,control AOI21 hypothesis,28.8,0,18.26,4,40.37,3,0
+PHUR,PHUR_drive_p,p,PHUR_lower_control,PHUR_lower_control_p,PHUR_lower_out,22612,19458,control AOI21 hypothesis,28.8,0,18.26,4,40.37,3,0
 PHUR,PHUR_sense_n,n,PHUR_upper_control,PHUR_upper_control_n,PHUR_s,22734,19042,control AOI21 hypothesis,26.91,1,13.56,1,-22.76,-4,0
 PHUR,PHUR_ctl_a_n,n,PHUR_upper_control_n,vss,PHUR_ctl_a,22734,19065,control AOI21 hypothesis,41.11,1,25.76,1,40.31,-2,0
 PHUR,PHUR_return_a_n,n,PHUR_upper_control,vss,PHUR_aux_n,22734,19096,control AOI21 hypothesis,29.93,1,17.28,2,7.17,1,0
 PHUR,PHUR_return_b_n,n,PHUR_lower_control,vss,PHUR_aux_n,22744,19393,control AOI21 hypothesis,21.69,0,-0.17,3,10.31,-4,0
 PHUR,PHUR_ctl_b_n,n,PHUR_lower_control_n,vss,PHUR_ctl_b,22744,19424,control AOI21 hypothesis,26.54,3,0.43,3,19.24,-4,0
-PHUR,PHUR_drive_n,n,PHUR_lower_control,PHUR_lower_control_n,PHUR_drive,22744,19447,control AOI21 hypothesis,32.61,3,18.85,2,35.44,2,0
+PHUR,PHUR_drive_n,n,PHUR_lower_control,PHUR_lower_control_n,PHUR_lower_out,22744,19447,control AOI21 hypothesis,32.61,3,18.85,2,35.44,2,0
 PH4R,PH4R_sense_p,p,PH4R_upper_control,PH4R_upper_control_p,PH4R_s,25099,19394,control AOI21 hypothesis,30.7,-1,11.7,-4,20.94,-3,0
 PH4R,PH4R_ctl_a_p,p,PH4R_upper_control,PH4R_upper_control_p,SA4_G_out,25099,19363,control AOI21 hypothesis,33.59,0,13.54,-2,46.02,-4,0
 PH4R,PH4R_return_a_p,p,PH4R_upper_control_p,vdd,PH4R_aux_n,25063,19332,control AOI21 hypothesis,32.46,-1,20.07,-1,37.91,-3,0
 PH4R,PH4R_return_b_p,p,PH4R_lower_control_p,vdd,PH4R_aux_n,25057,19044,control AOI21 hypothesis,33.76,-1,17.41,-2,57.81,-4,0
 PH4R,PH4R_ctl_b_p,p,PH4R_lower_control,PH4R_lower_control_p,SA4_G_out,25093,19013,control AOI21 hypothesis,37.07,-1,14.48,-2,52.94,-4,0
-PH4R,PH4R_drive_p,p,PH4R_lower_control,PH4R_lower_control_p,PH4R_drive,25093,18982,control AOI21 hypothesis,35.48,0,3.09,4,33.06,-4,0
+PH4R,PH4R_drive_p,p,PH4R_lower_control,PH4R_lower_control_p,PH4R_lower_out,25093,18982,control AOI21 hypothesis,35.48,0,3.09,4,33.06,-4,0
 PH4R,PH4R_sense_n,n,PH4R_upper_control,PH4R_upper_control_n,PH4R_s,25212,19395,control AOI21 hypothesis,38.87,2,18.44,0,46.13,4,0
 PH4R,PH4R_ctl_a_n,n,PH4R_upper_control_n,vss,SA4_G_out,25212,19372,control AOI21 hypothesis,27.93,1,13.2,-1,-17.54,-4,0
 PH4R,PH4R_return_a_n,n,PH4R_upper_control,vss,PH4R_aux_n,25212,19341,control AOI21 hypothesis,31.91,1,20.98,-1,8.59,1,0
 PH4R,PH4R_return_b_n,n,PH4R_lower_control,vss,PH4R_aux_n,25228,19045,control AOI21 hypothesis,31.61,1,2.5,-1,32.67,-1,0
 PH4R,PH4R_ctl_b_n,n,PH4R_lower_control_n,vss,SA4_G_out,25228,19014,control AOI21 hypothesis,49.13,1,21.43,0,44.41,2,0
-PH4R,PH4R_drive_n,n,PH4R_lower_control,PH4R_lower_control_n,PH4R_drive,25228,18991,control AOI21 hypothesis,30.39,0,5.09,-1,-9.89,-4,0
+PH4R,PH4R_drive_n,n,PH4R_lower_control,PH4R_lower_control_n,PH4R_lower_out,25228,18991,control AOI21 hypothesis,30.39,0,5.09,-1,-9.89,-4,0
 PH5R,PH5R_sense_p,p,PH5R_upper_control,PH5R_upper_control_p,PH5R_s,25097,24113,control AOI21 hypothesis,30.56,-1,16.72,-2,23.22,1,0
 PH5R,PH5R_ctl_a_p,p,PH5R_upper_control,PH5R_upper_control_p,SB1_G_out,25097,24082,control AOI21 hypothesis,33.11,0,15.67,-1,25.02,1,0
 PH5R,PH5R_return_a_p,p,PH5R_upper_control_p,vdd,PH5R_aux_n,25061,24051,control AOI21 hypothesis,23.48,2,19.06,-1,28.89,1,0
 PH5R,PH5R_return_b_p,p,PH5R_lower_control_p,vdd,PH5R_aux_n,25047,23754,control AOI21 hypothesis,32.17,0,21.41,-2,50.91,0,0
 PH5R,PH5R_ctl_b_p,p,PH5R_lower_control,PH5R_lower_control_p,SB1_G_out,25083,23723,control AOI21 hypothesis,34.72,-1,15.65,-3,45.89,1,0
-PH5R,PH5R_drive_p,p,PH5R_lower_control,PH5R_lower_control_p,PH5R_drive,25083,23692,control AOI21 hypothesis,32.59,0,8.44,-1,32.74,-1,0
+PH5R,PH5R_drive_p,p,PH5R_lower_control,PH5R_lower_control_p,PH5R_lower_out,25083,23692,control AOI21 hypothesis,32.59,0,8.44,-1,32.74,-1,0
 PH5R,PH5R_sense_n,n,PH5R_upper_control,PH5R_upper_control_n,PH5R_s,25212,24114,control AOI21 hypothesis,35.39,2,21.94,2,40.69,4,0
 PH5R,PH5R_ctl_a_n,n,PH5R_upper_control_n,vss,SB1_G_out,25212,24091,control AOI21 hypothesis,19.67,1,6.83,0,-3.07,-3,0
 PH5R,PH5R_return_a_n,n,PH5R_upper_control,vss,PH5R_aux_n,25212,24060,control AOI21 hypothesis,27.07,1,22.48,1,9.8,2,0
 PH5R,PH5R_return_b_n,n,PH5R_lower_control,vss,PH5R_aux_n,25219,23754,control AOI21 hypothesis,30.11,0,3.07,-1,-2.15,0,0
 PH5R,PH5R_ctl_b_n,n,PH5R_lower_control_n,vss,SB1_G_out,25219,23723,control AOI21 hypothesis,40.8,1,26.39,0,32.98,3,0
-PH5R,PH5R_drive_n,n,PH5R_lower_control,PH5R_lower_control_n,PH5R_drive,25219,23700,control AOI21 hypothesis,24.22,0,6.56,-1,-23.81,-4,0
+PH5R,PH5R_drive_n,n,PH5R_lower_control,PH5R_lower_control_n,PH5R_lower_out,25219,23700,control AOI21 hypothesis,24.22,0,6.56,-1,-23.81,-4,0
 PH3R,PH3R_sense_p,p,PH3R_upper_control,PH3R_upper_control_p,PH3R_s,26110,21226,control AOI21 hypothesis,33.26,0,9.74,2,32.02,3,0
 PH3R,PH3R_ctl_a_p,p,PH3R_upper_control,PH3R_upper_control_p,SA3_G_out,26110,21257,control AOI21 hypothesis,35.43,1,11.37,3,31.37,1,0
 PH3R,PH3R_return_a_p,p,PH3R_upper_control_p,vdd,PH3R_aux_n,26074,21288,control AOI21 hypothesis,36.67,0,18.43,3,30.91,1,0
 PH3R,PH3R_return_b_p,p,PH3R_lower_control_p,vdd,PH3R_aux_n,26061,21576,control AOI21 hypothesis,23.3,0,20.57,4,48.48,-1,0
 PH3R,PH3R_ctl_b_p,p,PH3R_lower_control,PH3R_lower_control_p,SA3_G_out,26097,21607,control AOI21 hypothesis,19.2,0,4.65,4,47.3,0,0
-PH3R,PH3R_drive_p,p,PH3R_lower_control,PH3R_lower_control_p,PH3R_drive,26097,21638,control AOI21 hypothesis,18.15,1,18.91,4,30.78,-1,0
+PH3R,PH3R_drive_p,p,PH3R_lower_control,PH3R_lower_control_p,PH3R_lower_out,26097,21638,control AOI21 hypothesis,18.15,1,18.91,4,30.78,-1,0
 PH3R,PH3R_sense_n,n,PH3R_upper_control,PH3R_upper_control_n,PH3R_s,26223,21225,control AOI21 hypothesis,23.15,2,6.96,1,6.94,-4,0
 PH3R,PH3R_ctl_a_n,n,PH3R_upper_control_n,vss,SA3_G_out,26223,21248,control AOI21 hypothesis,43.26,0,25.17,1,55.2,1,0
 PH3R,PH3R_return_a_n,n,PH3R_upper_control,vss,PH3R_aux_n,26223,21279,control AOI21 hypothesis,33.0,1,7.09,2,11.39,1,0
 PH3R,PH3R_return_b_n,n,PH3R_lower_control,vss,PH3R_aux_n,26236,21581,control AOI21 hypothesis,22.83,-1,10.93,1,-3.02,-4,0
 PH3R,PH3R_ctl_b_n,n,PH3R_lower_control_n,vss,SA3_G_out,26236,21612,control AOI21 hypothesis,18.24,-1,6.0,0,1.26,-4,0
-PH3R,PH3R_drive_n,n,PH3R_lower_control,PH3R_lower_control_n,PH3R_drive,26236,21635,control AOI21 hypothesis,26.06,-2,23.89,-1,47.85,0,0
+PH3R,PH3R_drive_n,n,PH3R_lower_control,PH3R_lower_control_n,PH3R_lower_out,26236,21635,control AOI21 hypothesis,26.06,-2,23.89,-1,47.85,0,0
 PH2R,PH2R_sense_p,p,PH2R_upper_control,PH2R_upper_control_p,PH2R_s,23354,18492,control AOI21 hypothesis,34.04,0,5.98,3,46.56,1,0
 PH2R,PH2R_ctl_a_p,p,PH2R_upper_control,PH2R_upper_control_p,SA2_G_out,23354,18523,control AOI21 hypothesis,37.76,1,10.0,2,4.26,1,0
 PH2R,PH2R_return_a_p,p,PH2R_upper_control_p,vdd,PH2R_aux_n,23318,18554,control AOI21 hypothesis,41.44,0,22.76,2,41.91,2,0
 PH2R,PH2R_return_b_p,p,PH2R_lower_control_p,vdd,PH2R_aux_n,23310,18849,control AOI21 hypothesis,39.37,0,16.83,4,41.46,3,0
 PH2R,PH2R_ctl_b_p,p,PH2R_lower_control,PH2R_lower_control_p,SA2_G_out,23346,18880,control AOI21 hypothesis,37.37,0,5.43,3,43.0,3,0
-PH2R,PH2R_drive_p,p,PH2R_lower_control,PH2R_lower_control_p,PH2R_drive,23346,18911,control AOI21 hypothesis,36.15,1,18.02,4,46.33,3,0
+PH2R,PH2R_drive_p,p,PH2R_lower_control,PH2R_lower_control_p,PH2R_lower_out,23346,18911,control AOI21 hypothesis,36.15,1,18.02,4,46.33,3,0
 PH2R,PH2R_sense_n,n,PH2R_upper_control,PH2R_upper_control_n,PH2R_s,23468,18492,control AOI21 hypothesis,28.35,1,5.19,2,-27.56,-4,0
 PH2R,PH2R_ctl_a_n,n,PH2R_upper_control_n,vss,SA2_G_out,23468,18515,control AOI21 hypothesis,37.04,0,27.3,0,43.19,-2,0
 PH2R,PH2R_return_a_n,n,PH2R_upper_control,vss,PH2R_aux_n,23468,18546,control AOI21 hypothesis,33.02,1,12.0,2,19.72,2,0
 PH2R,PH2R_return_b_n,n,PH2R_lower_control,vss,PH2R_aux_n,23481,18849,control AOI21 hypothesis,36.89,0,11.37,3,20.09,3,0
 PH2R,PH2R_ctl_b_n,n,PH2R_lower_control_n,vss,SA2_G_out,23481,18880,control AOI21 hypothesis,40.65,0,7.52,2,-11.15,4,0
-PH2R,PH2R_drive_n,n,PH2R_lower_control,PH2R_lower_control_n,PH2R_drive,23481,18903,control AOI21 hypothesis,51.17,0,23.15,2,32.19,0,0
+PH2R,PH2R_drive_n,n,PH2R_lower_control,PH2R_lower_control_n,PH2R_lower_out,23481,18903,control AOI21 hypothesis,51.17,0,23.15,2,32.19,0,0
 PH1R,PH1R_sense_p,p,PH1R_upper_control,PH1R_upper_control_p,PH1R_s,24195,19959,control AOI21 hypothesis,25.57,0,4.87,4,43.72,3,0
 PH1R,PH1R_ctl_a_p,p,PH1R_upper_control,PH1R_upper_control_p,SA1_G_out,24195,19990,control AOI21 hypothesis,27.35,1,2.76,4,33.87,3,0
 PH1R,PH1R_return_a_p,p,PH1R_upper_control_p,vdd,PH1R_aux_n,24159,20021,control AOI21 hypothesis,33.56,0,12.72,4,41.74,2,0
 PH1R,PH1R_return_b_p,p,PH1R_lower_control_p,vdd,PH1R_aux_n,24150,20315,control AOI21 hypothesis,37.56,1,18.44,4,49.06,4,0
 PH1R,PH1R_ctl_b_p,p,PH1R_lower_control,PH1R_lower_control_p,SA1_G_out,24186,20346,control AOI21 hypothesis,41.22,0,12.24,2,37.8,3,0
-PH1R,PH1R_drive_p,p,PH1R_lower_control,PH1R_lower_control_p,PH1R_drive,24186,20377,control AOI21 hypothesis,39.17,1,30.33,2,38.67,4,0
+PH1R,PH1R_drive_p,p,PH1R_lower_control,PH1R_lower_control_p,PH1R_lower_out,24186,20377,control AOI21 hypothesis,39.17,1,30.33,2,38.67,4,0
 PH1R,PH1R_sense_n,n,PH1R_upper_control,PH1R_upper_control_n,PH1R_s,24309,19959,control AOI21 hypothesis,19.3,1,12.37,1,-1.69,-4,0
 PH1R,PH1R_ctl_a_n,n,PH1R_upper_control_n,vss,SA1_G_out,24309,19982,control AOI21 hypothesis,28.98,0,24.31,0,42.63,0,0
 PH1R,PH1R_return_a_n,n,PH1R_upper_control,vss,PH1R_aux_n,24309,20013,control AOI21 hypothesis,27.91,1,10.35,2,11.02,3,0
 PH1R,PH1R_return_b_n,n,PH1R_lower_control,vss,PH1R_aux_n,24322,20315,control AOI21 hypothesis,33.54,0,9.87,3,26.39,3,0
 PH1R,PH1R_ctl_b_n,n,PH1R_lower_control_n,vss,SA1_G_out,24322,20346,control AOI21 hypothesis,31.17,1,9.3,4,4.87,-4,0
-PH1R,PH1R_drive_n,n,PH1R_lower_control,PH1R_lower_control_n,PH1R_drive,24322,20369,control AOI21 hypothesis,46.98,0,23.04,2,39.94,1,0
+PH1R,PH1R_drive_n,n,PH1R_lower_control,PH1R_lower_control_n,PH1R_lower_out,24322,20369,control AOI21 hypothesis,46.98,0,23.04,2,39.94,1,0
 PR0,PR0_ck1_p,p,PR0_cn,vdd,PR0_ck,28245,5517,compact C1 section projection,21.19,-1,12.22,-1,13.07,-1,0
 PR0,PR0_ck1_n,n,PR0_cn,vss,PR0_ck,28245,5657,compact C1 section projection,39.33,0,5.57,-1,-1.91,1,0
 PR0,PR0_ck2_p,p,PR0_cp,vdd,PR0_cn,28213,5517,compact C1 section projection,22.89,-2,4.85,1,10.87,0,0
@@ -9585,21 +9585,21 @@ PL3R,PL3R_s_hold_n,n,PL3R_sx,PL3R_upper_control,PL3R_cn,20962,10836,"MBR fit, pa
 PL3R,PL3R_s_load_n,n,PL3R_sx,PL3R_lower_control,PL3R_cp,20962,10867,"MBR fit, partial C1 projection transfer",31.26,-1,15.69,-1,24.31,-1,0
 PL3R,PL3R_slave_inv_p,p,PL3R_s,vdd,PL3R_sx,20806,10937,"MBR fit, partial C1 projection sense",43.72,0,23.26,0,45.65,-1,0
 PL3R,PL3R_slave_inv_n,n,PL3R_s,vss,PL3R_sx,20962,10935,"MBR fit, partial C1 projection sense",42.37,1,10.98,1,-10.65,2,0
-PL3R,PL3R_aux_inv_p,p,PL3R_aux_n,vdd,PL3R_strap,20806,10764,"MBR fit, partial C1 projection auxiliary",35.06,2,9.91,3,32.59,2,0
-PL3R,PL3R_aux_inv_n,n,PL3R_aux_n,vss,PL3R_strap,20962,10765,"MBR fit, partial C1 projection auxiliary",32.5,1,14.83,1,-0.91,4,0
+PL3R,PL3R_aux_inv_p,p,PL3R_aux_n,vdd,vdd,20806,10764,"MBR fit, partial C1 projection auxiliary",35.06,2,9.91,3,32.59,2,0
+PL3R,PL3R_aux_inv_n,n,PL3R_aux_n,vss,vdd,20962,10765,"MBR fit, partial C1 projection auxiliary",32.5,1,14.83,1,-0.91,4,0
 PL3R,PL3R_lower_inv_p,p,PL3R_lower_out,vdd,PL3R_lower_in,20806,10572,"MBR fit, partial C1 projection lower from master",31.67,0,18.7,1,18.72,4,0
 PL3R,PL3R_lower_inv_n,n,PL3R_lower_out,vss,PL3R_lower_in,20962,10574,"MBR fit, partial C1 projection lower from master",50.15,-2,9.28,-1,4.78,2,0
 PL3R,PL3R_sense_p,p,PL3R_upper_control,PL3R_upper_control_p,PL3R_s,20833,11060,"MBR fit, control AOI21 hypothesis",35.35,0,17.04,1,6.96,0,0
-PL3R,PL3R_ctl_a_p,p,PL3R_upper_control,PL3R_upper_control_p,PL3R_strap,20833,11029,"MBR fit, control AOI21 hypothesis",36.57,0,5.31,1,43.31,-1,0
+PL3R,PL3R_ctl_a_p,p,PL3R_upper_control,PL3R_upper_control_p,vdd,20833,11029,"MBR fit, control AOI21 hypothesis",36.57,0,5.31,1,43.31,-1,0
 PL3R,PL3R_return_a_p,p,PL3R_upper_control_p,vdd,PL3R_aux_n,20796,10998,"MBR fit, control AOI21 hypothesis",42.37,1,17.69,2,46.0,0,0
 PL3R,PL3R_return_b_p,p,PL3R_lower_control_p,vdd,PL3R_aux_n,20788,10704,"MBR fit, control AOI21 hypothesis",41.48,0,16.98,0,35.09,0,0
-PL3R,PL3R_ctl_b_p,p,PL3R_lower_control,PL3R_lower_control_p,PL3R_strap,20824,10672,"MBR fit, control AOI21 hypothesis",45.87,1,19.26,3,42.48,4,0
+PL3R,PL3R_ctl_b_p,p,PL3R_lower_control,PL3R_lower_control_p,vdd,20824,10672,"MBR fit, control AOI21 hypothesis",45.87,1,19.26,3,42.48,4,0
 PL3R,PL3R_drive_p,p,PL3R_lower_control,PL3R_lower_control_p,PL3R_lower_out,20824,10641,"MBR fit, control AOI21 hypothesis",37.3,0,9.24,3,37.48,3,0
 PL3R,PL3R_sense_n,n,PL3R_upper_control,PL3R_upper_control_n,PL3R_s,20946,11060,"MBR fit, control AOI21 hypothesis",56.48,-1,24.43,-2,33.94,-4,0
-PL3R,PL3R_ctl_a_n,n,PL3R_upper_control_n,vss,PL3R_strap,20946,11037,"MBR fit, control AOI21 hypothesis",43.74,0,17.91,0,-12.76,1,0
+PL3R,PL3R_ctl_a_n,n,PL3R_upper_control_n,vss,vdd,20946,11037,"MBR fit, control AOI21 hypothesis",43.74,0,17.91,0,-12.76,1,0
 PL3R,PL3R_return_a_n,n,PL3R_upper_control,vss,PL3R_aux_n,20946,11006,"MBR fit, control AOI21 hypothesis",39.13,0,16.65,0,7.19,-1,0
 PL3R,PL3R_return_b_n,n,PL3R_lower_control,vss,PL3R_aux_n,20959,10703,"MBR fit, control AOI21 hypothesis",47.8,0,10.37,1,4.37,4,0
-PL3R,PL3R_ctl_b_n,n,PL3R_lower_control_n,vss,PL3R_strap,20959,10672,"MBR fit, control AOI21 hypothesis",67.13,0,33.54,0,39.37,0,0
+PL3R,PL3R_ctl_b_n,n,PL3R_lower_control_n,vss,vdd,20959,10672,"MBR fit, control AOI21 hypothesis",67.13,0,33.54,0,39.37,0,0
 PL3R,PL3R_drive_n,n,PL3R_lower_control,PL3R_lower_control_n,PL3R_lower_out,20959,10649,"MBR fit, control AOI21 hypothesis",56.46,1,17.06,2,-15.89,4,0
 PL4R,PL4R_s_hold_p,p,PL4R_sx,PL4R_upper_control,PL4R_cp,20801,13768,"MBR fit, partial C1 projection transfer",36.3,0,10.19,4,53.81,3,0
 PL4R,PL4R_s_load_p,p,PL4R_sx,PL4R_lower_control,PL4R_cn,20801,13800,"MBR fit, partial C1 projection transfer",34.19,-1,4.54,3,46.19,1,0
@@ -9607,21 +9607,21 @@ PL4R,PL4R_s_hold_n,n,PL4R_sx,PL4R_upper_control,PL4R_cn,20957,13769,"MBR fit, pa
 PL4R,PL4R_s_load_n,n,PL4R_sx,PL4R_lower_control,PL4R_cp,20957,13800,"MBR fit, partial C1 projection transfer",40.76,-1,8.65,2,5.67,2,0
 PL4R,PL4R_slave_inv_p,p,PL4R_s,vdd,PL4R_sx,20801,13870,"MBR fit, partial C1 projection sense",42.85,-1,22.15,3,52.81,1,0
 PL4R,PL4R_slave_inv_n,n,PL4R_s,vss,PL4R_sx,20957,13868,"MBR fit, partial C1 projection sense",43.94,1,8.39,4,4.22,3,0
-PL4R,PL4R_aux_inv_p,p,PL4R_aux_n,vdd,PL4R_strap,20801,13697,"MBR fit, partial C1 projection auxiliary",32.11,2,14.44,4,50.11,4,0
-PL4R,PL4R_aux_inv_n,n,PL4R_aux_n,vss,PL4R_strap,20957,13697,"MBR fit, partial C1 projection auxiliary",43.54,2,13.85,4,4.17,-4,0
+PL4R,PL4R_aux_inv_p,p,PL4R_aux_n,vdd,vdd,20801,13697,"MBR fit, partial C1 projection auxiliary",32.11,2,14.44,4,50.11,4,0
+PL4R,PL4R_aux_inv_n,n,PL4R_aux_n,vss,vdd,20957,13697,"MBR fit, partial C1 projection auxiliary",43.54,2,13.85,4,4.17,-4,0
 PL4R,PL4R_lower_inv_p,p,PL4R_lower_out,vdd,PL4R_lower_in,20802,13508,"MBR fit, partial C1 projection lower from master",24.57,1,12.48,1,39.2,-1,0
 PL4R,PL4R_lower_inv_n,n,PL4R_lower_out,vss,PL4R_lower_in,20958,13509,"MBR fit, partial C1 projection lower from master",42.17,-1,20.17,-2,0.94,-1,0
 PL4R,PL4R_sense_p,p,PL4R_upper_control,PL4R_upper_control_p,PL4R_s,20828,13993,"MBR fit, control AOI21 hypothesis",41.7,0,11.98,4,45.5,3,0
-PL4R,PL4R_ctl_a_p,p,PL4R_upper_control,PL4R_upper_control_p,PL4R_strap,20828,13962,"MBR fit, control AOI21 hypothesis",37.87,-1,3.04,1,50.41,2,0
+PL4R,PL4R_ctl_a_p,p,PL4R_upper_control,PL4R_upper_control_p,vdd,20828,13962,"MBR fit, control AOI21 hypothesis",37.87,-1,3.04,1,50.41,2,0
 PL4R,PL4R_return_a_p,p,PL4R_upper_control_p,vdd,PL4R_aux_n,20791,13931,"MBR fit, control AOI21 hypothesis",43.65,0,11.57,3,59.07,3,0
 PL4R,PL4R_return_b_p,p,PL4R_lower_control_p,vdd,PL4R_aux_n,20783,13637,"MBR fit, control AOI21 hypothesis",38.37,0,9.91,2,38.89,2,0
-PL4R,PL4R_ctl_b_p,p,PL4R_lower_control,PL4R_lower_control_p,PL4R_strap,20820,13606,"MBR fit, control AOI21 hypothesis",40.7,1,14.65,4,46.26,2,0
+PL4R,PL4R_ctl_b_p,p,PL4R_lower_control,PL4R_lower_control_p,vdd,20820,13606,"MBR fit, control AOI21 hypothesis",40.7,1,14.65,4,46.26,2,0
 PL4R,PL4R_drive_p,p,PL4R_lower_control,PL4R_lower_control_p,PL4R_lower_out,20820,13575,"MBR fit, control AOI21 hypothesis",45.3,0,4.33,3,43.56,2,0
 PL4R,PL4R_sense_n,n,PL4R_upper_control,PL4R_upper_control_n,PL4R_s,20941,13993,"MBR fit, control AOI21 hypothesis",64.15,-1,29.37,0,37.65,-1,0
-PL4R,PL4R_ctl_a_n,n,PL4R_upper_control_n,vss,PL4R_strap,20941,13970,"MBR fit, control AOI21 hypothesis",57.33,0,15.5,2,-20.81,2,0
+PL4R,PL4R_ctl_a_n,n,PL4R_upper_control_n,vss,vdd,20941,13970,"MBR fit, control AOI21 hypothesis",57.33,0,15.5,2,-20.81,2,0
 PL4R,PL4R_return_a_n,n,PL4R_upper_control,vss,PL4R_aux_n,20941,13939,"MBR fit, control AOI21 hypothesis",48.15,0,16.0,2,16.89,2,0
 PL4R,PL4R_return_b_n,n,PL4R_lower_control,vss,PL4R_aux_n,20954,13636,"MBR fit, control AOI21 hypothesis",45.8,1,10.04,2,17.7,3,0
-PL4R,PL4R_ctl_b_n,n,PL4R_lower_control_n,vss,PL4R_strap,20954,13605,"MBR fit, control AOI21 hypothesis",58.11,0,22.67,1,39.0,0,0
+PL4R,PL4R_ctl_b_n,n,PL4R_lower_control_n,vss,vdd,20954,13605,"MBR fit, control AOI21 hypothesis",58.11,0,22.67,1,39.0,0,0
 PL4R,PL4R_drive_n,n,PL4R_lower_control,PL4R_lower_control_n,PL4R_lower_out,20954,13582,"MBR fit, control AOI21 hypothesis",42.76,2,6.69,3,-9.39,-4,0
 PL5R,PL5R_s_hold_p,p,PL5R_sx,PL5R_upper_control,PL5R_cp,21749,10837,"MBR fit, partial C1 projection transfer",33.63,0,8.04,1,39.35,1,0
 PL5R,PL5R_s_load_p,p,PL5R_sx,PL5R_lower_control,PL5R_cn,21749,10868,"MBR fit, partial C1 projection transfer",27.85,0,7.83,1,42.17,2,0
@@ -9629,21 +9629,21 @@ PL5R,PL5R_s_hold_n,n,PL5R_sx,PL5R_upper_control,PL5R_cn,21905,10838,"MBR fit, pa
 PL5R,PL5R_s_load_n,n,PL5R_sx,PL5R_lower_control,PL5R_cp,21904,10869,"MBR fit, partial C1 projection transfer",37.98,-1,12.06,-1,-6.5,2,0
 PL5R,PL5R_slave_inv_p,p,PL5R_s,vdd,PL5R_sx,21750,10938,"MBR fit, partial C1 projection sense",48.52,0,21.93,0,41.35,2,0
 PL5R,PL5R_slave_inv_n,n,PL5R_s,vss,PL5R_sx,21904,10937,"MBR fit, partial C1 projection sense",46.26,1,14.46,0,-11.78,3,0
-PL5R,PL5R_aux_inv_p,p,PL5R_aux_n,vdd,PL5R_strap,21749,10766,"MBR fit, partial C1 projection auxiliary",37.33,1,7.02,1,38.63,3,0
-PL5R,PL5R_aux_inv_n,n,PL5R_aux_n,vss,PL5R_strap,21904,10766,"MBR fit, partial C1 projection auxiliary",34.91,2,18.33,1,-3.17,3,0
+PL5R,PL5R_aux_inv_p,p,PL5R_aux_n,vdd,vdd,21749,10766,"MBR fit, partial C1 projection auxiliary",37.33,1,7.02,1,38.63,3,0
+PL5R,PL5R_aux_inv_n,n,PL5R_aux_n,vss,vdd,21904,10766,"MBR fit, partial C1 projection auxiliary",34.91,2,18.33,1,-3.17,3,0
 PL5R,PL5R_lower_inv_p,p,PL5R_lower_out,vdd,PL5R_lower_in,21749,10574,"MBR fit, partial C1 projection lower from master",31.52,0,26.74,3,42.98,1,0
 PL5R,PL5R_lower_inv_n,n,PL5R_lower_out,vss,PL5R_lower_in,21904,10575,"MBR fit, partial C1 projection lower from master",46.91,-1,14.41,2,15.63,0,0
 PL5R,PL5R_sense_p,p,PL5R_upper_control,PL5R_upper_control_p,PL5R_s,21776,11061,"MBR fit, control AOI21 hypothesis",37.56,1,13.61,2,32.56,2,0
-PL5R,PL5R_ctl_a_p,p,PL5R_upper_control,PL5R_upper_control_p,PL5R_strap,21776,11031,"MBR fit, control AOI21 hypothesis",40.87,-1,16.04,0,40.94,1,0
+PL5R,PL5R_ctl_a_p,p,PL5R_upper_control,PL5R_upper_control_p,vdd,21776,11031,"MBR fit, control AOI21 hypothesis",40.87,-1,16.04,0,40.94,1,0
 PL5R,PL5R_return_a_p,p,PL5R_upper_control_p,vdd,PL5R_aux_n,21740,10999,"MBR fit, control AOI21 hypothesis",46.57,1,18.04,1,40.7,3,0
 PL5R,PL5R_return_b_p,p,PL5R_lower_control_p,vdd,PL5R_aux_n,21732,10705,"MBR fit, control AOI21 hypothesis",38.63,0,13.39,0,45.04,1,0
-PL5R,PL5R_ctl_b_p,p,PL5R_lower_control,PL5R_lower_control_p,PL5R_strap,21767,10674,"MBR fit, control AOI21 hypothesis",47.96,1,10.81,1,42.98,2,0
+PL5R,PL5R_ctl_b_p,p,PL5R_lower_control,PL5R_lower_control_p,vdd,21767,10674,"MBR fit, control AOI21 hypothesis",47.96,1,10.81,1,42.98,2,0
 PL5R,PL5R_drive_p,p,PL5R_lower_control,PL5R_lower_control_p,PL5R_lower_out,21767,10643,"MBR fit, control AOI21 hypothesis",40.07,0,0.5,-4,59.41,2,0
 PL5R,PL5R_sense_n,n,PL5R_upper_control,PL5R_upper_control_n,PL5R_s,21889,11062,"MBR fit, control AOI21 hypothesis",58.8,-2,23.48,-3,22.19,-4,0
-PL5R,PL5R_ctl_a_n,n,PL5R_upper_control_n,vss,PL5R_strap,21889,11039,"MBR fit, control AOI21 hypothesis",47.19,0,18.44,-1,-14.52,4,0
+PL5R,PL5R_ctl_a_n,n,PL5R_upper_control_n,vss,vdd,21889,11039,"MBR fit, control AOI21 hypothesis",47.19,0,18.44,-1,-14.52,4,0
 PL5R,PL5R_return_a_n,n,PL5R_upper_control,vss,PL5R_aux_n,21889,11008,"MBR fit, control AOI21 hypothesis",40.67,-1,17.19,-2,14.67,1,0
 PL5R,PL5R_return_b_n,n,PL5R_lower_control,vss,PL5R_aux_n,21902,10705,"MBR fit, control AOI21 hypothesis",53.65,0,13.83,0,18.76,2,0
-PL5R,PL5R_ctl_b_n,n,PL5R_lower_control_n,vss,PL5R_strap,21901,10673,"MBR fit, control AOI21 hypothesis",61.33,0,24.57,0,37.87,0,0
+PL5R,PL5R_ctl_b_n,n,PL5R_lower_control_n,vss,vdd,21901,10673,"MBR fit, control AOI21 hypothesis",61.33,0,24.57,0,37.87,0,0
 PL5R,PL5R_drive_n,n,PL5R_lower_control,PL5R_lower_control_n,PL5R_lower_out,21901,10650,"MBR fit, control AOI21 hypothesis",43.85,2,2.61,2,-18.19,-4,0
 PL6R,PL6R_s_hold_p,p,PL6R_sx,PL6R_upper_control,PL6R_cp,21744,13769,"MBR fit, partial C1 projection transfer",26.81,0,18.37,3,40.57,1,0
 PL6R,PL6R_s_load_p,p,PL6R_sx,PL6R_lower_control,PL6R_cn,21744,13800,"MBR fit, partial C1 projection transfer",26.8,0,13.3,2,45.19,1,0
@@ -9651,21 +9651,21 @@ PL6R,PL6R_s_hold_n,n,PL6R_sx,PL6R_upper_control,PL6R_cn,21900,13769,"MBR fit, pa
 PL6R,PL6R_s_load_n,n,PL6R_sx,PL6R_lower_control,PL6R_cp,21899,13800,"MBR fit, partial C1 projection transfer",35.31,-1,1.2,1,1.19,1,0
 PL6R,PL6R_slave_inv_p,p,PL6R_s,vdd,PL6R_sx,21745,13870,"MBR fit, partial C1 projection sense",31.67,0,29.15,2,47.7,0,0
 PL6R,PL6R_slave_inv_n,n,PL6R_s,vss,PL6R_sx,21899,13868,"MBR fit, partial C1 projection sense",16.83,1,-7.44,4,6.43,2,0
-PL6R,PL6R_aux_inv_p,p,PL6R_aux_n,vdd,PL6R_strap,21745,13698,"MBR fit, partial C1 projection auxiliary",24.06,2,6.48,3,31.2,3,0
-PL6R,PL6R_aux_inv_n,n,PL6R_aux_n,vss,PL6R_strap,21899,13698,"MBR fit, partial C1 projection auxiliary",40.85,1,14.81,3,3.31,2,0
+PL6R,PL6R_aux_inv_p,p,PL6R_aux_n,vdd,vdd,21745,13698,"MBR fit, partial C1 projection auxiliary",24.06,2,6.48,3,31.2,3,0
+PL6R,PL6R_aux_inv_n,n,PL6R_aux_n,vss,vdd,21899,13698,"MBR fit, partial C1 projection auxiliary",40.85,1,14.81,3,3.31,2,0
 PL6R,PL6R_lower_inv_p,p,PL6R_lower_out,vdd,PL6R_lower_in,21744,13507,"MBR fit, partial C1 projection lower from master",26.81,1,21.8,1,31.76,-1,0
 PL6R,PL6R_lower_inv_n,n,PL6R_lower_out,vss,PL6R_lower_in,21900,13508,"MBR fit, partial C1 projection lower from master",44.07,-2,21.83,-1,14.85,-2,0
 PL6R,PL6R_sense_p,p,PL6R_upper_control,PL6R_upper_control_p,PL6R_s,21770,13993,"MBR fit, control AOI21 hypothesis",40.3,1,16.7,4,49.06,2,0
-PL6R,PL6R_ctl_a_p,p,PL6R_upper_control,PL6R_upper_control_p,PL6R_strap,21770,13962,"MBR fit, control AOI21 hypothesis",45.0,0,18.91,3,50.52,2,0
+PL6R,PL6R_ctl_a_p,p,PL6R_upper_control,PL6R_upper_control_p,vdd,21770,13962,"MBR fit, control AOI21 hypothesis",45.0,0,18.91,3,50.52,2,0
 PL6R,PL6R_return_a_p,p,PL6R_upper_control_p,vdd,PL6R_aux_n,21735,13931,"MBR fit, control AOI21 hypothesis",42.81,0,25.28,2,53.3,1,0
 PL6R,PL6R_return_b_p,p,PL6R_lower_control_p,vdd,PL6R_aux_n,21727,13638,"MBR fit, control AOI21 hypothesis",28.11,0,15.78,1,34.44,0,0
-PL6R,PL6R_ctl_b_p,p,PL6R_lower_control,PL6R_lower_control_p,PL6R_strap,21763,13607,"MBR fit, control AOI21 hypothesis",26.63,1,16.96,2,35.28,0,0
+PL6R,PL6R_ctl_b_p,p,PL6R_lower_control,PL6R_lower_control_p,vdd,21763,13607,"MBR fit, control AOI21 hypothesis",26.63,1,16.96,2,35.28,0,0
 PL6R,PL6R_drive_p,p,PL6R_lower_control,PL6R_lower_control_p,PL6R_lower_out,21762,13576,"MBR fit, control AOI21 hypothesis",26.5,0,6.15,2,37.33,0,0
 PL6R,PL6R_sense_n,n,PL6R_upper_control,PL6R_upper_control_n,PL6R_s,21883,13993,"MBR fit, control AOI21 hypothesis",50.35,-1,17.76,-1,41.91,-2,0
-PL6R,PL6R_ctl_a_n,n,PL6R_upper_control_n,vss,PL6R_strap,21884,13970,"MBR fit, control AOI21 hypothesis",46.17,1,11.13,2,-12.02,4,0
+PL6R,PL6R_ctl_a_n,n,PL6R_upper_control_n,vss,vdd,21884,13970,"MBR fit, control AOI21 hypothesis",46.17,1,11.13,2,-12.02,4,0
 PL6R,PL6R_return_a_n,n,PL6R_upper_control,vss,PL6R_aux_n,21884,13939,"MBR fit, control AOI21 hypothesis",47.61,0,16.74,2,14.04,1,0
 PL6R,PL6R_return_b_n,n,PL6R_lower_control,vss,PL6R_aux_n,21897,13637,"MBR fit, control AOI21 hypothesis",47.43,0,8.69,1,15.44,1,0
-PL6R,PL6R_ctl_b_n,n,PL6R_lower_control_n,vss,PL6R_strap,21897,13605,"MBR fit, control AOI21 hypothesis",59.76,0,33.26,1,32.65,-2,0
+PL6R,PL6R_ctl_b_n,n,PL6R_lower_control_n,vss,vdd,21897,13605,"MBR fit, control AOI21 hypothesis",59.76,0,33.26,1,32.65,-2,0
 PL6R,PL6R_drive_n,n,PL6R_lower_control,PL6R_lower_control_n,PL6R_lower_out,21897,13582,"MBR fit, control AOI21 hypothesis",48.26,2,14.98,3,-14.7,4,0
 TMW0,TMW0_ck1_p,p,TMW0_ML1R_cn,vdd,TM_tick,5043,20358,Stage 3 / ML1R,,,,,,,1
 TMW0,TMW0_ck1_n,n,TMW0_ML1R_cn,vss,TM_tick,5043,20498,Stage 3 / ML1R,,,,,,,1

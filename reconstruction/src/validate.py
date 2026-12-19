@@ -1,9 +1,96 @@
 """Unified integrity validator for the single-store PIF-NUS reconstruction."""
 
-from collections import Counter
+from collections import Counter, defaultdict
+from itertools import product
 
 from chip import read_csv, read_json, scan_path
 from route_audit import audit
+
+
+# The catalog specifies logical order. Device numbers and physical order
+# can both be reversed on a reflected instance.
+FORMULAS = {
+    'AOI21': ('Y = ¬(IN1 ∨ (IN2 ∧ IN3))', lambda a, b, c: not (a or (b and c))),
+    'AOI21_BAR': ('Y = ¬((IN1 ∧ IN2) ∨ IN3)', lambda a, b, c: not ((a and b) or c)),
+    'OAI21': ('Y = ¬(IN1 ∧ (IN2 ∨ IN3))', lambda a, b, c: not (a and (b or c))),
+    'AO22': ('Y = (IN1 ∧ IN2) ∨ (IN3 ∧ IN4)', lambda a, b, c, d: (a and b) or (c and d)),
+    'AOI22': ('Y = ¬((IN1 ∧ IN2) ∨ (IN3 ∧ IN4))', lambda a, b, c, d: not ((a and b) or (c and d))),
+}
+FORMULAS['AOI21_RX'] = FORMULAS['AOI21_BAR']
+
+
+def check_logic(cell, kind, switches, pins):
+    """Propagate both rails through conducting devices, including AO22's inverter."""
+    count = 4 if kind in ('AO22', 'AOI22') else 3
+    assert all(p['kind'] == kind for p in pins.values()), f'{cell} inconsistent port kind'
+    inputs = [pins[f'in{i}']['raw'] for i in range(1, count + 1)]
+    output = pins['out']['raw']
+    formula = FORMULAS[kind][1]
+    for bits in product((False, True), repeat=count):
+        values = dict(zip(inputs, bits), vdd=True, vss=False)
+        changed = True
+        while changed:
+            changed = False
+            for d in switches:
+                if values.get(d['gate']) != (d['channel'] == 'n'):
+                    continue
+                a, b = d['a'], d['b']
+                if b in values:
+                    a, b = b, a
+                if a not in values:
+                    continue
+                if b in values:
+                    assert values[a] == values[b], f'{cell} rail conflict at {bits}'
+                else:
+                    values[b] = values[a]
+                    changed = True
+        assert values.get(output) == formula(*bits), (
+            f'{cell} {kind} catalog mismatch at {bits}: {values.get(output)} vs {formula(*bits)}'
+        )
+
+
+def check_devices(instances, catalog, devices, ports):
+    by_cell = defaultdict(list)
+    pins = defaultdict(dict)
+    for d in devices:
+        by_cell[d['cell']].append(d)
+    for p in ports:
+        pins[p['cell']][p['port']] = p
+
+    for row in catalog:
+        kind = row['cell_type']
+        if kind in FORMULAS:
+            assert row['function'] == FORMULAS[kind][0], f'Unexpected {kind} catalog formula'
+
+    checked = 0
+    for cell in sorted(set(instances) | set(by_cell)):
+        kind = instances.get(cell, {}).get('cell_type')
+        rows = by_cell[cell]
+        if kind in FORMULAS:
+            check_logic(cell, kind, rows, pins[cell])
+            checked += 1
+        if not rows:
+            continue
+        # Include pass switches and passive terminals (RAM write paths,
+        # pad sense resistors and protection elements). Macro-only cells
+        # have no device list. Raw names are local to the cell.
+        terminals = Counter(n for d in rows for n in {d['a'], d['b']})
+        raw = {p['raw'] for p in pins[cell].values()}
+        gates = set()
+        for d in rows:
+            if d['channel'] not in ('p', 'n', 'pass'):
+                continue
+            g = d['gate']
+            gates.add(g)
+            other = terminals[g] - int(g in (d['a'], d['b']))
+            assert g and (other or g in raw or g in ('vdd', 'vss')), (
+                f"Floating gate {cell}.{d['device']}: {g}"
+            )
+        for name, p in pins[cell].items():
+            assert p['raw'] in terminals or p['raw'] in gates, (
+                f"Phantom port {cell}.{name}: {p['raw']}"
+            )
+    return checked
 
 
 def main():
@@ -53,6 +140,16 @@ def main():
         key = (p['cell'], p['port'])
         assert key not in ports_map, f'Duplicate port {key}'
         ports_map[key] = p
+
+    checked = check_devices(inst_by_id, catalog, devices, ports)
+    indexed = {(p['cell'], p['port']): p for net, group in nets.items() for p in group if p['net'] == net}
+    assert sum(map(len, nets.values())) == len(ports) and indexed == ports_map, 'Stale nets.json ports'
+    for r in connections:
+        for side in ('from', 'to'):
+            key = (r[side + '_cell'], r[side + '_port'])
+            if key[0]:
+                assert key in ports_map, f'Unknown connection port {key}'
+                assert ports_map[key]['net'] == r['net'], f'Connection net mismatch on {key}'
 
     inputs = {k for k, r in ports_map.items() if r['direction'] == 'in'}
     external = {
@@ -109,7 +206,8 @@ def main():
         f'VALIDATE PASS · {len(instances)} cells ({len(catalog)} types) · '
         f'{len(devices)} devices · {len(ports)} ports ({len(driven)} driven, '
         f'{len(external)} external, {len(stubs)} stub, 0 blocked, 0 untraced) · '
-        f'{len(routes)} routes (0 dashed)'
+        f'{len(routes)} routes (0 dashed) · 0 floating gates, 0 phantom ports, '
+        f'{checked} catalog truth tables (0 mismatches)'
     )
 
 

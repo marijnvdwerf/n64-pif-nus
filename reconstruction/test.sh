@@ -15,7 +15,7 @@ for reverse in 0 1; do
   "$tool/bin/vvp" -M "$tool/lib/ivl" "$exe"
  done
 done
-for top in tbPHD tbPHC tbPHW tbPH4 tbMask tbSouthFeedback tbMatrixInputs tbProcessorControls tbWestChoices tbWestRepeaters tbFourWay tbMLBuffers tbRamColumnPass tbLatchBanks tbIndex tbMJControl tbIndexBranches tbEF tbPhases tbPad tbWest tbPartial tbPartialAlt tbNorth tbEast tb02 tb34 tbseq; do
+for top in tbExtended tbPHD tbPHC tbPHW tbPH4 tbMask tbSouthFeedback tbMatrixInputs tbProcessorControls tbWestChoices tbWestRepeaters tbFourWay tbMLBuffers tbRamColumnPass tbLatchBanks tbIndex tbMJControl tbIndexBranches tbEF tbPhases tbPad tbWest tbPartial tbPartialAlt tbNorth tbEast tb02 tb34 tbseq; do
  opt=
  if [ "$top" = tbPartialAlt ]; then top=tbPartial; opt=-PtbPartial.SWAP=1; fi
  "$tool/bin/iverilog" -g2012 -B "$tool/lib/ivl" -s "$top" $opt -o "$exe" switches.sv tb.sv hdl/combinational.sv hdl/rotation.sv
