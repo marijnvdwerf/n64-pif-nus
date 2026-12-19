@@ -1,0 +1,178 @@
+column,id,cell,x,y,width,end,confidence,evidence
+01,A1,NOR3,24256,9530,248,9661,M,"Three gate stripes, left series and right alternating taps."
+01,A2,NOR3,24256,9661,248,9794,M,"Three gate stripes, left series and right alternating taps."
+01,A3,NAND2,24256,9794,248,9889,M,Left middle tap with both ends on rail. Right series path.
+01,A4,INV,24256,9889,248,9954,M,"One wide stripe, opposing drain rows."
+01,B1a,NAND3,24256,9954,248,10086,M,"Three select stripes, two left supply taps and continuous right series strip."
+01,B1b,NOR2,24256,10086,248,10171,M,Shared right-hand track and local select. Output bridge to next stripe.
+01,B1c,INV,24256,10171,248,10211,M,Slim inverter preceding wide final stage.
+01,B1d,INV,24256,10211,248,10283,M,Wide parallel contacts facing single poly stripe.
+01,B1e,NOR2,24256,10283,248,10370,M,Upper return aligns with the drain. Lower input corresponds to the shared line in the tap gate. See phase20.md.
+01,B2a,NAND3,24256,10370,248,10502,M,"Three select stripes, two left supply taps and continuous right series strip."
+01,B2b,NOR2,24256,10502,248,10587,M,Shared right-hand track and local select. Output bridge to next stripe.
+01,B2c,INV,24256,10587,248,10627,M,Slim inverter preceding wide final stage.
+01,B2d,INV,24256,10627,248,10699,M,Wide parallel contacts facing single poly stripe.
+01,B2e,NOR2,24256,10699,248,10788,M,Upper return aligns with the drain. Lower input corresponds to the shared line in the tap gate. See phase20.md.
+01,B3a,NAND3,24256,10788,248,10920,M,"Three select stripes, two left supply taps and continuous right series strip."
+01,B3b,NOR2,24256,10920,248,11005,M,Shared right-hand track and local select. Output bridge to next stripe.
+01,B3c,INV,24256,11005,248,11045,M,Slim inverter preceding wide final stage.
+01,B3d,INV,24256,11045,248,11117,M,Wide parallel contacts facing single poly stripe.
+01,B3e,NOR2,24256,11117,248,11205,M,Upper return aligns with the drain. Lower input corresponds to the shared line in the tap gate. See phase20.md.
+01,B4a,NAND3,24256,11205,248,11337,M,"Three select stripes, two left supply taps and continuous right series strip."
+01,B4b,NOR2,24256,11337,248,11422,M,Shared right-hand track and local select. Output bridge to next stripe.
+01,B4c,INV,24256,11422,248,11462,M,Slim inverter preceding wide final stage.
+01,B4d,INV,24256,11462,248,11534,M,Wide parallel contacts facing single poly stripe.
+01,B4e,NOR2,24256,11534,248,11624,M,Upper return aligns with the drain. Lower input corresponds to the shared line in the tap gate. See phase20.md.
+01,B5a,NAND3,24256,11624,248,11756,M,"Three select stripes, two left supply taps and continuous right series strip."
+01,B5b,NOR2,24256,11756,248,11841,M,Shared right-hand track and local select. Output bridge to next stripe.
+01,B5c,INV,24256,11841,248,11881,M,Slim inverter preceding wide final stage.
+01,B5d,INV,24256,11881,248,11953,M,Wide parallel contacts facing single poly stripe.
+01,B5e,NOR2,24256,11953,248,12041,M,Upper return aligns with the drain. Lower input corresponds to the shared line in the tap gate. See phase20.md.
+01,B6a,NAND3,24256,12041,248,12173,M,"Three select stripes, two left supply taps and continuous right series strip."
+01,B6b,NOR2,24256,12173,248,12258,M,Shared right-hand track and local select. Output bridge to next stripe.
+01,B6c,INV,24256,12258,248,12298,M,Slim inverter preceding wide final stage.
+01,B6d,INV,24256,12298,248,12370,M,Wide parallel contacts facing single poly stripe.
+01,B6e,NOR2,24256,12370,248,12462,M,Upper return aligns with the drain. Lower input corresponds to the shared line in the tap gate. See phase20.md.
+01,I1,INV,24256,12462,248,12531,M,One gate crossing a pair of opposed strips with common drain bridge.
+01,C1,REG,24256,12531,248,13238,M,"Two local returns, two control taps and opposed output stages. Clock/data roles unproven."
+01,I2,INV,24256,13238,248,13304,M,One gate crossing a pair of opposed strips with common drain bridge.
+01,C2,REG,24256,13304,248,14006,M,"Two local returns, two control taps and opposed output stages. Clock/data roles unproven."
+01,F1,NOR2,24256,14006,248,14077,M,"Two left crossings, right center tap joined to output."
+01,W1,INV,24256,14077,248,14139,M,Wide source and drain combs on opposite sides of one stripe.
+01,D1,AOI22,24256,14139,248,14284,M,Four gate crossings. Right two series pairs share a supply tap. Left folded return. See d-sites.csv for bend positions.
+01,W2,INV,24256,14284,248,14360,M,Wide source and drain combs on opposite sides of one stripe.
+01,F2,NAND2,24256,14360,248,14429,M,Outer P taps and lower N tie. P middle joins upper N. See phase21.md.
+01,W3,INV,24256,14429,248,14500,M,Wide source and drain combs on opposite sides of one stripe.
+01,F3,OAI21,24256,14500,248,14624,M,Left outer ties and first internal drain favor A in parallel with series B and C on the pull-up. Right bank shifts from x332 to x370. See f3-sites.csv.
+01,W4,INV,24256,14624,248,14702,M,Wide source and drain combs on opposite sides of one stripe.
+01,C3,REG,24256,14702,248,15408,M,"Two local returns, two control taps and opposed output stages. Clock/data roles unproven."
+01,D2,AOI22,24256,15408,248,15551,M,Four gate crossings. Right two series pairs share a supply tap. Left folded return. See d-sites.csv for bend positions.
+01,W5,INV,24256,15551,248,15622,M,Wide source and drain combs on opposite sides of one stripe.
+01,F4,NAND3,24256,15622,248,15720,M,"Alternating left taps, three right crossings above a common rail. See phase21.md."
+01,W6,INV,24256,15720,248,15786,M,Wide source and drain combs on opposite sides of one stripe.
+01,D3,AOI22,24256,15786,248,15934,M,Four gate crossings. Right two series pairs share a supply tap. Left folded return. See d-sites.csv for bend positions.
+01,F5,NOR4,24256,15934,248,16085,M,"Four left series crossings, alternating taps on right. Last two rows distinct on all scans. See phase21.md."
+01,I3,INV,24256,16085,248,16132,M,One gate crossing a pair of opposed strips with common drain bridge.
+01,W7,INV,24256,16132,248,16199,M,Wide source and drain combs on opposite sides of one stripe.
+01,W8,INV,24256,16199,248,16285,M,Wide source and drain combs on opposite sides of one stripe.
+02,G01,NAND4,23431,10230,248,10361,L,Provisional gate topology
+02,G02,INV,23431,10361,248,10428,M,Metal NCC 0.8671 · etched NCC 0.7623
+02,G03,NAND2,23431,10430,248,10499,H,Metal NCC 0.9564 · etched NCC 0.855
+02,G04,INV,23431,10499,248,10570,H,Metal NCC 0.9476 · etched NCC 0.8293
+02,G05,OAI21,23431,10570,248,10694,H,Metal NCC 0.9703 · etched NCC 0.7734
+02,G06,INV,23429,10692,248,10757,H,Metal NCC 0.945 · etched NCC 0.803
+02,G07,AOI21,23431,10771,248,10895,L,Provisional gate topology
+02,G08,INV,23429,10894,248,10959,H,Metal NCC 0.9542 · etched NCC 0.7538
+02,G09,AOI21,23431,10972,248,11096,L,Provisional gate topology
+02,G10,INV,23430,11095,248,11160,H,Metal NCC 0.931 · etched NCC 0.8563
+02,G11,INV,23430,11175,248,11241,H,Metal NCC 0.9594 · etched NCC 0.7307
+02,G12,NOR2,23429,11231,248,11302,H,Metal NCC 0.9318 · etched NCC 0.7809
+02,G13,INV,23433,11303,248,11374,H,Metal NCC 0.9296 · etched NCC 0.8143
+02,G14,NAND4,23431,11380,248,11511,L,Provisional gate topology
+02,G15,INV,23430,11509,248,11575,H,Metal NCC 0.9116 · etched NCC 0.7804
+02,G16,NAND2,23433,11582,248,11651,H,Metal NCC 0.965 · etched NCC 0.7812
+02,G17,INV,23429,11650,248,11712,M,Metal NCC 0.8914 · etched NCC 0.7856
+02,G18,NAND3,23430,11713,248,11811,H,Metal NCC 0.9742 · etched NCC 0.8347
+02,G19,INV,23430,11811,248,11877,H,Metal NCC 0.9533 · etched NCC 0.8394
+02,G20,NOR2,23427,11879,248,11950,M,Metal NCC 0.8967 · etched NCC 0.8006
+02,G21,INV,23427,11949,248,12011,H,Metal NCC 0.9352 · etched NCC 0.8921
+02,G22,NAND3,23428,12011,248,12109,H,Metal NCC 0.9503 · etched NCC 0.8685
+02,G23,INV,23428,12109,248,12175,H,Metal NCC 0.923 · etched NCC 0.8238
+02,G24,OAI21,23430,12183,248,12307,H,Metal NCC 0.9803 · etched NCC 0.7202
+02,G25,INV,23430,12307,248,12385,H,Metal NCC 0.9651 · etched NCC 0.8332
+02,G26,NOR2,23427,12381,248,12452,H,Metal NCC 0.9518 · etched NCC 0.7408
+02,G27,INV,23427,12452,248,12514,H,Metal NCC 0.9302 · etched NCC 0.9094
+02,G28,AOI21,23430,12524,248,12648,L,Provisional gate topology
+02,G29,INV,23428,12646,248,12711,H,Metal NCC 0.9438 · etched NCC 0.8402
+02,G30,NAND3,23426,12714,248,12812,H,Metal NCC 0.9206 · etched NCC 0.8602
+02,G31,INV,23425,12811,248,12877,H,Metal NCC 0.9234 · etched NCC 0.8396
+02,G32,OAI21,23428,12885,248,13009,H,Metal NCC 0.9781 · etched NCC 0.7495
+02,G33,INV,23428,13009,248,13087,H,Metal NCC 0.9505 · etched NCC 0.836
+02,G34,OAI21,23428,13086,248,13210,H,Metal NCC 0.9748 · etched NCC 0.766
+02,G35,INV,23428,13210,248,13288,H,Metal NCC 0.9459 · etched NCC 0.8524
+02,G36,INV,23426,13290,248,13356,H,Metal NCC 0.9448 · etched NCC 0.7201
+02,G37,AOI21,23428,13357,248,13481,L,Provisional gate topology
+02,G38,INV,23426,13479,248,13544,H,Metal NCC 0.9106 · etched NCC 0.8369
+02,G39,NAND2,23427,13556,248,13625,H,Metal NCC 0.9703 · etched NCC 0.8301
+02,G40,INV,23424,13624,248,13686,M,Metal NCC 0.8957 · etched NCC 0.8197
+02,G41,NAND3,23425,13686,248,13784,H,Metal NCC 0.9667 · etched NCC 0.8055
+02,G42,INV,23425,13784,248,13850,H,Metal NCC 0.9424 · etched NCC 0.7923
+02,G43,NOR2,23424,13854,248,13925,H,Metal NCC 0.935 · etched NCC 0.7609
+02,G44,INV,23424,13925,248,13987,H,Metal NCC 0.9334 · etched NCC 0.8389
+02,G45,NAND3,23425,13988,248,14086,H,Metal NCC 0.9671 · etched NCC 0.8453
+02,G46,INV,23425,14086,248,14152,H,Metal NCC 0.9258 · etched NCC 0.8408
+02,G47,NAND2,23427,14159,248,14228,H,Metal NCC 0.9512 · etched NCC 0.875
+02,G48,INV,23427,14228,248,14299,H,Metal NCC 0.9232 · etched NCC 0.8196
+02,G49,NOR2,23424,14295,248,14366,H,Metal NCC 0.9226 · etched NCC 0.7476
+02,G50,INV,23422,14364,248,14426,M,Metal NCC 0.8499 · etched NCC 0.8973
+02,G51,AOI22,23422,14428,248,14571,H,Metal NCC 0.9731 · etched NCC 0.7929
+02,G52,INV,23423,14571,248,14642,H,Metal NCC 0.9621 · etched NCC 0.8397
+02,G53,NAND3,23422,14642,248,14740,H,Metal NCC 0.9722 · etched NCC 0.8778
+02,G54,INV,23422,14740,248,14806,H,Metal NCC 0.9337 · etched NCC 0.8529
+02,G55,AOI21,23425,14814,248,14938,L,Provisional gate topology
+02,G56,INV,23425,14938,248,15016,H,Metal NCC 0.9365 · etched NCC 0.8576
+02,G57,AOI21,23425,15015,248,15139,L,Provisional gate topology
+02,G58,INV,23427,15140,248,15205,M,Metal NCC 0.8953 · etched NCC 0.8564
+02,G59,NAND3,23426,15209,248,15307,H,Metal NCC 0.9698 · etched NCC 0.8017
+02,G60,INV,23426,15307,248,15373,H,Metal NCC 0.9578 · etched NCC 0.904
+02,G61,AOI22,23427,15375,248,15518,H,Metal NCC 0.9733 · etched NCC 0.8607
+02,G62,INV,23427,15517,248,15588,H,Metal NCC 0.9276 · etched NCC 0.8501
+02,G63,AOI21,23429,15598,248,15722,L,Provisional gate topology
+02,G64,INV,23429,15722,248,15800,H,Metal NCC 0.9394 · etched NCC 0.8318
+02,G65,AOI21,23429,15799,248,15923,L,Provisional gate topology
+02,G66,INV,23427,15920,248,15985,H,Metal NCC 0.951 · etched NCC 0.8251
+02,G67,AOI22,23426,15992,248,16135,H,Metal NCC 0.9713 · etched NCC 0.7933
+02,G68,INV,23426,16134,248,16205,H,Metal NCC 0.9435 · etched NCC 0.7915
+02,G69,INV,23427,16211,248,16280,H,Metal NCC 0.9339 · etched NCC 0.7569
+03,G01,INV,23101,10239,248,10286,H,Metal NCC 0.916 · etched NCC 0.7741
+03,G02,AOI22,23096,10310,248,10458,M,Metal NCC 0.8503 · etched NCC 0.5954
+03,R1,REG,23092,10456,248,11163,H,"34 landmarks, two loop spans"
+03,G03,INV,23098,11173,248,11242,H,Metal NCC 0.9436 · etched NCC 0.7997
+03,G04,NAND2,23098,11255,248,11350,M,Metal NCC 0.8755 · etched NCC 0.6141
+03,G05,INV,23097,11340,248,11406,H,Metal NCC 0.9269 · etched NCC 0.6565
+03,G06,AOI22,23097,11419,248,11562,M,Metal NCC 0.8758 · etched NCC 0.6143
+03,R2,REG,23092,11561,248,12268,H,"34 landmarks, two loop spans"
+03,G07,INV,23096,12276,248,12345,H,Metal NCC 0.9484 · etched NCC 0.6722
+03,G18,NOR2,23096,12348,248,12435,L,"B1e partial occlusion, metal 0.7598, other metal 0.7229, etched 0.7473"
+03,G08,NOR2,23096,12449,248,12536,H,Metal NCC 0.9326 · etched NCC 0.7147
+03,G09,NOR2,23096,12550,248,12637,H,Metal NCC 0.9459 · etched NCC 0.7361
+03,G10,NOR2,23096,12650,248,12737,H,Metal NCC 0.9449 · etched NCC 0.7429
+03,G11,AOI22,23093,12841,248,12989,M,Metal NCC 0.8905 · etched NCC 0.5712
+03,G12,AOI22,23093,13004,248,13152,M,Metal NCC 0.8935 · etched NCC 0.6331
+03,G13,INV,23092,13155,248,13217,M,Metal NCC 0.8844 · etched NCC 0.7576
+03,G14,INV,23095,13214,248,13261,M,Metal NCC 0.9279 · etched NCC 0.5609
+03,R3,REG,23089,13262,248,13969,H,"34 landmarks, two loop spans"
+03,G15,NOR2,23094,13966,248,14053,H,Metal NCC 0.9349 · etched NCC 0.8293
+03,R4,REG,23086,14067,248,14774,H,"34 landmarks, two loop spans"
+03,R5,REG,23088,14791,248,15498,H,"34 landmarks, two loop spans"
+03,G16,NOR2,23095,15496,248,15583,H,Metal NCC 0.9433 · etched NCC 0.774
+03,R6,REG,23090,15599,248,16306,H,"34 landmarks, two loop spans"
+03,G17,INV,23096,16338,248,16385,H,Metal NCC 0.9357 · etched NCC 0.8092
+04,G01,INV,22155,11221,248,11307,H,Metal NCC 0.925 · etched NCC 0.8224
+04,G02,AOI22,22154,11311,248,11459,M,Metal NCC 0.8741 · etched NCC 0.6306
+04,G03,NOR2,22155,11473,248,11560,H,Metal NCC 0.96 · etched NCC 0.7346
+04,R1,REG,22149,11558,248,12265,H,"34 landmarks, two loop spans"
+04,G04,NOR2,22154,12278,248,12365,H,Metal NCC 0.9084 · etched NCC 0.6854
+04,U1,?,22150,12365,248,12583,?,irregular layout
+04,R2,REG,22144,12583,248,13290,H,"34 landmarks, two loop spans"
+04,G05,INV,22150,13306,248,13392,H,Metal NCC 0.9071 · etched NCC 0.8238
+04,M1,AOI222,22150,13395,248,13591,M,"AOI222 hypothesis, see report.md"
+04,M2,AOI222,22150,13631,248,13827,M,"AOI222 hypothesis, see report.md"
+04,G06,INV,22150,13840,248,13907,H,Metal NCC 0.9336 · etched NCC 0.8307
+04,R3,REG,22144,13932,248,14639,H,"34 landmarks, two loop spans"
+04,G07,NOR2,22151,14640,248,14727,H,Metal NCC 0.9378 · etched NCC 0.7034
+04,G08,NOR2,22151,14733,248,14820,H,Metal NCC 0.9433 · etched NCC 0.6868
+04,G09,INV,22151,14820,248,14891,H,Metal NCC 0.9378 · etched NCC 0.7902
+04,G10,NAND2,22152,14891,248,14960,M,Metal NCC 0.9182 · etched NCC 0.6397
+04,G11,INV,22151,14970,248,15037,M,Metal NCC 0.8867 · etched NCC 0.7925
+04,M3,AOI222,22151,15050,248,15246,M,"AOI222 hypothesis, see report.md"
+04,G12,INV,22151,15260,248,15331,H,Metal NCC 0.9364 · etched NCC 0.8065
+04,G13,NAND2,22151,15331,248,15400,H,Metal NCC 0.9127 · etched NCC 0.6721
+04,G14,INV,22151,15402,248,15488,H,Metal NCC 0.9014 · etched NCC 0.7911
+04,M4,AOI222,22151,15491,248,15687,M,"AOI222 hypothesis, see report.md"
+04,G15,INV,22151,15702,248,15773,H,Metal NCC 0.9321 · etched NCC 0.8146
+04,G16,NAND2,22151,15773,248,15842,M,Metal NCC 0.9122 · etched NCC 0.6415
+04,G17,INV,22152,15843,248,15929,M,Metal NCC 0.8518 · etched NCC 0.7892
+04,M5,AOI222,22155,15932,248,16128,M,"AOI222 hypothesis, see report.md"
+04,G18,INV,22155,16143,248,16214,M,Metal NCC 0.8992 · etched NCC 0.8036
+04,U2,?,22155,16214,248,16394,?,"six stripes, unresolved bank topology"

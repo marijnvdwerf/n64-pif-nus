@@ -1,0 +1,25 @@
+kind,pin,label,x,y
+controller_window,,ext5,6436,4134
+controller_window,,ext4,12410,4134
+controller_window,,ext1,29627,10373
+controller_window,,ext2,30737,4146
+controller_window,,ext3,25861,4142
+controller_window,,tap1,29642,14253
+controller_window,,tap2,29644,6492
+controller_window,,tap3,28418,4127
+controller_window,,tap4,23553,4121
+perimeter,4,4 RAND?,3700,28345
+perimeter,1,1 CLK?,1700,19400
+perimeter,2,2 RC?,1700,21600
+perimeter,3,3 DCLK?,1700,23800
+perimeter,5,5 DIO?,7400,28345
+perimeter,6,6 COLD?,10800,28345
+perimeter,7,7 NMI?,14800,28345
+perimeter,8,8 PG?,19400,28345
+perimeter,25,25 INT2?,1700,2900
+perimeter,27,27 RST?,1700,10200
+perimeter,9,9  CLK?,22800,28345
+perimeter,10,10  TEST0?,26520,28345
+perimeter,12,12  TEST1?,32210,24695
+perimeter,13,13  DATA?,32210,21766
+perimeter,14,14  GND,32210,16690

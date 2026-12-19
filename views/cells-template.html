@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PIF-NUS Cells Reference</title>
+<style>
+body { max-width: 980px; margin: 24px auto; padding: 0 16px; background: #fff; color: #111; font: 15px/1.5 system-ui, sans-serif }
+h1, h2, h3 { line-height: 1.25; margin-bottom: .5em }
+h1 { font-size: 1.8em }
+h2 { font-size: 1.45em; margin-top: 1.5em }
+h3 { font-size: 1.2em; margin-top: 0 }
+p { margin: .5em 0 }
+nav > ul > li { margin-bottom: .75em }
+article { border-top: 1px solid #ccc; padding: 18px 0 }
+.plates { display: flex; flex-wrap: wrap; align-items: flex-start; gap: 18px 34px; margin: 1em 0 }
+.photos { flex: 0 1 340px; min-width: 0 }
+.data { flex: 1 1 290px; min-width: 0; max-width: 520px }
+figure { margin: 0 0 10px }
+img { display: block; max-width: 100%; height: auto }
+.photos img { width: 100%; max-width: 340px }
+.photos.tall { flex: 1 1 560px; display: flex; gap: 12px; max-width: 760px }
+.tall figure { flex: 1; min-width: 0 }
+.tall img { max-height: 640px; object-fit: contain; object-position: top left }
+.drawing { margin: 16px 0 }
+@media (max-width: 580px) { .photos.tall { display: block } }
+figcaption { margin-bottom: 4px; font-size: 14px }
+table { border-collapse: collapse; font-size: 14px; overflow-wrap: anywhere }
+th, td { border: 1px solid #ccc; padding: 3px 7px; text-align: left; vertical-align: top }
+.instances { line-height: 1.8 }
+.instances span { font: 14px ui-monospace, monospace; cursor: help; white-space: nowrap }
+.obstructed { text-decoration: underline dotted }
+.unmodeled_custom { color: #80323a }
+span:hover, span:target, h3:target { background: #fff3bd }
+</style>
+</head>
+<body id="top">
+<h1>PIF-NUS Cells Reference</h1>
+<p>{{COUNT}} cell types and {{SITES}} placements. See the <a href="PIF-coverage.png">coverage map</a> or download
+<a href="../reconstruction/cell-catalog.csv">cell-catalog.csv</a>,
+<a href="../reconstruction/cell-instances.csv">cell-instances.csv</a> and
+<a href="../reconstruction/evidence/cell-reviews.csv">cell-reviews.csv</a>.</p>
+<p>Find an instance with Ctrl-F or ⌘F. Hover over its ID for coordinates, orientation, match scores and status.
+Select a scan to open it at full size.</p>
+<nav id="index" aria-label="Contents"><h2>Contents</h2>
+<ul>{{TOC}}</ul>
+</nav>
+<h2>Reading the reference</h2>
+<p>Dimensions use 50× pixels after alignment. Coordinates start at the upper left of the original die.
+N is unchanged. H and V reflect left to right and top to bottom. HV rotates 180°. T and AT reflect across the main and opposite diagonals. R90 and R270 rotate clockwise into the reference orientation.</p>
+<p>The crops use the original scan colors. Small crops are enlarged by repeating whole pixels. Margin ticks indicate a port or the row of its associated devices. Gray labels without ticks have no local position. Split pad images show separate 96 × 96 p and n windows. MLUP uses a 150 × 1100 alignment window.</p>
+<p>Device rows show a possible arrangement of the modeled terminals in physical order. Pink bars label gates and blue stubs label terminal nets. P and N numbers match the corresponding transistors in the circuit. Spacing is schematic.</p>
+<p>In the schematics, repeated net labels indicate connections. The open switch symbol leaves channel polarity unspecified.</p>
+<p>Normalized cross-correlation (NCC) includes the reference itself. A singleton has no independent match.
+Verification applies to the layout. Equations and pin order refer to the displayed placement. Drive suffixes distinguish layouts without specifying a current ratio.</p>
+{{CARDS}}
+<p><a href="#top">Back to top</a></p>
+</body>
+</html>

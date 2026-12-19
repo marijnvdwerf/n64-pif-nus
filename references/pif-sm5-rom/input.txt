@@ -1,0 +1,138 @@
+# Simulate NTSC region PIF
+0
+
+# P5 handshake - NTSC region
+0 0 0 8
+# P5 seed - CIC 6102
+8 0 8 8
+8 8 0 8
+0 0 8 8
+8 0 0 8
+0 0 8 8
+8 8 0 8
+
+# ROM lockout
+w4 3c 0 0 0 0 0 0 1 0
+# P7 RCP write
+0
+pass
+
+# Write checksum - CIC 6102
+w4 30 0 0 0 0 a 5 3 6
+# P7 RCP write
+0
+w4 34 c 0 f 1 d 8 5 9
+# P7 RCP write
+0
+# Get checksum
+w4 3c 0 0 0 0 0 0 2 0
+# P7 RCP write
+0
+pass
+
+# Check checksum
+w4 3c 0 0 0 0 0 0 4 0
+# P7 RCP write
+0
+pass
+
+# P9 (RNG seed?)
+8
+# P5 checksum - 0000a536c0f1d859 (encoded)
+0 0 0 0
+0 8 0 0
+8 8 8 0
+0 0 8 0
+8 8 8 8
+8 0 8 0
+8 8 0 0
+0 8 0 8
+0 0 8 0
+0 0 0 8
+0 0 0 0
+8 8 8 8
+8 8 0 0
+8 8 8 0
+0 0 8 0
+8 8 8 8
+
+# Terminate boot process
+w4 3c 0 0 0 0 0 0 0 8
+# P7 RCP write
+0
+pass
+
+# CIC challenge
+w4 3c 0 0 0 0 0 0 0 2
+# P7 RCP write
+0
+r64
+# P7 RCP read 64B
+8 4
+pass
+
+# CIC challenge continued (post-interrupt)
+# P5
+8 0 8 0
+8 0 8 0
+0
+
+# Joybus command
+w64
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0
+0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1
+# P7 RCP write
+0
+r64
+# P7 RCP read 64B
+8 4
+# P8
+4 3 2 1 0
+pass
+
+# Compare mode
+0 0 0 0
+pass
+0 8 0 8 0 0 0
+pass
+8 8 0 0 0 0 8 0 0 8 0 8 8 0
+pass
+0 8 8 0 0 8 0 8 0 0 8
+pass
+8 8 8 8 8 8 0
+pass
+0 8 8 0 0
+pass
+0 8 8 8
+pass
+0 8 0 0
+pass
+8 0 0 0 0 8 0 8 8 8
+pass
+0 8 0
+pass
+0 8 0 8 0 0 8 0
+pass
+0 8 8 0 0 8 0 0 0 8 8 0
+pass
+0 8 8 0 0 0 8 0
+pass
+8 0 8 0 0 0 8 0 0 8 8
+pass
+8 8
+pass
+0 8 0 8 0 0 0 8
+
+# Reset
+reset
+pass
+
+# Reset continued (post-interrupt)
+# P5
+0
+# P8
+8
+
+q

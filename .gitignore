@@ -1,0 +1,34 @@
+# OS & editors
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Local toolchains & Python
+.venv/
+.tools/
+__pycache__/
+*.py[cod]
+
+# Generated reconstruction outputs (rebuild with reconstruction/run.sh)
+reconstruction/switches.sv
+reconstruction/pair12.sv
+reconstruction/test-results.txt
+reconstruction/pair12-results.txt
+
+# Generated views (rebuild with views/coverage.py and reconstruction/src/cell_reference.py)
+views/PIF-coverage.png
+views/PIF-obstructions.svg
+views/PIF-cells.svg
+views/PIF-ROM-map.png
+views/pif_cells.html
+views/cells/
+views/die.jpg
+views/rom.jpg
+
+# Web / Astro build artifacts & generated tiles
+node_modules/
+dist/
+.astro/
+**/public/tiles/
+**/public/cells/

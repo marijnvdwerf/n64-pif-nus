@@ -1,0 +1,30 @@
+{
+  "coordinates": "Native 50x metal pixels, origin top-left, +x right, +y down.",
+  "scans": {
+    "metal": {
+      "file": "scans/nintendo_pif-nus_mcmaster_mz_ns50xu_2.jpg",
+      "size": [
+        33863,
+        29943
+      ],
+      "sha256": "1fb0f60b207b21176d2dba3604c5fcdcdf2b52ff988ba127b0d7689a8deb4da7"
+    },
+    "etched": {
+      "file": "scans/nintendo_pif-nus_mcmaster_2013-07-06_etched_04_00_mit20x.jpg",
+      "size": [
+        12203,
+        10823
+      ],
+      "sha256": "ceb2105b8d3ae25298f026322306b6cc0362755bf0dc8c606633475277b821e6"
+    },
+    "metal20": {
+      "file": "scans/nintendo_pif-nus_mcmaster_mz_mit20x.jpg",
+      "size": [
+        12169,
+        10790
+      ],
+      "url": "https://siliconprawn.org/map/nintendo/pif/single/nintendo_pif-nus_mcmaster_mz_mit20x.jpg",
+      "sha256": "f28685f0184a303f966caaa3ec5970a848a6043fcd5c71540c851956d104abaf"
+    }
+  }
+}
