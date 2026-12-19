@@ -1,0 +1,25 @@
+{
+  "name": "pif-nus-site",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive die map, cell reference, and documentation for the Nintendo 64 PIF-NUS reverse-engineering project.",
+  "scripts": {
+    "generate": "node scripts/run-generate.mjs",
+    "generate:force": "node scripts/run-generate.mjs --force",
+    "generate:data": "node scripts/run-generate.mjs --only data",
+    "dev": "npm run generate && astro dev",
+    "build": "npm run generate && astro build",
+    "preview": "astro preview",
+    "check": "astro check"
+  },
+  "dependencies": {
+    "astro": "^5.7.0",
+    "leaflet": "^1.9.4"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "@types/leaflet": "^1.9.16",
+    "typescript": "^5.8.0"
+  }
+}

@@ -1,0 +1,43 @@
+---
+import '../styles/global.css';
+import { url, stripBase } from '../utils/url';
+
+interface Props {
+  title: string;
+  description?: string;
+  mapOnly?: boolean;
+}
+
+const {
+  title,
+  description = 'Gate- and net-level reverse engineering of the Nintendo 64 PIF-NUS chip.',
+  mapOnly = false,
+} = Astro.props;
+
+const path = stripBase(Astro.url.pathname);
+---
+
+<!doctype html>
+<html lang="en" class={mapOnly ? 'map-html' : ''}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" type="image/svg+xml" href={url('/favicon.svg')} />
+    <slot name="head" />
+  </head>
+  <body class={mapOnly ? 'map-body' : ''}>
+    {!mapOnly && (
+      <header class="site-header">
+        <a class="site-brand" href={url('/')}>PIF-NUS</a>
+        <nav class="site-nav" aria-label="Primary">
+          <a href={url('/')} class={path === '/' || path.startsWith('/map') ? 'active' : ''}>Die Map</a>
+          <a href={url('/cells')} class={path.startsWith('/cells') ? 'active' : ''}>Cells Reference</a>
+        </nav>
+      </header>
+    )}
+
+    <slot />
+  </body>
+</html>

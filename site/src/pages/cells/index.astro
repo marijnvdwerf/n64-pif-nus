@@ -1,0 +1,369 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import cellsData from '../../data/generated/cells.json';
+import { url, BASE } from '../../utils/url';
+
+const { categories, totalTypes, totalInstances, cells } = cellsData;
+
+const byCat = categories.map((cat) => ({
+  name: cat,
+  items: cells.filter((c) => c.category === cat),
+}));
+
+const searchMeta = cells.map((c) => ({
+  type: c.cellType,
+  cat: c.category,
+  fn: c.function.toLowerCase(),
+  pins: c.pins.map((p) => p.label.toLowerCase()).join(' '),
+  ids: c.instances.map((i) => i.id),
+}));
+---
+
+<BaseLayout
+  title="PIF-NUS Cells Reference"
+  description="Reference of all 109 canonical logic and custom cells inside the Nintendo 64 PIF-NUS chip."
+>
+  <main class="cells-page" id="cells-page" data-base={BASE}>
+    <h1>PIF-NUS Cells Reference</h1>
+    <p>
+      {totalTypes} cell types and {totalInstances.toLocaleString()} placements.
+      <a href={url('/')}>Open Interactive Die Map</a>.
+    </p>
+
+    <div class="filter-bar">
+      <input
+        id="cell-search"
+        type="search"
+        placeholder="Filter by cell type, function, pin, or instance ID (e.g. 02G01)..."
+        autocomplete="off"
+      />
+      <div class="cat-filters">
+        <button type="button" class="cat-btn active" data-cat="ALL">All ({totalTypes})</button>
+        {byCat.map((g) => (
+          <button type="button" class="cat-btn" data-cat={g.name}>
+            {g.name} ({g.items.length})
+          </button>
+        ))}
+      </div>
+      <div id="exact-hit" class="exact-hit" hidden></div>
+    </div>
+
+    <nav id="index" aria-label="Contents">
+      <h2>Contents</h2>
+      <ul class="toc-root">
+        {byCat.map((g) => (
+          <li data-toc-cat={g.name}>
+            <strong>{g.name}</strong>
+            <ul class="toc-items">
+              {g.items.map((c) => (
+                <li data-toc-type={c.cellType}>
+                  <a href={url(`/cells/${c.cellType}`)}>{c.cellType}</a> ({c.instanceCount})
+                </li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+    </nav>
+
+    <section class="reading">
+      <h2>Reading the reference</h2>
+      <p>
+        Dimensions use native 50× pixels after alignment. Coordinates start at the upper left of the die.
+        <code>N</code> is unchanged; <code>H</code> and <code>V</code> reflect left-to-right and top-to-bottom;
+        <code>HV</code> rotates 180°; <code>T</code> and <code>AT</code> reflect across diagonals;
+        <code>R90</code> and <code>R270</code> rotate clockwise into the reference orientation.
+      </p>
+      <p>
+        Crops use the original scan colors with pixel-repeated enlargement for small cells and pin labels in a
+        separate margin. Click any cell type to view all three layers (50× metal, 20× metal, 20× etched), proposed
+        device rows, transistor schematic, pin table, and clickable die instances.
+      </p>
+    </section>
+
+    {byCat.map((g) => (
+      <section class="cat-section" data-cat-section={g.name}>
+        <h2>{g.name}</h2>
+        {g.items.map((cell) => (
+          <article class="cell-entry" data-type={cell.cellType} data-cat={cell.category}>
+            <div class="entry-head">
+              <h3>
+                <a href={url(`/cells/${cell.cellType}`)}>{cell.cellType}</a>
+              </h3>
+              <span class="entry-meta">
+                {cell.width} × {cell.height} px · Ref{' '}
+                <a href={url(`/?cell=${encodeURIComponent(cell.templateId)}`)}>{cell.templateId}</a> ·{' '}
+                <a href={url(`/?type=${encodeURIComponent(cell.cellType)}`)}>
+                  {cell.instanceCount} {cell.instanceCount === 1 ? 'instance' : 'instances'} on map
+                </a>
+              </span>
+            </div>
+            <p class="entry-fn">{cell.function}</p>
+            <div class="entry-row">
+              <a class="entry-plate" href={url(`/cells/${cell.cellType}`)}>
+                <img
+                  src={url(cell.plates.metal.src)}
+                  alt={`${cell.cellType} · 50× metal`}
+                  width={cell.plates.metal.width}
+                  height={cell.plates.metal.height}
+                  loading="lazy"
+                />
+              </a>
+              <div class="entry-info">
+                <table class="data-table pin-mini">
+                  <thead>
+                    <tr><th>I/O</th><th>Description</th></tr>
+                  </thead>
+                  <tbody>
+                    {cell.pins.map((p) => (
+                      <tr>
+                        <th scope="row" class="mono">{p.label}</th>
+                        <td>{p.description}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+                <p class="entry-stats">
+                  Median NCC {cell.medianMetalNcc.toFixed(3)} metal / {cell.medianEtchedNcc.toFixed(3)} etch ·
+                  min {cell.minMetalNcc.toFixed(3)} / {cell.minEtchedNcc.toFixed(3)}
+                </p>
+              </div>
+            </div>
+          </article>
+        ))}
+      </section>
+    ))}
+  </main>
+
+  <script id="cells-search-data" type="application/json" set:html={JSON.stringify(searchMeta)} />
+
+  <script>
+    const page = document.getElementById('cells-page') as HTMLElement;
+    const base = page.dataset.base || '';
+    const input = document.getElementById('cell-search') as HTMLInputElement;
+    const exactHit = document.getElementById('exact-hit') as HTMLElement;
+    const catBtns = Array.from(document.querySelectorAll<HTMLButtonElement>('.cat-btn'));
+    const entries = Array.from(document.querySelectorAll<HTMLElement>('.cell-entry'));
+    const sections = Array.from(document.querySelectorAll<HTMLElement>('.cat-section'));
+    const tocItems = Array.from(document.querySelectorAll<HTMLElement>('[data-toc-type]'));
+    const tocCats = Array.from(document.querySelectorAll<HTMLElement>('[data-toc-cat]'));
+
+    type Meta = { type: string; cat: string; fn: string; pins: string; ids: string[] };
+    const metaList: Meta[] = JSON.parse(document.getElementById('cells-search-data')?.textContent || '[]');
+    const metaByType = new Map(metaList.map((m) => [m.type, m]));
+    const instMap = new Map<string, { id: string; type: string }>();
+    for (const m of metaList) {
+      for (const id of m.ids) instMap.set(id.toLowerCase(), { id, type: m.type });
+    }
+
+    let activeCat = 'ALL';
+    const params = new URLSearchParams(window.location.search);
+    if (params.get('category')) {
+      const c = params.get('category')!;
+      if (catBtns.some((b) => b.dataset.cat === c)) {
+        activeCat = c;
+        catBtns.forEach((b) => b.classList.toggle('active', b.dataset.cat === c));
+      }
+    }
+    if (params.get('q')) input.value = params.get('q')!;
+
+    function apply() {
+      const q = input.value.trim().toLowerCase();
+      const exact = q ? instMap.get(q) : undefined;
+      if (exact) {
+        exactHit.hidden = false;
+        exactHit.innerHTML = `Instance <code>${exact.id}</code> → <a href="${base}/cells/${exact.type}">${exact.type}</a> · <a href="${base}/?cell=${encodeURIComponent(exact.id)}">Show on Die Map</a>`;
+      } else {
+        exactHit.hidden = true;
+      }
+
+      const visibleTypes = new Set<string>();
+      for (const el of entries) {
+        const t = el.dataset.type!;
+        const m = metaByType.get(t)!;
+        const okCat = activeCat === 'ALL' || m.cat === activeCat;
+        const okQ =
+          !q ||
+          t.toLowerCase().includes(q) ||
+          m.fn.includes(q) ||
+          m.pins.includes(q) ||
+          m.ids.some((id) => id.toLowerCase().includes(q));
+        const show = okCat && okQ;
+        el.hidden = !show;
+        if (show) visibleTypes.add(t);
+      }
+
+      for (const sec of sections) {
+        const hasAny = Array.from(sec.querySelectorAll<HTMLElement>('.cell-entry')).some((e) => !e.hidden);
+        sec.hidden = !hasAny;
+      }
+      for (const li of tocItems) {
+        li.hidden = !visibleTypes.has(li.dataset.tocType!);
+      }
+      for (const li of tocCats) {
+        const hasAny = Array.from(li.querySelectorAll<HTMLElement>('[data-toc-type]')).some((e) => !e.hidden);
+        li.hidden = !hasAny;
+      }
+    }
+
+    catBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeCat = btn.dataset.cat || 'ALL';
+        catBtns.forEach((b) => b.classList.toggle('active', b === btn));
+        apply();
+      });
+    });
+    input.addEventListener('input', apply);
+    apply();
+  </script>
+</BaseLayout>
+
+<style>
+  .cells-page {
+    max-width: 980px;
+    margin: 20px auto 56px;
+    padding: 0 18px;
+  }
+
+  h1 {
+    font-size: 1.8em;
+    margin: 0 0 8px;
+  }
+
+  h2 {
+    font-size: 1.4em;
+    margin: 26px 0 10px;
+  }
+
+  .filter-bar {
+    margin: 16px 0 20px;
+    padding: 12px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  #cell-search {
+    width: 100%;
+    padding: 7px 10px;
+    font-size: 14px;
+    border: 1px solid var(--border-strong);
+    border-radius: 4px;
+    background: #fff;
+  }
+
+  .cat-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+
+  .cat-btn {
+    padding: 4px 10px;
+    font-size: 13px;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: #fff;
+    color: var(--text);
+    cursor: pointer;
+  }
+
+  .cat-btn.active {
+    background: #0969da;
+    border-color: #0969da;
+    color: #fff;
+  }
+
+  .exact-hit {
+    padding: 6px 9px;
+    background: var(--highlight);
+    border: 1px solid #d4b106;
+    border-radius: 4px;
+    font-size: 14px;
+  }
+
+  .toc-root {
+    padding-left: 20px;
+  }
+
+  .toc-root > li {
+    margin-bottom: 10px;
+  }
+
+  .toc-items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 14px;
+    list-style: none;
+    padding: 4px 0 0;
+    margin: 0;
+    font-size: 14px;
+  }
+
+  .cell-entry {
+    border-top: 1px solid var(--border);
+    padding: 16px 0;
+  }
+
+  .entry-head {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+
+  .entry-head h3 {
+    margin: 0;
+    font-size: 1.18em;
+    font-family: var(--font-mono);
+  }
+
+  .entry-meta {
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+
+  .entry-fn {
+    margin: 5px 0 12px;
+  }
+
+  .entry-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 16px 28px;
+  }
+
+  .entry-plate {
+    flex: 0 1 320px;
+    min-width: 0;
+  }
+
+  .entry-plate img {
+    display: block;
+    max-width: 100%;
+    max-height: 260px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+  }
+
+  .entry-info {
+    flex: 1 1 280px;
+    min-width: 0;
+  }
+
+  .pin-mini {
+    font-size: 13.5px;
+  }
+
+  .entry-stats {
+    margin: 8px 0 0;
+    font-size: 13px;
+    color: var(--text-muted);
+  }
+</style>

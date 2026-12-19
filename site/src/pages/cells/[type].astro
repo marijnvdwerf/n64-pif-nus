@@ -1,0 +1,325 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import cellsData from '../../data/generated/cells.json';
+import { url } from '../../utils/url';
+
+export function getStaticPaths() {
+  const list = cellsData.cells;
+  return list.map((cell, idx) => ({
+    params: { type: cell.cellType },
+    props: {
+      cell,
+      prev: idx > 0 ? list[idx - 1] : null,
+      next: idx < list.length - 1 ? list[idx + 1] : null,
+    },
+  }));
+}
+
+const { cell, prev, next } = Astro.props;
+const plateOrder = ['metal', 'metal20', 'etched'] as const;
+const diagramList = [
+  cell.diagrams.layout ? { key: 'layout', ...cell.diagrams.layout } : null,
+  cell.diagrams.schematic ? { key: 'schematic', ...cell.diagrams.schematic } : null,
+].filter(Boolean) as Array<{ key: string; src: string; width: number; height: number; caption: string }>;
+---
+
+<BaseLayout
+  title={`${cell.cellType} · PIF-NUS Cells Reference`}
+  description={`${cell.cellType} (${cell.category}): ${cell.function}`}
+>
+  <main class="cell-detail">
+    <p class="crumb">
+      <a href={url('/cells')}>← All 109 Cells</a> ·
+      <a href={url(`/cells?category=${encodeURIComponent(cell.category)}`)}>{cell.category}</a> ·
+      <a href={url(`/?type=${encodeURIComponent(cell.cellType)}`)}>Show all {cell.instanceCount} on Die Map</a>
+    </p>
+
+    <h1 class="mono">{cell.cellType}</h1>
+    <p>
+      {cell.function} &nbsp; {cell.width} × {cell.height} px · Reference{' '}
+      <a href={url(`/?cell=${encodeURIComponent(cell.templateId)}`)} class="mono">{cell.templateId}</a>
+      ({cell.templateX}, {cell.templateY})
+    </p>
+
+    <div class="plates-layout">
+      <div class={`photos ${cell.tall ? 'tall' : ''}`}>
+        {plateOrder.map((layerKey) => {
+          const pl = cell.plates[layerKey];
+          return (
+            <figure>
+              <figcaption>{pl.label}</figcaption>
+              <button
+                type="button"
+                class="img-zoom-btn"
+                data-lightbox-src={url(pl.src)}
+                data-lightbox-title={`${cell.cellType} · ${pl.label} · ${cell.templateId}`}
+              >
+                <img
+                  src={url(pl.src)}
+                  alt={`${cell.cellType} · ${pl.label} · ${cell.templateId}`}
+                  width={pl.width}
+                  height={pl.height}
+                />
+              </button>
+            </figure>
+          );
+        })}
+      </div>
+
+      <div class="data">
+        <table class="data-table">
+          <thead>
+            <tr>
+              <th>I/O</th>
+              <th>Description</th>
+              <th>Ref Net</th>
+            </tr>
+          </thead>
+          <tbody>
+            {cell.pins.map((p) => (
+              <tr>
+                <th scope="row" class="mono">{p.label}</th>
+                <td>{p.description}</td>
+                <td class="mono">
+                  {p.net ? (
+                    <a href={url(`/?net=${encodeURIComponent(p.net)}`)}>{p.net}</a>
+                  ) : (
+                    '—'
+                  )}
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+        <p class="summary">
+          {cell.instanceCount} {cell.instanceCount === 1 ? 'instance' : 'instances'} ({cell.verified} verified) ·
+          median NCC {cell.medianMetalNcc.toFixed(3)} metal / {cell.medianEtchedNcc.toFixed(3)} etch ·
+          min {cell.minMetalNcc.toFixed(3)} / {cell.minEtchedNcc.toFixed(3)}
+          {cell.instanceCount === 1 ? ' · reference only' : ''}
+        </p>
+      </div>
+    </div>
+
+    {diagramList.map((diag) => (
+      <figure class="drawing">
+        <figcaption>
+          {diag.caption} · <a href={url(diag.src)} target="_blank" rel="noopener">Open SVG</a>
+        </figcaption>
+        <button
+          type="button"
+          class="img-zoom-btn"
+          data-lightbox-src={url(diag.src)}
+          data-lightbox-title={`${cell.cellType} · ${diag.caption}`}
+        >
+          <img
+            src={url(diag.src)}
+            alt={`${cell.cellType} · ${diag.caption}`}
+            width={diag.width}
+            height={diag.height}
+          />
+        </button>
+      </figure>
+    ))}
+
+    <section class="instances-sec">
+      <p class="instances">
+        <strong>Instances ({cell.instanceCount} total):</strong>{' '}
+        {cell.instances.map((inst) => (
+          <>
+            <a
+              href={url(`/?cell=${encodeURIComponent(inst.id)}`)}
+              class={`inst-link mono ${inst.id === cell.templateId ? 'is-ref' : ''}`}
+              title={`(${inst.x}, ${inst.y}) · ${inst.orientation} · metal NCC ${inst.metalNcc} · etch NCC ${inst.etchedNcc}${inst.notes ? ' · ' + inst.notes : ''}`}
+            >
+              {inst.id}
+            </a>{' '}
+          </>
+        ))}
+      </p>
+    </section>
+
+    <nav class="pager" aria-label="Cell navigation">
+      <span>{prev ? <a href={url(`/cells/${prev.cellType}`)}>← {prev.cellType}</a> : ''}</span>
+      <a href={url('/cells')}>Contents</a>
+      <span>{next ? <a href={url(`/cells/${next.cellType}`)}>{next.cellType} →</a> : ''}</span>
+    </nav>
+  </main>
+
+  <div id="lightbox" class="lightbox-backdrop" role="dialog" aria-modal="true" aria-label="Full-size preview">
+    <div class="lightbox-dialog">
+      <div class="lightbox-head">
+        <span id="lightbox-title" class="lightbox-title"></span>
+        <button type="button" id="lightbox-close" class="btn btn-sm">Close (Esc)</button>
+      </div>
+      <div class="lightbox-body">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const lb = document.getElementById('lightbox') as HTMLElement;
+    const lbImg = document.getElementById('lightbox-img') as HTMLImageElement;
+    const lbTitle = document.getElementById('lightbox-title') as HTMLElement;
+    const lbClose = document.getElementById('lightbox-close') as HTMLButtonElement;
+
+    document.querySelectorAll<HTMLButtonElement>('[data-lightbox-src]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        lbImg.src = btn.dataset.lightboxSrc || '';
+        lbImg.alt = btn.dataset.lightboxTitle || '';
+        lbTitle.textContent = btn.dataset.lightboxTitle || '';
+        lb.classList.add('open');
+      });
+    });
+    const close = () => lb.classList.remove('open');
+    lbClose?.addEventListener('click', close);
+    lb?.addEventListener('click', (e) => {
+      if (e.target === lb) close();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape' && lb.classList.contains('open')) close();
+    });
+  </script>
+</BaseLayout>
+
+<style>
+  .cell-detail {
+    max-width: 980px;
+    margin: 20px auto 56px;
+    padding: 0 18px;
+  }
+
+  .crumb {
+    font-size: 14px;
+    margin: 0 0 10px;
+  }
+
+  h1 {
+    margin: 0 0 6px;
+    font-size: 1.65em;
+  }
+
+  .plates-layout {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 18px 34px;
+    margin: 18px 0;
+  }
+
+  .photos {
+    flex: 0 1 340px;
+    min-width: 0;
+  }
+
+  .photos.tall {
+    flex: 1 1 560px;
+    display: flex;
+    gap: 12px;
+    max-width: 760px;
+  }
+
+  .photos.tall figure {
+    flex: 1;
+    min-width: 0;
+  }
+
+  figure {
+    margin: 0 0 12px;
+  }
+
+  figcaption {
+    margin-bottom: 4px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+
+  .img-zoom-btn {
+    border: none;
+    background: transparent;
+    padding: 0;
+    cursor: zoom-in;
+    display: block;
+    max-width: 100%;
+  }
+
+  .photos img {
+    display: block;
+    width: 100%;
+    max-width: 340px;
+    height: auto;
+  }
+
+  .photos.tall img {
+    max-height: 640px;
+    width: auto;
+    max-width: 100%;
+    object-fit: contain;
+    object-position: top left;
+  }
+
+  .data {
+    flex: 1 1 290px;
+    min-width: 0;
+    max-width: 520px;
+  }
+
+  .summary {
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin-top: 10px;
+  }
+
+  .drawing {
+    margin: 18px 0;
+  }
+
+  .drawing img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+  }
+
+  .instances-sec {
+    margin-top: 20px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+  }
+
+  .instances {
+    line-height: 1.85;
+  }
+
+  .inst-link {
+    font-size: 14px;
+    white-space: nowrap;
+    padding: 1px 3px;
+    border-radius: 3px;
+  }
+
+  .inst-link:hover {
+    background: var(--highlight);
+    text-decoration: none;
+  }
+
+  .inst-link.is-ref {
+    background: var(--highlight);
+    font-weight: 700;
+  }
+
+  .pager {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid var(--border);
+    font-size: 14px;
+  }
+
+  @media (max-width: 580px) {
+    .photos.tall {
+      display: block;
+    }
+  }
+</style>

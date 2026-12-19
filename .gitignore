@@ -32,3 +32,6 @@ dist/
 .astro/
 **/public/tiles/
 **/public/cells/
+**/public/data/
+**/public/.asset-manifest.json
+site/src/data/generated/

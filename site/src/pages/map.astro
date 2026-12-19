@@ -1,0 +1,250 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import 'leaflet/dist/leaflet.css';
+---
+
+<BaseLayout
+  title="PIF-NUS Die Map"
+  description="Interactive deep-zoom Leaflet die map for the Nintendo 64 PIF-NUS chip."
+  mapOnly={true}
+>
+  <div id="map"></div>
+
+  <script>
+    import '../scripts/die-map';
+  </script>
+</BaseLayout>
+
+<style is:global>
+  html.map-html,
+  body.map-body {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+  }
+
+  #map {
+    width: 100%;
+    height: 100%;
+    background-color: #000000;
+    cursor: crosshair;
+  }
+
+  /* Classic DMG-style Leaflet controls */
+  .pif-ctrl-box {
+    background: rgba(255, 255, 255, 0.92) !important;
+    color: #222 !important;
+    padding: 5px 8px !important;
+    border-radius: 4px;
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.35);
+    font-size: 12px !important;
+    line-height: 1.4;
+  }
+
+  .pif-search-head {
+    margin-bottom: 4px;
+  }
+
+  .pif-search-wrap {
+    position: relative;
+  }
+
+  #pif-search {
+    width: 240px;
+    padding: 4px 7px;
+    font-size: 12px;
+    border: 1px solid #999;
+    border-radius: 3px;
+    background: #fff;
+    color: #111;
+  }
+
+  .pif-search-hint {
+    margin-top: 3px;
+    font-size: 11px;
+    color: #555;
+  }
+
+  .pif-search-drop {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: calc(100% + 4px);
+    max-height: 260px;
+    overflow-y: auto;
+    background: #fff;
+    border: 1px solid #888;
+    border-radius: 4px;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.25);
+    z-index: 2000;
+  }
+
+  .pif-sr {
+    width: 100%;
+    border: none;
+    background: #fff;
+    color: #111;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding: 5px 8px;
+    font-size: 12px;
+    text-align: left;
+    cursor: pointer;
+    border-bottom: 1px solid #eee;
+  }
+
+  .pif-sr:hover,
+  .pif-sr.active {
+    background: #e8f2ff;
+  }
+
+  .pif-sr small {
+    color: #666;
+    margin-left: 4px;
+  }
+
+  .pif-sr em {
+    font-style: normal;
+    font-family: ui-monospace, monospace;
+    font-size: 10px;
+    text-transform: uppercase;
+    color: #555;
+    background: #f0f2f5;
+    padding: 1px 5px;
+    border-radius: 3px;
+  }
+
+  .pif-measure-btn {
+    font-size: 15px !important;
+    line-height: 28px !important;
+    text-align: center;
+  }
+
+  .pif-measure-btn.active {
+    background-color: #d7ebff !important;
+    color: #0969da !important;
+  }
+
+  .pif-measure-tip {
+    background: rgba(255, 255, 255, 0.94);
+    border: 1px solid #333;
+    color: #111;
+    font-family: ui-monospace, monospace;
+    font-size: 11px;
+    padding: 1px 5px;
+    border-radius: 3px;
+    white-space: nowrap;
+  }
+
+  .pif-minimap {
+    position: relative;
+    border: 2px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 1px 5px rgba(0, 0, 0, 0.55);
+    border-radius: 3px;
+    background: #fff;
+    line-height: 0;
+  }
+
+  .pif-minimap canvas {
+    display: block;
+    cursor: pointer;
+  }
+
+  .pif-minimap.collapsed canvas {
+    display: none;
+  }
+
+  .pif-minimap.collapsed {
+    width: 24px;
+    height: 24px;
+  }
+
+  .pif-mini-toggle {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 22px;
+    height: 22px;
+    line-height: 22px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    color: #222 !important;
+    font-size: 13px;
+    text-decoration: none !important;
+    border-top-left-radius: 3px;
+  }
+
+  /* Popups (DMG-style clean info card) */
+  .pif-popup {
+    font-size: 13px;
+    line-height: 1.45;
+    color: #111;
+  }
+
+  .pif-popup h3 {
+    margin: 0 0 6px;
+    font-size: 15px;
+  }
+
+  .pif-popup p {
+    margin: 4px 0;
+  }
+
+  .pif-pop-muted {
+    color: #555;
+    font-size: 11.5px;
+  }
+
+  .pif-pop-plate {
+    margin: 6px 0;
+    padding: 4px;
+    border: 1px solid #ddd;
+    background: #fff;
+    text-align: center;
+  }
+
+  .pif-pop-plate img {
+    max-width: 100%;
+    max-height: 110px;
+    width: auto;
+    height: auto;
+  }
+
+  .pif-pop-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11.5px;
+    margin: 6px 0;
+    max-height: 180px;
+    display: block;
+    overflow-y: auto;
+  }
+
+  .pif-pop-table th,
+  .pif-pop-table td {
+    border: 1px solid #d0d7de;
+    padding: 2px 5px;
+    text-align: left;
+  }
+
+  .pif-pop-table th {
+    background: #f6f8fa;
+  }
+
+  .pif-pop-links {
+    margin-top: 8px !important;
+    padding-top: 6px;
+    border-top: 1px solid #e5e7eb;
+  }
+
+  .pif-pop-list {
+    max-height: 120px;
+    overflow-y: auto;
+    line-height: 1.7;
+    font-size: 12px;
+  }
+</style>

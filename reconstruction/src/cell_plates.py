@@ -3,11 +3,23 @@
 from collections import Counter
 from html import escape
 from io import BytesIO
+from pathlib import Path
 
 import cv2 as cv
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 from chip import aligned, orientations, pad_refs, root, src
+
+
+def _load_font(size):
+    for candidate in (
+        "/System/Library/Fonts/Supplemental/Arial.ttf",
+        "/usr/share/fonts/truetype/liberation/LiberationSans-Regular.ttf",
+        "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf",
+    ):
+        if Path(candidate).exists():
+            return ImageFont.truetype(candidate, size)
+    return ImageFont.load_default()
 
 
 def windows(ref, devices):
@@ -134,7 +146,7 @@ def plate(rgb, ref, pins, devices):
     gap = max(3, round(w * 0.01)) if split else 0
     w += gap
     size = max(18, round(w / 24))
-    font = ImageFont.truetype("/System/Library/Fonts/Supplemental/Arial.ttf", size)
+    font = _load_font(size)
     step = round(size * 1.3)
     margin = round(size * 1.25)
     width = w + (
