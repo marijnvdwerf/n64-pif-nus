@@ -51627,8 +51627,8 @@
       "y": "6887",
       "feature": "turn",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "provisional/inferred to RRTR1.in1 / SRAM survey",
+      "source": "inputs/scans",
+      "status": "West run to (18743,6889). RRTR1.in1 inferred.",
       "device_centers": "MLHSA_p1@19752,7141 MLHSA_p2@19721,7141 MLHSA_n2@19730,7242"
     },
     {
@@ -51659,24 +51659,24 @@
       "y": "6908",
       "feature": "turn",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "provisional/inferred to RRTL1.in1 / SRAM survey",
+      "source": "inputs/scans",
+      "status": "West turn at (18898,6913) to (18040,6982). RRTL1.in2 inferred.",
       "device_centers": "MLHSB_p1@19845,7141 MLHSB_p2@19814,7141 MLHSB_n2@19823,7242"
     },
     {
       "cell": "RRTL1",
       "kind": "return buffer",
-      "port": "in1",
+      "port": "in2",
       "direction": "in",
       "net": "east/MLHS_az_n",
       "raw": "MLHS_az_n",
       "x": "18040",
       "y": "6982",
-      "feature": "return gate approach, strobe assignment inferred",
+      "feature": "lower return approach",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred return gate approach, strobe assignment inferred",
-      "device_centers": "RRTL1_p0_0@18117,6486 RRTL1_n0_0@18117,6396"
+      "source": "inputs/scans",
+      "status": "Shared SI write / buried gate order provisional/inferred",
+      "device_centers": "RRTL1_p1_0@18233,6486 RRTL1_n1_0@18233,6396"
     }
   ],
   "east/MLHD_v": [
@@ -51698,17 +51698,17 @@
     {
       "cell": "RRTL1",
       "kind": "return buffer",
-      "port": "in2",
+      "port": "in1",
       "direction": "in",
       "net": "east/MLHD_v",
       "raw": "MLHD_v",
-      "x": "18563",
+      "x": "18017",
       "y": "6610",
-      "feature": "return gate approach, strobe assignment inferred",
+      "feature": "lower return approach",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred return gate approach, strobe assignment inferred",
-      "device_centers": "RRTL1_p1_0@18233,6486 RRTL1_n1_0@18233,6396"
+      "source": "inputs/scans",
+      "status": "West core read / buried gate order provisional/inferred",
+      "device_centers": "RRTL1_p0_0@18117,6486 RRTL1_n0_0@18117,6396"
     }
   ],
   "east/MLHD_common": [
@@ -51989,7 +51989,7 @@
       "feature": "turn",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "West control via y7029, (18672,6565) and (18236,5800). Final RS switch assignment provisional/inferred.",
+      "status": "West control via y7029, (18672,6565) and (18236,5800). RS access phase provisional/inferred.",
       "device_centers": "MLHTY_p1@20489,7134 MLHTY_n1@20489,7244"
     },
     {
@@ -52001,11 +52001,11 @@
       "raw": "MLHT_out",
       "x": "16197",
       "y": "5894",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS0_driveA@16086,6402 RS0_driveB@16241,6402"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS0_preA@16114,5987 RS0_evalA@16010,6048 RS0_driveA@16086,6402 RS0_preB@16254,5987 RS0_evalB@16256,6055 RS0_driveB@16241,6402 RS0_si_access@15895,6054 RS0_read_access@15888,6411"
     },
     {
       "cell": "RS1",
@@ -52016,11 +52016,11 @@
       "raw": "MLHT_out",
       "x": "16762",
       "y": "5895",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS1_driveA@16651,6403 RS1_driveB@16806,6403"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS1_preA@16677,5986 RS1_evalA@16573,6047 RS1_driveA@16651,6403 RS1_preB@16817,5986 RS1_evalB@16819,6054 RS1_driveB@16806,6403 RS1_si_access@16460,6055 RS1_read_access@16453,6412"
     },
     {
       "cell": "RS2",
@@ -52031,11 +52031,11 @@
       "raw": "MLHT_out",
       "x": "17326",
       "y": "5896",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS2_driveA@17215,6404 RS2_driveB@17370,6404"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS2_preA@17242,5987 RS2_evalA@17138,6048 RS2_driveA@17215,6404 RS2_preB@17382,5987 RS2_evalB@17384,6055 RS2_driveB@17370,6404 RS2_si_access@17024,6056 RS2_read_access@17017,6413"
     },
     {
       "cell": "RS3",
@@ -52046,11 +52046,11 @@
       "raw": "MLHT_out",
       "x": "17891",
       "y": "5897",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS3_driveA@17780,6405 RS3_driveB@17935,6405"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS3_preA@17807,5989 RS3_evalA@17703,6050 RS3_driveA@17780,6405 RS3_preB@17947,5989 RS3_evalB@17949,6057 RS3_driveB@17935,6405 RS3_si_access@17589,6057 RS3_read_access@17582,6414"
     }
   ],
   "east/MLHV_n": [
@@ -52098,7 +52098,7 @@
       "feature": "turn",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "East control via y7005, (18596,6819) and (18596,5627). Final RS switch assignment provisional/inferred.",
+      "status": "East control via y7005, (18596,6819) and (18596,5627). RS access phase provisional/inferred.",
       "device_centers": "MLHVY_p1@20737,7135 MLHVY_n1@20737,7245"
     },
     {
@@ -52110,11 +52110,11 @@
       "raw": "MLHV_out",
       "x": "18929",
       "y": "6588",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS4_driveA@19040,6405 RS4_driveB@18885,6405"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS4_preA@19013,5989 RS4_evalA@19117,6050 RS4_driveA@19040,6405 RS4_preB@18873,5989 RS4_evalB@18871,6057 RS4_driveB@18885,6405 RS4_si_access@19231,6057 RS4_read_access@19238,6414"
     },
     {
       "cell": "RS5",
@@ -52125,11 +52125,11 @@
       "raw": "MLHV_out",
       "x": "19490",
       "y": "6588",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS5_driveA@19601,6405 RS5_driveB@19446,6405"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS5_preA@19574,5988 RS5_evalA@19678,6049 RS5_driveA@19601,6405 RS5_preB@19434,5988 RS5_evalB@19432,6056 RS5_driveB@19446,6405 RS5_si_access@19792,6057 RS5_read_access@19799,6414"
     },
     {
       "cell": "RS6",
@@ -52140,11 +52140,11 @@
       "raw": "MLHV_out",
       "x": "20055",
       "y": "6587",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS6_driveA@20166,6404 RS6_driveB@20011,6404"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS6_preA@20139,5989 RS6_evalA@20243,6050 RS6_driveA@20166,6404 RS6_preB@19999,5989 RS6_evalB@19997,6057 RS6_driveB@20011,6404 RS6_si_access@20357,6056 RS6_read_access@20364,6413"
     },
     {
       "cell": "RS7",
@@ -52155,11 +52155,11 @@
       "raw": "MLHV_out",
       "x": "20619",
       "y": "6588",
-      "feature": "lane strobe, phase inferred",
+      "feature": "bank access",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
-      "device_centers": "RS7_driveA@20730,6405 RS7_driveB@20575,6405"
+      "status": "RS fork / bank access / gate assignment provisional/inferred",
+      "device_centers": "RS7_preA@20703,5989 RS7_evalA@20807,6050 RS7_driveA@20730,6405 RS7_preB@20563,5989 RS7_evalB@20561,6057 RS7_driveB@20575,6405 RS7_si_access@20921,6057 RS7_read_access@20928,6414"
     }
   ],
   "east/MLHBR_and": [
@@ -86579,11 +86579,11 @@
       "raw": "S4E5374_control",
       "x": "21578",
       "y": "5594",
-      "feature": "West gate arm below first drain",
+      "feature": "west control arm",
       "edge_y": "",
       "source": "inputs/scans",
-      "status": "Underpass from (21484,5545), provisional/inferred lower data gate assignment",
-      "device_centers": "S4E5374_second_p5@21631,5601 S4E5374_second_n5@21730,5601"
+      "status": "West arm at (21484,5545) and (21578,5594). Shared clear and polarity provisional/inferred.",
+      "device_centers": "S4E5374_first_clear_p@21628,5520 S4E5374_first_clear_n@21727,5520 S4E5374_second_clear_p@21631,5714 S4E5374_second_clear_n@21730,5714"
     }
   ],
   "east/JB16380_9894_out": [
@@ -89304,7 +89304,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS0_preA@16114,5987 RS0_crossA@15981,6048 RS0_driveA@16086,6402"
+      "device_centers": "RS0_preA@16114,5987 RS0_crossA@15981,6048 RS0_driveA@16086,6402 RS0_crossB@16227,6055 RS0_pq@15926,5976 RS0_nq@15926,6046"
     }
   ],
   "east/RAM0_c0_B": [
@@ -89398,7 +89398,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS0_preB@16254,5987 RS0_crossB@16227,6055 RS0_driveB@16241,6402"
+      "device_centers": "RS0_crossA@15981,6048 RS0_preB@16254,5987 RS0_crossB@16227,6055 RS0_driveB@16241,6402 RS0_pcoreq@15957,5976 RS0_ncoreq@15957,6046"
     }
   ],
   "east/RAM_sel2": [
@@ -90005,7 +90005,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS1_preA@16677,5986 RS1_crossA@16544,6047 RS1_driveA@16651,6403"
+      "device_centers": "RS1_preA@16677,5986 RS1_crossA@16544,6047 RS1_driveA@16651,6403 RS1_crossB@16790,6054 RS1_pq@16491,5977 RS1_nq@16491,6047"
     }
   ],
   "east/RAM1_c0_B": [
@@ -90099,7 +90099,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS1_preB@16817,5986 RS1_crossB@16790,6054 RS1_driveB@16806,6403"
+      "device_centers": "RS1_crossA@16544,6047 RS1_preB@16817,5986 RS1_crossB@16790,6054 RS1_driveB@16806,6403 RS1_pcoreq@16522,5977 RS1_ncoreq@16522,6047"
     }
   ],
   "east/RAM1_c1_A": [
@@ -90295,7 +90295,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS2_preA@17242,5987 RS2_crossA@17109,6048 RS2_driveA@17215,6404"
+      "device_centers": "RS2_preA@17242,5987 RS2_crossA@17109,6048 RS2_driveA@17215,6404 RS2_crossB@17355,6055 RS2_pq@17055,5978 RS2_nq@17055,6048"
     }
   ],
   "east/RAM2_c0_B": [
@@ -90389,7 +90389,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS2_preB@17382,5987 RS2_crossB@17355,6055 RS2_driveB@17370,6404"
+      "device_centers": "RS2_crossA@17109,6048 RS2_preB@17382,5987 RS2_crossB@17355,6055 RS2_driveB@17370,6404 RS2_pcoreq@17086,5978 RS2_ncoreq@17086,6048"
     }
   ],
   "east/RAM2_c1_A": [
@@ -90585,7 +90585,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS3_preA@17807,5989 RS3_crossA@17674,6050 RS3_driveA@17780,6405"
+      "device_centers": "RS3_preA@17807,5989 RS3_crossA@17674,6050 RS3_driveA@17780,6405 RS3_crossB@17920,6057 RS3_pq@17620,5979 RS3_nq@17620,6049"
     }
   ],
   "east/RAM3_c0_B": [
@@ -90679,7 +90679,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS3_preB@17947,5989 RS3_crossB@17920,6057 RS3_driveB@17935,6405"
+      "device_centers": "RS3_crossA@17674,6050 RS3_preB@17947,5989 RS3_crossB@17920,6057 RS3_driveB@17935,6405 RS3_pcoreq@17651,5979 RS3_ncoreq@17651,6049"
     }
   ],
   "east/RAM3_c1_A": [
@@ -90875,7 +90875,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS4_preA@19013,5989 RS4_crossA@19146,6050 RS4_driveA@19040,6405"
+      "device_centers": "RS4_preA@19013,5989 RS4_crossA@19146,6050 RS4_driveA@19040,6405 RS4_crossB@18900,6057 RS4_pq@19200,5979 RS4_nq@19200,6049"
     }
   ],
   "east/RAM4_c0_B": [
@@ -90969,7 +90969,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS4_preB@18873,5989 RS4_crossB@18900,6057 RS4_driveB@18885,6405"
+      "device_centers": "RS4_crossA@19146,6050 RS4_preB@18873,5989 RS4_crossB@18900,6057 RS4_driveB@18885,6405 RS4_pcoreq@19169,5979 RS4_ncoreq@19169,6049"
     }
   ],
   "east/RAM4_c1_A": [
@@ -91165,7 +91165,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS5_preA@19574,5988 RS5_crossA@19707,6049 RS5_driveA@19601,6405"
+      "device_centers": "RS5_preA@19574,5988 RS5_crossA@19707,6049 RS5_driveA@19601,6405 RS5_crossB@19461,6056 RS5_pq@19761,5979 RS5_nq@19761,6049"
     }
   ],
   "east/RAM5_c0_B": [
@@ -91259,7 +91259,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS5_preB@19434,5988 RS5_crossB@19461,6056 RS5_driveB@19446,6405"
+      "device_centers": "RS5_crossA@19707,6049 RS5_preB@19434,5988 RS5_crossB@19461,6056 RS5_driveB@19446,6405 RS5_pcoreq@19730,5979 RS5_ncoreq@19730,6049"
     }
   ],
   "east/RAM5_c1_A": [
@@ -91455,7 +91455,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS6_preA@20139,5989 RS6_crossA@20272,6050 RS6_driveA@20166,6404"
+      "device_centers": "RS6_preA@20139,5989 RS6_crossA@20272,6050 RS6_driveA@20166,6404 RS6_crossB@20026,6057 RS6_pq@20326,5978 RS6_nq@20326,6048"
     }
   ],
   "east/RAM6_c0_B": [
@@ -91549,7 +91549,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS6_preB@19999,5989 RS6_crossB@20026,6057 RS6_driveB@20011,6404"
+      "device_centers": "RS6_crossA@20272,6050 RS6_preB@19999,5989 RS6_crossB@20026,6057 RS6_driveB@20011,6404 RS6_pcoreq@20295,5978 RS6_ncoreq@20295,6048"
     }
   ],
   "east/RAM6_c1_A": [
@@ -91745,7 +91745,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS7_preA@20703,5989 RS7_crossA@20836,6050 RS7_driveA@20730,6405"
+      "device_centers": "RS7_preA@20703,5989 RS7_crossA@20836,6050 RS7_driveA@20730,6405 RS7_crossB@20590,6057 RS7_pq@20890,5979 RS7_nq@20890,6049"
     }
   ],
   "east/RAM7_c0_B": [
@@ -91839,7 +91839,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred collector return at lane",
-      "device_centers": "RS7_preB@20563,5989 RS7_crossB@20590,6057 RS7_driveB@20575,6405"
+      "device_centers": "RS7_crossA@20836,6050 RS7_preB@20563,5989 RS7_crossB@20590,6057 RS7_driveB@20575,6405 RS7_pcoreq@20859,5979 RS7_ncoreq@20859,6049"
     }
   ],
   "east/RAM7_c1_A": [
@@ -91958,7 +91958,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS0_core@15963,6410"
+      "device_centers": "RS0_core@15963,6410 RS0_corep@15963,6470"
     },
     {
       "cell": "RS7",
@@ -91973,7 +91973,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS7_core@20853,6413"
+      "device_centers": "RS7_core@20853,6413 RS7_corep@20853,6473"
     }
   ],
   "east/RAM_e15": [
@@ -91990,7 +91990,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS0_readp@15863,6470 RS0_readn@15863,6411"
+      "device_centers": "RS0_read_sr@15938,6411"
     },
     {
       "cell": "RS7",
@@ -92005,7 +92005,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS7_readp@20953,6473 RS7_readn@20953,6414"
+      "device_centers": "RS7_read_sr@20878,6414"
     }
   ],
   "east/WY_N8": [
@@ -92050,11 +92050,11 @@
       "raw": "RRTL0_ret0",
       "x": "15858",
       "y": "5939",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS0_returnp@15864,5976"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS0_core@15963,6410 RS0_coreA@16105,6402 RS0_coreB@16260,6402"
     },
     {
       "cell": "RS1",
@@ -92065,11 +92065,11 @@
       "raw": "RRTL0_ret0",
       "x": "16423",
       "y": "5940",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS1_returnp@16429,5977"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS1_core@16528,6411 RS1_coreA@16670,6403 RS1_coreB@16825,6403"
     },
     {
       "cell": "RS2",
@@ -92080,11 +92080,11 @@
       "raw": "RRTL0_ret0",
       "x": "16987",
       "y": "5941",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS2_returnp@16993,5978"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS2_core@17092,6412 RS2_coreA@17234,6404 RS2_coreB@17389,6404"
     },
     {
       "cell": "RS3",
@@ -92095,11 +92095,11 @@
       "raw": "RRTL0_ret0",
       "x": "17552",
       "y": "5942",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS3_returnp@17558,5979"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS3_core@17657,6413 RS3_coreA@17799,6405 RS3_coreB@17954,6405"
     },
     {
       "cell": "RRTL0",
@@ -92127,11 +92127,11 @@
       "raw": "RRTL0_tap0",
       "x": "16083",
       "y": "6095",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS0_preA@16114,5987 RS0_evalA@16010,6048 RS0_preB@16254,5987 RS0_evalB@16256,6055 RS0_returnn@15864,6054"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS0_corep@15963,6470"
     },
     {
       "cell": "RS1",
@@ -92142,11 +92142,11 @@
       "raw": "RRTL0_tap0",
       "x": "16648",
       "y": "6096",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS1_preA@16677,5986 RS1_evalA@16573,6047 RS1_preB@16817,5986 RS1_evalB@16819,6054 RS1_returnn@16429,6055"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS1_corep@16528,6471"
     },
     {
       "cell": "RS2",
@@ -92157,11 +92157,11 @@
       "raw": "RRTL0_tap0",
       "x": "17212",
       "y": "6097",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS2_preA@17242,5987 RS2_evalA@17138,6048 RS2_preB@17382,5987 RS2_evalB@17384,6055 RS2_returnn@16993,6056"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS2_corep@17092,6472"
     },
     {
       "cell": "RS3",
@@ -92172,11 +92172,11 @@
       "raw": "RRTL0_tap0",
       "x": "17777",
       "y": "6098",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS3_preA@17807,5989 RS3_evalA@17703,6050 RS3_preB@17947,5989 RS3_evalB@17949,6057 RS3_returnn@17558,6057"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS3_corep@17657,6473"
     },
     {
       "cell": "RRTL0",
@@ -92198,62 +92198,62 @@
     {
       "cell": "RS0",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in7",
       "direction": "in",
       "net": "east/RRTL1_ret0",
       "raw": "RRTL1_ret0",
-      "x": "15896",
+      "x": "15863",
       "y": "6188",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS0_core@15963,6410"
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
+      "device_centers": "RS0_readn@15863,6411"
     },
     {
       "cell": "RS1",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in7",
       "direction": "in",
       "net": "east/RRTL1_ret0",
       "raw": "RRTL1_ret0",
-      "x": "16461",
+      "x": "16428",
       "y": "6189",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS1_core@16528,6411"
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
+      "device_centers": "RS1_readn@16428,6412"
     },
     {
       "cell": "RS2",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in7",
       "direction": "in",
       "net": "east/RRTL1_ret0",
       "raw": "RRTL1_ret0",
-      "x": "17025",
+      "x": "16992",
       "y": "6190",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS2_core@17092,6412"
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
+      "device_centers": "RS2_readn@16992,6413"
     },
     {
       "cell": "RS3",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in7",
       "direction": "in",
       "net": "east/RRTL1_ret0",
       "raw": "RRTL1_ret0",
-      "x": "17590",
+      "x": "17557",
       "y": "6191",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS3_core@17657,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
+      "device_centers": "RS3_readn@17557,6414"
     },
     {
       "cell": "RRTL1",
@@ -92275,62 +92275,62 @@
     {
       "cell": "RS0",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in8",
       "direction": "in",
       "net": "east/RRTL1_tap0",
       "raw": "RRTL1_tap0",
-      "x": "15858",
+      "x": "15863",
       "y": "6564",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS0_si@16187,6410"
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
+      "device_centers": "RS0_readp@15863,6470"
     },
     {
       "cell": "RS1",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in8",
       "direction": "in",
       "net": "east/RRTL1_tap0",
       "raw": "RRTL1_tap0",
-      "x": "16423",
+      "x": "16428",
       "y": "6565",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS1_si@16752,6411"
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
+      "device_centers": "RS1_readp@16428,6471"
     },
     {
       "cell": "RS2",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in8",
       "direction": "in",
       "net": "east/RRTL1_tap0",
       "raw": "RRTL1_tap0",
-      "x": "16987",
+      "x": "16992",
       "y": "6566",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS2_si@17316,6412"
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
+      "device_centers": "RS2_readp@16992,6472"
     },
     {
       "cell": "RS3",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in8",
       "direction": "in",
       "net": "east/RRTL1_tap0",
       "raw": "RRTL1_tap0",
-      "x": "17552",
+      "x": "17557",
       "y": "6567",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS3_si@17881,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
+      "device_centers": "RS3_readp@17557,6473"
     },
     {
       "cell": "RRTL1",
@@ -92345,69 +92345,129 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner return drain",
-      "device_centers": "RRTL1_p0_0@18117,6486 RRTL1_n0_0@18117,6396"
+      "device_centers": "RRTL1_p0_0@18117,6486 RRTL1_n0_0@18117,6396 RRTL1_p0_1@18087,6486 RRTL1_n0_1@18087,6396"
     }
   ],
   "east/RRTL1_ret1": [
     {
       "cell": "RS0",
       "kind": "sense lane",
-      "port": "in7",
+      "port": "in5",
       "direction": "in",
       "net": "east/RRTL1_ret1",
       "raw": "RRTL1_ret1",
-      "x": "16151",
+      "x": "16187",
       "y": "6364",
-      "feature": "lane strobe, phase inferred",
+      "feature": "SI write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS0_readn@15863,6411"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS0_read_sw@15913,6411"
     },
     {
       "cell": "RS1",
       "kind": "sense lane",
-      "port": "in7",
+      "port": "in5",
       "direction": "in",
       "net": "east/RRTL1_ret1",
       "raw": "RRTL1_ret1",
-      "x": "16716",
-      "y": "6365",
-      "feature": "lane strobe, phase inferred",
+      "x": "16752",
+      "y": "6364",
+      "feature": "SI write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS1_readn@16428,6412"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS1_read_sw@16478,6412"
     },
     {
       "cell": "RS2",
       "kind": "sense lane",
-      "port": "in7",
+      "port": "in5",
       "direction": "in",
       "net": "east/RRTL1_ret1",
       "raw": "RRTL1_ret1",
-      "x": "17280",
-      "y": "6366",
-      "feature": "lane strobe, phase inferred",
+      "x": "17316",
+      "y": "6364",
+      "feature": "SI write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS2_readn@16992,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS2_read_sw@17042,6413"
     },
     {
       "cell": "RS3",
       "kind": "sense lane",
-      "port": "in7",
+      "port": "in5",
       "direction": "in",
       "net": "east/RRTL1_ret1",
       "raw": "RRTL1_ret1",
-      "x": "17845",
-      "y": "6367",
-      "feature": "lane strobe, phase inferred",
+      "x": "17881",
+      "y": "6364",
+      "feature": "SI write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS3_readn@17557,6414"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS3_read_sw@17607,6414"
+    },
+    {
+      "cell": "RS4",
+      "kind": "sense lane",
+      "port": "in5",
+      "direction": "in",
+      "net": "east/RRTL1_ret1",
+      "raw": "RRTL1_ret1",
+      "x": "18939",
+      "y": "6367",
+      "feature": "SI write complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS4_read_sw@19213,6414"
+    },
+    {
+      "cell": "RS5",
+      "kind": "sense lane",
+      "port": "in5",
+      "direction": "in",
+      "net": "east/RRTL1_ret1",
+      "raw": "RRTL1_ret1",
+      "x": "19500",
+      "y": "6367",
+      "feature": "SI write complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS5_read_sw@19774,6414"
+    },
+    {
+      "cell": "RS6",
+      "kind": "sense lane",
+      "port": "in5",
+      "direction": "in",
+      "net": "east/RRTL1_ret1",
+      "raw": "RRTL1_ret1",
+      "x": "20065",
+      "y": "6367",
+      "feature": "SI write complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS6_read_sw@20339,6413"
+    },
+    {
+      "cell": "RS7",
+      "kind": "sense lane",
+      "port": "in5",
+      "direction": "in",
+      "net": "east/RRTL1_ret1",
+      "raw": "RRTL1_ret1",
+      "x": "20629",
+      "y": "6367",
+      "feature": "SI write complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write complement / gate assignment provisional/inferred",
+      "device_centers": "RS7_read_sw@20903,6414"
     },
     {
       "cell": "RRTL1",
@@ -92429,62 +92489,122 @@
     {
       "cell": "RS0",
       "kind": "sense lane",
-      "port": "in8",
+      "port": "in6",
       "direction": "in",
       "net": "east/RRTL1_tap1",
       "raw": "RRTL1_tap1",
-      "x": "16151",
-      "y": "6294",
-      "feature": "lane strobe, phase inferred",
+      "x": "16241",
+      "y": "6518",
+      "feature": "SI write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS0_readp@15863,6470"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS0_si@16187,6410 RS0_siA@16067,6402 RS0_siB@16222,6402"
     },
     {
       "cell": "RS1",
       "kind": "sense lane",
-      "port": "in8",
+      "port": "in6",
       "direction": "in",
       "net": "east/RRTL1_tap1",
       "raw": "RRTL1_tap1",
-      "x": "16716",
-      "y": "6295",
-      "feature": "lane strobe, phase inferred",
+      "x": "16806",
+      "y": "6518",
+      "feature": "SI write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS1_readp@16428,6471"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS1_si@16752,6411 RS1_siA@16632,6403 RS1_siB@16787,6403"
     },
     {
       "cell": "RS2",
       "kind": "sense lane",
-      "port": "in8",
+      "port": "in6",
       "direction": "in",
       "net": "east/RRTL1_tap1",
       "raw": "RRTL1_tap1",
-      "x": "17280",
-      "y": "6296",
-      "feature": "lane strobe, phase inferred",
+      "x": "17370",
+      "y": "6518",
+      "feature": "SI write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS2_readp@16992,6472"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS2_si@17316,6412 RS2_siA@17196,6404 RS2_siB@17351,6404"
     },
     {
       "cell": "RS3",
       "kind": "sense lane",
-      "port": "in8",
+      "port": "in6",
       "direction": "in",
       "net": "east/RRTL1_tap1",
       "raw": "RRTL1_tap1",
-      "x": "17845",
-      "y": "6297",
-      "feature": "lane strobe, phase inferred",
+      "x": "17935",
+      "y": "6518",
+      "feature": "SI write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS3_readp@17557,6473"
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS3_si@17881,6413 RS3_siA@17761,6405 RS3_siB@17916,6405"
+    },
+    {
+      "cell": "RS4",
+      "kind": "sense lane",
+      "port": "in6",
+      "direction": "in",
+      "net": "east/RRTL1_tap1",
+      "raw": "RRTL1_tap1",
+      "x": "18885",
+      "y": "6521",
+      "feature": "SI write",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS4_si@18939,6413 RS4_siA@19059,6405 RS4_siB@18904,6405"
+    },
+    {
+      "cell": "RS5",
+      "kind": "sense lane",
+      "port": "in6",
+      "direction": "in",
+      "net": "east/RRTL1_tap1",
+      "raw": "RRTL1_tap1",
+      "x": "19446",
+      "y": "6521",
+      "feature": "SI write",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS5_si@19500,6413 RS5_siA@19620,6405 RS5_siB@19465,6405"
+    },
+    {
+      "cell": "RS6",
+      "kind": "sense lane",
+      "port": "in6",
+      "direction": "in",
+      "net": "east/RRTL1_tap1",
+      "raw": "RRTL1_tap1",
+      "x": "20011",
+      "y": "6521",
+      "feature": "SI write",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS6_si@20065,6412 RS6_siA@20185,6404 RS6_siB@20030,6404"
+    },
+    {
+      "cell": "RS7",
+      "kind": "sense lane",
+      "port": "in6",
+      "direction": "in",
+      "net": "east/RRTL1_tap1",
+      "raw": "RRTL1_tap1",
+      "x": "20575",
+      "y": "6521",
+      "feature": "SI write",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI write / gate assignment provisional/inferred",
+      "device_centers": "RS7_si@20629,6413 RS7_siA@20749,6405 RS7_siB@20594,6405"
     },
     {
       "cell": "RRTL1",
@@ -92499,7 +92619,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner return drain",
-      "device_centers": "RRTL1_p1_0@18233,6486 RRTL1_n1_0@18233,6396"
+      "device_centers": "RRTL1_p1_0@18233,6486 RRTL1_n1_0@18233,6396 RRTL1_p1_1@18203,6486 RRTL1_n1_1@18203,6396"
     }
   ],
   "east/RAM_e12": [
@@ -92516,7 +92636,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS1_core@16528,6411"
+      "device_centers": "RS1_core@16528,6411 RS1_corep@16528,6471"
     },
     {
       "cell": "RS6",
@@ -92531,7 +92651,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS6_core@20289,6412"
+      "device_centers": "RS6_core@20289,6412 RS6_corep@20289,6472"
     }
   ],
   "east/RAM_e13": [
@@ -92548,7 +92668,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS1_readp@16428,6471 RS1_readn@16428,6412"
+      "device_centers": "RS1_read_sr@16503,6412"
     },
     {
       "cell": "RS6",
@@ -92563,7 +92683,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS6_readp@20389,6472 RS6_readn@20389,6413"
+      "device_centers": "RS6_read_sr@20314,6413"
     }
   ],
   "east/RAM_w2": [
@@ -92612,7 +92732,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS2_core@17092,6412"
+      "device_centers": "RS2_core@17092,6412 RS2_corep@17092,6472"
     },
     {
       "cell": "RS5",
@@ -92627,7 +92747,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS5_core@19724,6413"
+      "device_centers": "RS5_core@19724,6413 RS5_corep@19724,6473"
     }
   ],
   "east/RAM_e11": [
@@ -92644,7 +92764,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS2_readp@16992,6472 RS2_readn@16992,6413"
+      "device_centers": "RS2_read_sr@17067,6413"
     },
     {
       "cell": "RS5",
@@ -92659,7 +92779,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS5_readp@19824,6473 RS5_readn@19824,6414"
+      "device_centers": "RS5_read_sr@19749,6414"
     }
   ],
   "east/RAM_w4": [
@@ -92708,7 +92828,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS3_core@17657,6413"
+      "device_centers": "RS3_core@17657,6413 RS3_corep@17657,6473"
     },
     {
       "cell": "RS4",
@@ -92723,7 +92843,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred inner data stripe / SM5 direction inferred",
-      "device_centers": "RS4_core@19163,6413"
+      "device_centers": "RS4_core@19163,6413 RS4_corep@19163,6473"
     }
   ],
   "east/RAM_e9": [
@@ -92740,7 +92860,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS3_readp@17557,6473 RS3_readn@17557,6414"
+      "device_centers": "RS3_read_sr@17632,6414"
     },
     {
       "cell": "RS4",
@@ -92755,7 +92875,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred outer shared arm / read phase inferred",
-      "device_centers": "RS4_readp@19263,6473 RS4_readn@19263,6414"
+      "device_centers": "RS4_read_sr@19188,6414"
     }
   ],
   "east/RAM_w6": [
@@ -92832,11 +92952,11 @@
       "raw": "RRTR0_ret0",
       "x": "19268",
       "y": "5942",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS4_returnp@19262,5979"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS4_core@19163,6413 RS4_coreA@19021,6405 RS4_coreB@18866,6405"
     },
     {
       "cell": "RS5",
@@ -92847,11 +92967,11 @@
       "raw": "RRTR0_ret0",
       "x": "19829",
       "y": "5942",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS5_returnp@19823,5979"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS5_core@19724,6413 RS5_coreA@19582,6405 RS5_coreB@19427,6405"
     },
     {
       "cell": "RS6",
@@ -92862,11 +92982,11 @@
       "raw": "RRTR0_ret0",
       "x": "20394",
       "y": "5941",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS6_returnp@20388,5978"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS6_core@20289,6412 RS6_coreA@20147,6404 RS6_coreB@19992,6404"
     },
     {
       "cell": "RS7",
@@ -92877,11 +92997,11 @@
       "raw": "RRTR0_ret0",
       "x": "20958",
       "y": "5942",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS7_returnp@20952,5979"
+      "source": "inputs/scans",
+      "status": "RS fork / core write / gate assignment provisional/inferred",
+      "device_centers": "RS7_core@20853,6413 RS7_coreA@20711,6405 RS7_coreB@20556,6405"
     },
     {
       "cell": "RRTR0",
@@ -92909,11 +93029,11 @@
       "raw": "RRTR0_tap0",
       "x": "19043",
       "y": "6098",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS4_preA@19013,5989 RS4_evalA@19117,6050 RS4_preB@18873,5989 RS4_evalB@18871,6057 RS4_returnn@19262,6057"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS4_corep@19163,6473"
     },
     {
       "cell": "RS5",
@@ -92924,11 +93044,11 @@
       "raw": "RRTR0_tap0",
       "x": "19604",
       "y": "6098",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS5_preA@19574,5988 RS5_evalA@19678,6049 RS5_preB@19434,5988 RS5_evalB@19432,6056 RS5_returnn@19823,6057"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS5_corep@19724,6473"
     },
     {
       "cell": "RS6",
@@ -92939,11 +93059,11 @@
       "raw": "RRTR0_tap0",
       "x": "20169",
       "y": "6097",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS6_preA@20139,5989 RS6_evalA@20243,6050 RS6_preB@19999,5989 RS6_evalB@19997,6057 RS6_returnn@20388,6056"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS6_corep@20289,6472"
     },
     {
       "cell": "RS7",
@@ -92954,11 +93074,11 @@
       "raw": "RRTR0_tap0",
       "x": "20733",
       "y": "6098",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core write complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS7_preA@20703,5989 RS7_evalA@20807,6050 RS7_preB@20563,5989 RS7_evalB@20561,6057 RS7_returnn@20952,6057"
+      "source": "inputs/scans",
+      "status": "RS fork / core write complement / gate assignment provisional/inferred",
+      "device_centers": "RS7_corep@20853,6473"
     },
     {
       "cell": "RRTR0",
@@ -92978,64 +93098,124 @@
   ],
   "east/RRTR1_ret0": [
     {
-      "cell": "RS4",
+      "cell": "RS0",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in10",
       "direction": "in",
       "net": "east/RRTR1_ret0",
       "raw": "RRTR1_ret0",
-      "x": "19230",
-      "y": "6191",
-      "feature": "lane strobe, phase inferred",
+      "x": "15864",
+      "y": "6270",
+      "feature": "SI read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS4_core@19163,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS0_returnp@15864,5976 RS0_read_sr@15938,6411"
+    },
+    {
+      "cell": "RS1",
+      "kind": "sense lane",
+      "port": "in10",
+      "direction": "in",
+      "net": "east/RRTR1_ret0",
+      "raw": "RRTR1_ret0",
+      "x": "16429",
+      "y": "6270",
+      "feature": "SI read complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS1_returnp@16429,5977 RS1_read_sr@16503,6412"
+    },
+    {
+      "cell": "RS2",
+      "kind": "sense lane",
+      "port": "in10",
+      "direction": "in",
+      "net": "east/RRTR1_ret0",
+      "raw": "RRTR1_ret0",
+      "x": "16993",
+      "y": "6270",
+      "feature": "SI read complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS2_returnp@16993,5978 RS2_read_sr@17067,6413"
+    },
+    {
+      "cell": "RS3",
+      "kind": "sense lane",
+      "port": "in10",
+      "direction": "in",
+      "net": "east/RRTR1_ret0",
+      "raw": "RRTR1_ret0",
+      "x": "17558",
+      "y": "6270",
+      "feature": "SI read complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS3_returnp@17558,5979 RS3_read_sr@17632,6414"
+    },
+    {
+      "cell": "RS4",
+      "kind": "sense lane",
+      "port": "in10",
+      "direction": "in",
+      "net": "east/RRTR1_ret0",
+      "raw": "RRTR1_ret0",
+      "x": "19262",
+      "y": "6273",
+      "feature": "SI read complement",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS4_returnp@19262,5979 RS4_read_sr@19188,6414"
     },
     {
       "cell": "RS5",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in10",
       "direction": "in",
       "net": "east/RRTR1_ret0",
       "raw": "RRTR1_ret0",
-      "x": "19791",
-      "y": "6191",
-      "feature": "lane strobe, phase inferred",
+      "x": "19823",
+      "y": "6273",
+      "feature": "SI read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS5_core@19724,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS5_returnp@19823,5979 RS5_read_sr@19749,6414"
     },
     {
       "cell": "RS6",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in10",
       "direction": "in",
       "net": "east/RRTR1_ret0",
       "raw": "RRTR1_ret0",
-      "x": "20356",
-      "y": "6190",
-      "feature": "lane strobe, phase inferred",
+      "x": "20388",
+      "y": "6273",
+      "feature": "SI read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS6_core@20289,6412"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS6_returnp@20388,5978 RS6_read_sr@20314,6413"
     },
     {
       "cell": "RS7",
       "kind": "sense lane",
-      "port": "in5",
+      "port": "in10",
       "direction": "in",
       "net": "east/RRTR1_ret0",
       "raw": "RRTR1_ret0",
-      "x": "20920",
-      "y": "6191",
-      "feature": "lane strobe, phase inferred",
+      "x": "20952",
+      "y": "6273",
+      "feature": "SI read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS7_core@20853,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read complement / gate assignment provisional/inferred",
+      "device_centers": "RS7_returnp@20952,5979 RS7_read_sr@20878,6414"
     },
     {
       "cell": "RRTR1",
@@ -93055,64 +93235,124 @@
   ],
   "east/RRTR1_tap0": [
     {
-      "cell": "RS4",
+      "cell": "RS0",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in11",
       "direction": "in",
       "net": "east/RRTR1_tap0",
       "raw": "RRTR1_tap0",
-      "x": "19268",
-      "y": "6567",
-      "feature": "lane strobe, phase inferred",
+      "x": "15864",
+      "y": "6340",
+      "feature": "SI read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS4_si@18939,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS0_returnn@15864,6054"
+    },
+    {
+      "cell": "RS1",
+      "kind": "sense lane",
+      "port": "in11",
+      "direction": "in",
+      "net": "east/RRTR1_tap0",
+      "raw": "RRTR1_tap0",
+      "x": "16429",
+      "y": "6340",
+      "feature": "SI read",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS1_returnn@16429,6055"
+    },
+    {
+      "cell": "RS2",
+      "kind": "sense lane",
+      "port": "in11",
+      "direction": "in",
+      "net": "east/RRTR1_tap0",
+      "raw": "RRTR1_tap0",
+      "x": "16993",
+      "y": "6340",
+      "feature": "SI read",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS2_returnn@16993,6056"
+    },
+    {
+      "cell": "RS3",
+      "kind": "sense lane",
+      "port": "in11",
+      "direction": "in",
+      "net": "east/RRTR1_tap0",
+      "raw": "RRTR1_tap0",
+      "x": "17558",
+      "y": "6340",
+      "feature": "SI read",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS3_returnn@17558,6057"
+    },
+    {
+      "cell": "RS4",
+      "kind": "sense lane",
+      "port": "in11",
+      "direction": "in",
+      "net": "east/RRTR1_tap0",
+      "raw": "RRTR1_tap0",
+      "x": "19262",
+      "y": "6343",
+      "feature": "SI read",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS4_returnn@19262,6057"
     },
     {
       "cell": "RS5",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in11",
       "direction": "in",
       "net": "east/RRTR1_tap0",
       "raw": "RRTR1_tap0",
-      "x": "19829",
-      "y": "6567",
-      "feature": "lane strobe, phase inferred",
+      "x": "19823",
+      "y": "6343",
+      "feature": "SI read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS5_si@19500,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS5_returnn@19823,6057"
     },
     {
       "cell": "RS6",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in11",
       "direction": "in",
       "net": "east/RRTR1_tap0",
       "raw": "RRTR1_tap0",
-      "x": "20394",
-      "y": "6566",
-      "feature": "lane strobe, phase inferred",
+      "x": "20388",
+      "y": "6343",
+      "feature": "SI read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS6_si@20065,6412"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS6_returnn@20388,6056"
     },
     {
       "cell": "RS7",
       "kind": "sense lane",
-      "port": "in6",
+      "port": "in11",
       "direction": "in",
       "net": "east/RRTR1_tap0",
       "raw": "RRTR1_tap0",
-      "x": "20958",
-      "y": "6567",
-      "feature": "lane strobe, phase inferred",
+      "x": "20952",
+      "y": "6343",
+      "feature": "SI read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS7_si@20629,6413"
+      "source": "inputs/scans",
+      "status": "RS fork / SI read / gate assignment provisional/inferred",
+      "device_centers": "RS7_returnn@20952,6057"
     },
     {
       "cell": "RRTR1",
@@ -93140,10 +93380,10 @@
       "raw": "RRTL0_ret1",
       "x": "19244",
       "y": "5872",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
       "device_centers": "RS4_readn@19263,6414"
     },
     {
@@ -93155,10 +93395,10 @@
       "raw": "RRTL0_ret1",
       "x": "19805",
       "y": "5872",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
       "device_centers": "RS5_readn@19824,6414"
     },
     {
@@ -93170,10 +93410,10 @@
       "raw": "RRTL0_ret1",
       "x": "20370",
       "y": "5871",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
       "device_centers": "RS6_readn@20389,6413"
     },
     {
@@ -93185,10 +93425,10 @@
       "raw": "RRTL0_ret1",
       "x": "20934",
       "y": "5872",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read / gate assignment provisional/inferred",
       "device_centers": "RS7_readn@20953,6414"
     },
     {
@@ -93217,10 +93457,10 @@
       "raw": "RRTL0_tap1",
       "x": "19007",
       "y": "6192",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
       "device_centers": "RS4_readp@19263,6473"
     },
     {
@@ -93232,10 +93472,10 @@
       "raw": "RRTL0_tap1",
       "x": "19568",
       "y": "6192",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
       "device_centers": "RS5_readp@19824,6473"
     },
     {
@@ -93247,10 +93487,10 @@
       "raw": "RRTL0_tap1",
       "x": "20133",
       "y": "6191",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
       "device_centers": "RS6_readp@20389,6472"
     },
     {
@@ -93262,10 +93502,10 @@
       "raw": "RRTL0_tap1",
       "x": "20697",
       "y": "6192",
-      "feature": "lane strobe, phase inferred",
+      "feature": "core read complement",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
+      "source": "inputs/scans",
+      "status": "RS fork / core read complement / gate assignment provisional/inferred",
       "device_centers": "RS7_readp@20953,6473"
     },
     {
@@ -101807,7 +102047,7 @@
       "edge_y": "",
       "source": "reconstruction/evidence/cic-outputs.csv",
       "status": "traced via cic-outputs.csv",
-      "device_centers": "S4E5374_second_p1@21631,5725 S4E5374_second_n1@21730,5725"
+      "device_centers": "S4E5374_second_p1@21631,5725 S4E5374_second_p2@21631,5694 S4E5374_second_n1@21730,5725 S4E5374_second_n2@21730,5694 S4E5374_second_clear_n@21730,5714"
     }
   ],
   "east/S4F6017_out": [

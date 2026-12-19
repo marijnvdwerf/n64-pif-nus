@@ -25,7 +25,7 @@ layers = (
 def category(n):
     if n.startswith(("INV_", "NAND", "NOR")):
         return 0
-    if n.startswith(("AOI", "OAI", "XOR", "XNOR")):
+    if n.startswith(("AOI", "AO2", "OAI", "XOR", "XNOR")):
         return 1
     if n == "CORE_FOLDED":
         return 2
@@ -54,6 +54,10 @@ def function(n, ref):
             + op.join("IN" + str(i + 1) for i in range(int(n.split("_")[0][-1])))
             + ")"
         )
+    if n == "AO22":
+        return "Y = (IN1 ∧ IN2) ∨ (IN3 ∧ IN4)"
+    if n == "AOI411":
+        return "Proposed Y = ¬(IN1 ∨ IN6 ∨ (IN2 ∧ IN3 ∧ IN4 ∧ IN5))"
     if n.startswith("AOI"):
         groups = {"AOI21": "12", "AOI31": "13"}.get(n, n.split("_")[0][3:])
         j, terms = 1, []
@@ -115,7 +119,7 @@ def function(n, ref):
             "CORE_DOUBLE_LONG": "Extended double comb at the SM5 perimeter.",
             "CORE_EF": "XNOR2 with split middle and separate restoring inverter.",
             "CORE_FB5077": "XNOR2 with local restoring inverter. Y = IN1 ⊕ IN2.",
-            "CORE_E5374": "Cascaded storage on complementary phases. Internal keeper order inferred.",
+            "CORE_E5374": "Cascaded folded storage on opposed phases. Common active-high clear inferred on IN4.",
             "CORE_END": "Single ring beside a clipped strap at the core perimeter.",
         }.get(n, ref["source_ref"].capitalize() + ".")
     return {
@@ -142,7 +146,7 @@ def function(n, ref):
         "PAD_RESET": "Button receiver. Two opposed sense stages, polarity inferred.",
         "RAM_EDGE": "Proposed NOR pair with the inset drain feeding the neighboring NOR input.",
         "RAM_RETURN": "Cascaded return inverters. The intermediate drain feeds the neighboring gate. Strobe phase inferred.",
-        "RAM_SENSE": "RAM lane with paired collector returns and a candidate sense/write stage.",
+        "RAM_SENSE": "IN9 enables access. IN3/4 and IN5/6 select core and SI writes. IN7/8 and IN10/11 select core and SI reads. Switch order inferred.",
         "RIB5CORE": "Passive tap at the fifth B line. Driver direction unresolved.",
         "ROM_BYTE": "RAM and restored ROM arms share an output inverter. S7 precharge and select polarity inferred.",
         "ROM_ROW": "Paired inverters drive opposite row rails. BRD0 has a short north lead. Rail polarity inferred.",

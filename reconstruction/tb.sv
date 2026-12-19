@@ -5403,3 +5403,100 @@ initial begin
  $finish;
 end
 endmodule
+
+module tbRamIO;
+ reg grant, s4, any_cmd, h9_idle, sn1, addr, core_phase;
+ reg [7:0] mlv, cell_a, cell_b;
+ reg [3:0] core_d;
+ wire [7:0] a,b,companion,si_q;
+ wire [3:0] core_q, lines;
+ wire hx_a,hx_b,arm,as_n,az_n,grant_n,hz,t,v,common,hd_t,hd_v;
+ wire write_t,write_v,access_t,access_v,rom_l,rom_r;
+ assign a=cell_a;
+ assign b=cell_b;
+ ml_hphase phase_gen(1'b0,1'b0,1'b0,s4,~s4,any_cmd,,hx_a,hx_b);
+ ml_hdecode decode(hx_a,hx_b,1'b1,1'b0,lines);
+ ml_har either_cmd(lines[1],lines[3],,arm);
+ ml_hs si_controls(lines[3],lines[1],grant,as_n,az_n,grant_n);
+ ml_hz access_phase(grant,h9_idle,grant_n,core_phase,,hz);
+ ram_core_controls core_controls(sn1,addr,grant_n,common,t,v,write_t,write_v);
+ ml_hd core_read(common,t,v,hd_t,hd_v);
+ ml_tv access_pair(arm,grant,hz,core_phase,grant_n,t,v,access_t,access_v);
+ ml_bank_control bank(1'b1,lines[3],rom_l,rom_r);
+ ram_io dut(.*);
+
+ // A disabled bank precharges both collectors. Only a selected read
+ // has an external differential source. Writes must drive unloaded wires.
+ task automatic idle;
+  begin
+   any_cmd=0; core_phase=0; cell_a='z; cell_b='z; #2;
+   if ({a,b,companion,core_q}!=={16'hffff,12'hzzz})
+    $fatal(1,"RAM idle A=%h B=%h companion=%h core=%h",a,b,companion,core_q);
+  end
+ endtask
+ integer i,side;
+ reg [7:0] physical,mask;
+ initial begin
+  grant=1; s4=0; sn1=0; h9_idle=1; addr=0; mlv=0; core_d=0;
+  for (i=0;i<256;i=i+1) begin
+   idle();
+   // RS4..7 run in reverse SI bit order. Oppose the inactive data.
+   mlv=i; physical={mlv[4],mlv[5],mlv[6],mlv[7],mlv[3:0]};
+   core_d=~i; sn1=i[0]; addr=i[1]; s4=0; any_cmd=1; #2;
+   if ({lines[1],lines[3],a,b,companion,core_q}!=={2'b10,physical,~physical,12'hzzz})
+    $fatal(1,"SI write %h A=%h B=%h companion=%h core=%h",mlv,a,b,companion,core_q);
+   idle();
+   mlv=~i; s4=1; any_cmd=1; cell_a=physical; cell_b=~physical; #2;
+   if ({lines[1],lines[3],a,b,companion,si_q,core_q}!=={2'b01,physical,~physical,~i[7:0],i[7:0],4'hz})
+    $fatal(1,"SI read %h A=%h B=%h companion=%h SI=%h core=%h",i,a,b,companion,si_q,core_q);
+  end
+  idle();
+  grant=0;
+  for (side=0;side<2;side=side+1)
+   for (i=0;i<16;i=i+1) begin
+    addr=side; mask=addr ? 8'h0f : 8'hf0;
+    core_d=i; physical={core_d,core_d[0],core_d[1],core_d[2],core_d[3]};
+    mlv=~{physical[4],physical[5],physical[6],physical[7],physical[3:0]};
+    sn1=0; core_phase=1; #2;
+    if ({a,b,companion,core_q}!=={physical|~mask,~physical|~mask,12'hzzz})
+     $fatal(1,"core write %b %h A=%h B=%h core=%h",addr,i,a,b,core_q);
+    idle();
+    core_d=~i; sn1=1; core_phase=1;
+    cell_a=addr ? {4'hz,physical[3:0]} : {physical[7:4],4'hz};
+    cell_b=addr ? {4'hz,~physical[3:0]} : {~physical[7:4],4'hz}; #2;
+    if ({a,b,companion,core_q}!=={physical|~mask,~physical|~mask,8'hzz,i[3:0]})
+     $fatal(1,"core read %b %h A=%h B=%h core=%h",addr,i,a,b,core_q);
+    idle();
+   end
+  $display("PASS RAM IO, 256 SI byte writes and reads through BPL, 16 SM5 writes and reads per nibble");
+  $finish;
+ end
+endmodule
+
+module tbComparatorStorage;
+ reg data,clk,clear;
+ wire q;
+ comparator_storage dut(.*);
+ integer i;
+ initial begin
+  clear=1; clk=0; data=1; #2;
+  if (q!==0) $fatal(1,"S4E5374 clear at low clock");
+  clear=0;
+  for (i=0;i<4;i=i+1) begin
+   data=~i[0]; clk=0; #2;
+   if (dut.w_S4E5374_first!==data || q!==i[0]) $fatal(1,"S4E5374 master or slave hold %d",i);
+   clk=1; #2;
+   if (q!==data) $fatal(1,"S4E5374 transfer %d",i);
+   data=~data; #2;
+   if (q!==~data) $fatal(1,"S4E5374 data leaked through %d",i);
+  end
+  data=1; clk=0; #2; clk=1; #2;
+  if (q!==1) $fatal(1,"S4E5374 pre-clear");
+  clear=1; #2;
+  if ({dut.w_S4E5374_first,q}!==2'b00) $fatal(1,"S4E5374 asynchronous clear");
+  clear=0; #2;
+  if (q!==0) $fatal(1,"S4E5374 clear release");
+  $display("PASS S4E5374 comparator cascade, transfer, hold and inferred asynchronous clear");
+  $finish;
+ end
+endmodule

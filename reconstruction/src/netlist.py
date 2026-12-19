@@ -11,7 +11,7 @@ for _r in _ports_rows:
         regs.setdefault(_r['cell'], {})[_r['port']] = _r['raw']
 east_registers = set(_mem['cell_roles']['east_register_ids'])
 def name(s):return 'w_'+s.replace('?','open_')
-def render(module,col,ports,inputs,outputs,include_regs=False,blocks=False,closed=False):
+def render(module,col,ports,inputs,outputs,include_regs=False,blocks=False,closed=False,inouts=None):
  lines=['module '+module+'('+ports+');','supply1 w_vdd; supply0 w_vss;']
  allnodes=set()
  body=[]
@@ -28,8 +28,19 @@ def render(module,col,ports,inputs,outputs,include_regs=False,blocks=False,close
    if r['device'].startswith(c+'_drive_'):g=c+'_drive'
    if r['device'].startswith(c+'_lower_inv_'):g=c+'_lower_in'
   allnodes.update((a,b,g))
-  op='tranif'+str(int(r['channel']=='n'))
+  op='tranif'+str(int(r['channel'] in ('n','pass')))
   if (c in regs or c=='01C3' or blocks or c.startswith(('PR','PWR')) or (c.startswith(('PJ','PK','PWQ','MC','MH','ML')) and c in east_registers)) and not any(k in r['device'] for k in ('_hold_', '_load_')):op=r['channel']+'mos'
+  # Two stacked sense devices must yield to the write drivers or
+  # external differential source as the precharged pair separates.
+  if c.startswith('RS') and '_cross' in r['device']:
+   op='rnmos'
+  if c=='S4E5374':
+   # Orient both clocked inverters toward their storage nodes.
+   op=r['channel']+'mos'
+   if r['device'].endswith(('p2','n2','p3','n3')):a,b=b,a
+   # Inertial delay across the phase change prevents a delta-cycle
+   # high-Z gap from destroying storage. This is not measured timing.
+   if r['device'].endswith(('p1','n1','clear_n')):op+=' #1'
   control=name(g)
   if blocks and not closed and '_buf_' in r['device']:
    other=c+('_s' if '_buf_hi_' in r['device'] else '_sn')
@@ -44,6 +55,9 @@ def render(module,col,ports,inputs,outputs,include_regs=False,blocks=False,close
  for k,v in outputs.items():
   assert k in allnodes,k
   lines.append('assign '+v+' = '+name(k)+';')
+ for k,v in (inouts or {}).items():
+  assert k in allnodes,k
+  lines.append('tran ('+name(k)+','+v+');')
  return '\n'.join(lines+body+['endmodule\n'])
 inp='s4 s5 s6 s7 u963 u985 u1007 u1033 u1056 u1077 u1100 u1126 u1147 u1172'.split()
 out='g69 g08 g36 g11'.split()
@@ -785,8 +799,10 @@ sv+='module ml_ram_arms(input wire [7:0] q, output wire [7:0] arms);\n'
 latch_bits={pin[f'MLV{i}L','hi']:8-i for i in range(1,9)}
 for r in _mem['ram_groups']:
  lane='RS'+r['group']
- for field,port in (('writeEnable','in9'),('readEnable','in7'),('readEnableN','in8')):
-  assert r[field]==pin[lane,port], (lane,field)
+ controls=('writeEnable','writeEnableN','siWriteEnableN','siWriteEnable',
+           'readEnable','readEnableN','access','siReadEnableN','siReadEnable')
+ for i,field in enumerate(controls,3):
+  assert r[field]==pin[lane,f'in{i}'], (lane,field)
  bit=latch_bits[pin[r['latch'],'hi']]
  sv+=f" assign arms[{r['group']}] = q[{bit}];\n"
 sv+='endmodule\n'
@@ -1015,6 +1031,29 @@ ml_ids-=ml_hphase
 sv+=render('ml_hphase',ml_hphase,'input wire m0,m1,qual,s4,ns4,either,output wire feed,a,b',
  dict(MLJ_m0='m0',MLJ_m1='m1',MLH8_qual='qual',MLB_t='s4',MLJ_l1='ns4',MLH9_any='either'),
  dict(MLH8_in='feed',MLHX_a='a',MLHX_b='b'))
+# Keep the complementary phase generators and all four return buffers
+# inside the test boundary. RS4..7 are reflected relative to SI byte order.
+sv+=render('ram_core_controls',{'S4S19133','S4S19177','S4S19595','S4S19639',
+ 'S4SB20090','S4SB20369','S4S20005','S4S20284'},
+ 'input wire sn1,addr,grant_n,output wire common,t,v,write_t,write_v',
+ dict(SN1_in0='sn1',S4S19595_in1='addr',MLHZ_w='grant_n'),
+ dict(MLHD_common='common',MLHT_data='t',MLHV_data='v',S4S20005_out='write_t',S4S20284_out='write_v'))
+ram_cells={'RRTL0','RRTL1','RRTR0','RRTR1'}|{f'{prefix}{i}' for prefix in ('RS','BPL') for i in range(8)}
+sv+=render('ram_io',ram_cells,
+ 'input wire write_t,write_v,hd_t,hd_v,as_n,az_n,access_t,access_v,rom_l,rom_r,'
+ 'input wire [7:0] mlv,input wire [3:0] core_d,inout wire [7:0] a,b,'
+ 'output wire [7:0] companion,si_q,output wire [3:0] core_q',
+ dict(S4S20005_out='write_t',S4S20284_out='write_v',MLHD_t='hd_t',MLHD_v='hd_v',
+      MLHS_as_n='as_n',MLHS_az_n='az_n',MLHT_out='access_t',MLHV_out='access_v',
+      WY_ROM_L='rom_l',WY_ROM_R='rom_r',WY_N7="1'b1") |
+ {f'MLV{8-i}_hi':f'mlv[{i}]' for i in range(8)} |
+ {f'RAM_e{8+2*i}':f'core_d[{i}]' for i in range(4)},
+ {pin[f'BPL{i}',k]:f'{v}[{i}]' for i in range(8) for k,v in [('d','companion'),('out','si_q')]} |
+ {f'RAM_e{9+2*i}':f'core_q[{i}]' for i in range(4)},
+ inouts={f'RAM{i}_{side}':f'{side.lower()}[{i}]' for i in range(8) for side in 'AB'})
+sv+=render('comparator_storage',{'S4E5283','S4E5330','S4E5374'},
+ 'input wire data,clk,clear,output wire q',
+ dict(S4F5532_out='data',S4E5283_in1='clk',S4E5374_control='clear'),dict(S4E5374_out='q'))
 ml_south={'MLH8R','MLH9R','MLH8I','MLH9N','MLH9Y'}
 ml_ids-=ml_south
 sv+=render('ml_south',ml_south,'input wire clk,ctl,q3,feed,output wire [1:0] q,qn,output wire d8,n,either',

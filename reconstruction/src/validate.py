@@ -49,6 +49,35 @@ def check_logic(cell, kind, switches, pins):
         )
 
 
+def check_input_paths(cell, rows, pins):
+    """Walk backwards from observable terminals, stopping at ideal supplies.
+
+    A channel passes data either way. Its gate can affect either terminal,
+    but a terminal cannot drive the gate. This is structural reachability,
+    independent of the phases required to sensitize a particular path.
+    """
+    sources = defaultdict(set)
+    for d in rows:
+        a, b = d['a'], d['b']
+        sources[a].add(b)
+        sources[b].add(a)
+        if d['channel'] in ('p', 'n', 'pass'):
+            sources[a].add(d['gate'])
+            sources[b].add(d['gate'])
+    live = set()
+    todo = [p['raw'] for p in pins.values() if p['direction'] in ('out', 'inout')]
+    while todo:
+        node = todo.pop()
+        if node in live:
+            continue
+        live.add(node)
+        if node not in ('vdd', 'vss'):
+            todo.extend(sources[node])
+    for name, p in pins.items():
+        if p['direction'] == 'in':
+            assert p['raw'] in live, f"Dead input {cell}.{name}: {p['raw']}"
+
+
 def check_devices(instances, catalog, devices, ports):
     by_cell = defaultdict(list)
     pins = defaultdict(dict)
@@ -90,6 +119,7 @@ def check_devices(instances, catalog, devices, ports):
             assert p['raw'] in terminals or p['raw'] in gates, (
                 f"Phantom port {cell}.{name}: {p['raw']}"
             )
+        check_input_paths(cell, rows, pins[cell])
     return checked
 
 
@@ -206,7 +236,7 @@ def main():
         f'VALIDATE PASS · {len(instances)} cells ({len(catalog)} types) · '
         f'{len(devices)} devices · {len(ports)} ports ({len(driven)} driven, '
         f'{len(external)} external, {len(stubs)} stub, 0 blocked, 0 untraced) · '
-        f'{len(routes)} routes (0 dashed) · 0 floating gates, 0 phantom ports, '
+        f'{len(routes)} routes (0 dashed) · 0 floating gates, 0 phantom ports, 0 dead inputs, '
         f'{checked} catalog truth tables (0 mismatches)'
     )
 

@@ -260,7 +260,7 @@ def generate_cells(manifest: dict, force: bool, gray_scans_cache: list | None) -
         print("[cells] Cell plates, SVGs, and metadata up-to-date, skipping.")
         return gray_scans_cache
 
-    print("[cells] Generating plates, SVGs, and metadata for all 109 canonical cell types...")
+    print("[cells] Generating plates, SVGs, and metadata for all canonical cell types...")
     t0 = time.time()
     records = load_typed_instances()
     ports_by_cell = chip.by_cell("ports")

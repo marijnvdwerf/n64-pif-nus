@@ -128,7 +128,11 @@ def networks(devices):
     for ch, rail, nodes, block in groups:
         if ch != "p":
             continue
-        (other,) = [e for e in groups if e[0] == "n" and e[2] & nodes]
+        matches = [e for e in groups if e[0] == "n" and e[2] & nodes]
+        if not matches and len(block) == 1 and rail not in (block[0][0]["a"], block[0][0]["b"]):
+            yield "pass", block[0][0]["a"], ("device", *block[0]), block[0][0]["b"]
+            continue
+        (other,) = matches
         cross = nodes & other[2]
         if len(cross) == 1:
             (y,) = cross

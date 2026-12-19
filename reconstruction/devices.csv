@@ -10402,166 +10402,254 @@ RAMX7_2,RAMX7_2_A,pass,RAM7_c2_A,RAM7_A,RAM_sel2,20805,5744,Stage 4 / paired sel
 RAMX7_2,RAMX7_2_B,pass,RAM7_c2_B,RAM7_B,RAM_sel2,20861,5744,Stage 4 / paired select contacts / unknown switch polarity,,,,,,,1
 RAMX7_3,RAMX7_3_A,pass,RAM7_c3_A,RAM7_A,RAM_sel3,20937,5767,Stage 4 / paired select contacts / unknown switch polarity,,,,,,,1
 RAMX7_3,RAMX7_3_B,pass,RAM7_c3_B,RAM7_B,RAM_sel3,20993,5767,Stage 4 / paired select contacts / unknown switch polarity,,,,,,,1
-RS0,RS0_si,pass,MLV8_hi,RS0_w,RRTL1_tap0,16187,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS0,RS0_core,pass,RAM_e14,RS0_w,RRTL1_ret0,15963,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS0,RS0_si,pass,MLV8_hi,RS0_w,RRTL1_tap1,16187,6410,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS0,RS0_core,pass,RAM_e14,RS0_w,RRTL0_ret0,15963,6410,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS0,RS0_pw0,p,RS0_wn,vdd,RS0_w,16049,6470,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS0,RS0_nw0,n,RS0_wn,vss,RS0_w,16049,6407,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS0,RS0_pw1,p,RS0_wp,vdd,RS0_wn,16112,6470,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS0,RS0_nw1,n,RS0_wp,vss,RS0_wn,16112,6407,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS0,RS0_preA,p,RAM0_A,vdd,RRTL0_tap0,16114,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS0,RS0_preA,p,RAM0_A,vdd,MLHT_out,16114,5987,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS0,RS0_crossA,n,RAM0_A,RS0_evalA,RAM0_B,15981,6048,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS0,RS0_evalA,n,RS0_evalA,vss,RRTL0_tap0,16010,6048,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS0,RS0_driveA,pass,RS0_wp,RAM0_A,MLHT_out,16086,6402,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
-RS0,RS0_preB,p,RAM0_B,vdd,RRTL0_tap0,16254,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS0,RS0_evalA,n,RS0_evalA,vss,MLHT_out,16010,6048,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS0,RS0_driveA,pass,RS0_writeA,RAM0_A,MLHT_out,16086,6402,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS0,RS0_preB,p,RAM0_B,vdd,MLHT_out,16254,5987,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS0,RS0_crossB,n,RAM0_B,RS0_evalB,RAM0_A,16227,6055,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS0,RS0_evalB,n,RS0_evalB,vss,RRTL0_tap0,16256,6055,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS0,RS0_driveB,pass,RS0_wn,RAM0_B,MLHT_out,16241,6402,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
+RS0,RS0_evalB,n,RS0_evalB,vss,MLHT_out,16256,6055,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS0,RS0_driveB,pass,RS0_writeB,RAM0_B,MLHT_out,16241,6402,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS0,RS0_pq,p,RS0_q,vdd,RAM0_A,15926,5976,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS0,RS0_nq,n,RS0_q,vss,RAM0_A,15926,6046,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS0,RS0_returnp,p,RS0_q,WY_N8,RRTL0_ret0,15864,5976,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS0,RS0_returnn,n,RS0_q,WY_N8,RRTL0_tap0,15864,6054,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS0,RS0_readp,p,RS0_q,RAM_e15,RRTL1_tap1,15863,6470,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS0,RS0_readn,n,RS0_q,RAM_e15,RRTL1_ret1,15863,6411,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS1,RS1_si,pass,MLV7_hi,RS1_w,RRTL1_tap0,16752,6411,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS1,RS1_core,pass,RAM_e12,RS1_w,RRTL1_ret0,16528,6411,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS0,RS0_returnp,p,RS0_si_q,WY_N8,RRTR1_ret0,15864,5976,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS0,RS0_returnn,n,RS0_si_q,WY_N8,RRTR1_tap0,15864,6054,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS0,RS0_readp,p,RS0_core_q,RS0_r,RRTL1_tap0,15863,6470,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS0,RS0_readn,n,RS0_core_q,RS0_r,RRTL1_ret0,15863,6411,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS0,RS0_corep,p,RAM_e14,RS0_w,RRTL0_tap0,15963,6470,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_siA,pass,RS0_wp,RS0_writeA,RRTL1_tap1,16067,6402,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_coreA,pass,RS0_wp,RS0_writeA,RRTL0_ret0,16105,6402,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_siB,pass,RS0_wn,RS0_writeB,RRTL1_tap1,16222,6402,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_coreB,pass,RS0_wn,RS0_writeB,RRTL0_ret0,16260,6402,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_si_access,pass,RS0_q,RS0_si_q,MLHT_out,15895,6054,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_pcoreq,p,RS0_core_q,vdd,RAM0_B,15957,5976,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_ncoreq,n,RS0_core_q,vss,RAM0_B,15957,6046,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_read_access,pass,RS0_r,RS0_ra,MLHT_out,15888,6411,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_read_sw,pass,RS0_ra,RS0_rb,RRTL1_ret1,15913,6411,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS0,RS0_read_sr,pass,RS0_rb,RAM_e15,RRTR1_ret0,15938,6411,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_si,pass,MLV7_hi,RS1_w,RRTL1_tap1,16752,6411,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS1,RS1_core,pass,RAM_e12,RS1_w,RRTL0_ret0,16528,6411,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS1,RS1_pw0,p,RS1_wn,vdd,RS1_w,16614,6471,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS1,RS1_nw0,n,RS1_wn,vss,RS1_w,16614,6408,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS1,RS1_pw1,p,RS1_wp,vdd,RS1_wn,16677,6471,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS1,RS1_nw1,n,RS1_wp,vss,RS1_wn,16677,6408,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS1,RS1_preA,p,RAM1_A,vdd,RRTL0_tap0,16677,5986,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS1,RS1_preA,p,RAM1_A,vdd,MLHT_out,16677,5986,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS1,RS1_crossA,n,RAM1_A,RS1_evalA,RAM1_B,16544,6047,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS1,RS1_evalA,n,RS1_evalA,vss,RRTL0_tap0,16573,6047,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS1,RS1_driveA,pass,RS1_wp,RAM1_A,MLHT_out,16651,6403,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
-RS1,RS1_preB,p,RAM1_B,vdd,RRTL0_tap0,16817,5986,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS1,RS1_evalA,n,RS1_evalA,vss,MLHT_out,16573,6047,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS1,RS1_driveA,pass,RS1_writeA,RAM1_A,MLHT_out,16651,6403,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS1,RS1_preB,p,RAM1_B,vdd,MLHT_out,16817,5986,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS1,RS1_crossB,n,RAM1_B,RS1_evalB,RAM1_A,16790,6054,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS1,RS1_evalB,n,RS1_evalB,vss,RRTL0_tap0,16819,6054,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS1,RS1_driveB,pass,RS1_wn,RAM1_B,MLHT_out,16806,6403,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
+RS1,RS1_evalB,n,RS1_evalB,vss,MLHT_out,16819,6054,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS1,RS1_driveB,pass,RS1_writeB,RAM1_B,MLHT_out,16806,6403,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS1,RS1_pq,p,RS1_q,vdd,RAM1_A,16491,5977,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS1,RS1_nq,n,RS1_q,vss,RAM1_A,16491,6047,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS1,RS1_returnp,p,RS1_q,RAM_w2,RRTL0_ret0,16429,5977,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS1,RS1_returnn,n,RS1_q,RAM_w2,RRTL0_tap0,16429,6055,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS1,RS1_readp,p,RS1_q,RAM_e13,RRTL1_tap1,16428,6471,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS1,RS1_readn,n,RS1_q,RAM_e13,RRTL1_ret1,16428,6412,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS2,RS2_si,pass,MLV6_hi,RS2_w,RRTL1_tap0,17316,6412,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS2,RS2_core,pass,RAM_e10,RS2_w,RRTL1_ret0,17092,6412,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS1,RS1_returnp,p,RS1_si_q,RAM_w2,RRTR1_ret0,16429,5977,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS1,RS1_returnn,n,RS1_si_q,RAM_w2,RRTR1_tap0,16429,6055,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS1,RS1_readp,p,RS1_core_q,RS1_r,RRTL1_tap0,16428,6471,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS1,RS1_readn,n,RS1_core_q,RS1_r,RRTL1_ret0,16428,6412,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS1,RS1_corep,p,RAM_e12,RS1_w,RRTL0_tap0,16528,6471,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_siA,pass,RS1_wp,RS1_writeA,RRTL1_tap1,16632,6403,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_coreA,pass,RS1_wp,RS1_writeA,RRTL0_ret0,16670,6403,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_siB,pass,RS1_wn,RS1_writeB,RRTL1_tap1,16787,6403,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_coreB,pass,RS1_wn,RS1_writeB,RRTL0_ret0,16825,6403,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_si_access,pass,RS1_q,RS1_si_q,MLHT_out,16460,6055,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_pcoreq,p,RS1_core_q,vdd,RAM1_B,16522,5977,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_ncoreq,n,RS1_core_q,vss,RAM1_B,16522,6047,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_read_access,pass,RS1_r,RS1_ra,MLHT_out,16453,6412,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_read_sw,pass,RS1_ra,RS1_rb,RRTL1_ret1,16478,6412,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS1,RS1_read_sr,pass,RS1_rb,RAM_e13,RRTR1_ret0,16503,6412,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_si,pass,MLV6_hi,RS2_w,RRTL1_tap1,17316,6412,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS2,RS2_core,pass,RAM_e10,RS2_w,RRTL0_ret0,17092,6412,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS2,RS2_pw0,p,RS2_wn,vdd,RS2_w,17178,6472,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS2,RS2_nw0,n,RS2_wn,vss,RS2_w,17178,6409,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS2,RS2_pw1,p,RS2_wp,vdd,RS2_wn,17241,6472,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS2,RS2_nw1,n,RS2_wp,vss,RS2_wn,17241,6409,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS2,RS2_preA,p,RAM2_A,vdd,RRTL0_tap0,17242,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS2,RS2_preA,p,RAM2_A,vdd,MLHT_out,17242,5987,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS2,RS2_crossA,n,RAM2_A,RS2_evalA,RAM2_B,17109,6048,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS2,RS2_evalA,n,RS2_evalA,vss,RRTL0_tap0,17138,6048,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS2,RS2_driveA,pass,RS2_wp,RAM2_A,MLHT_out,17215,6404,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
-RS2,RS2_preB,p,RAM2_B,vdd,RRTL0_tap0,17382,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS2,RS2_evalA,n,RS2_evalA,vss,MLHT_out,17138,6048,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS2,RS2_driveA,pass,RS2_writeA,RAM2_A,MLHT_out,17215,6404,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS2,RS2_preB,p,RAM2_B,vdd,MLHT_out,17382,5987,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS2,RS2_crossB,n,RAM2_B,RS2_evalB,RAM2_A,17355,6055,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS2,RS2_evalB,n,RS2_evalB,vss,RRTL0_tap0,17384,6055,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS2,RS2_driveB,pass,RS2_wn,RAM2_B,MLHT_out,17370,6404,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
+RS2,RS2_evalB,n,RS2_evalB,vss,MLHT_out,17384,6055,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS2,RS2_driveB,pass,RS2_writeB,RAM2_B,MLHT_out,17370,6404,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS2,RS2_pq,p,RS2_q,vdd,RAM2_A,17055,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS2,RS2_nq,n,RS2_q,vss,RAM2_A,17055,6048,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS2,RS2_returnp,p,RS2_q,RAM_w4,RRTL0_ret0,16993,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS2,RS2_returnn,n,RS2_q,RAM_w4,RRTL0_tap0,16993,6056,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS2,RS2_readp,p,RS2_q,RAM_e11,RRTL1_tap1,16992,6472,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS2,RS2_readn,n,RS2_q,RAM_e11,RRTL1_ret1,16992,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS3,RS3_si,pass,MLV5_hi,RS3_w,RRTL1_tap0,17881,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS3,RS3_core,pass,RAM_e8,RS3_w,RRTL1_ret0,17657,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS2,RS2_returnp,p,RS2_si_q,RAM_w4,RRTR1_ret0,16993,5978,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS2,RS2_returnn,n,RS2_si_q,RAM_w4,RRTR1_tap0,16993,6056,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS2,RS2_readp,p,RS2_core_q,RS2_r,RRTL1_tap0,16992,6472,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS2,RS2_readn,n,RS2_core_q,RS2_r,RRTL1_ret0,16992,6413,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS2,RS2_corep,p,RAM_e10,RS2_w,RRTL0_tap0,17092,6472,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_siA,pass,RS2_wp,RS2_writeA,RRTL1_tap1,17196,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_coreA,pass,RS2_wp,RS2_writeA,RRTL0_ret0,17234,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_siB,pass,RS2_wn,RS2_writeB,RRTL1_tap1,17351,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_coreB,pass,RS2_wn,RS2_writeB,RRTL0_ret0,17389,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_si_access,pass,RS2_q,RS2_si_q,MLHT_out,17024,6056,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_pcoreq,p,RS2_core_q,vdd,RAM2_B,17086,5978,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_ncoreq,n,RS2_core_q,vss,RAM2_B,17086,6048,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_read_access,pass,RS2_r,RS2_ra,MLHT_out,17017,6413,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_read_sw,pass,RS2_ra,RS2_rb,RRTL1_ret1,17042,6413,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS2,RS2_read_sr,pass,RS2_rb,RAM_e11,RRTR1_ret0,17067,6413,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_si,pass,MLV5_hi,RS3_w,RRTL1_tap1,17881,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS3,RS3_core,pass,RAM_e8,RS3_w,RRTL0_ret0,17657,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS3,RS3_pw0,p,RS3_wn,vdd,RS3_w,17743,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS3,RS3_nw0,n,RS3_wn,vss,RS3_w,17743,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS3,RS3_pw1,p,RS3_wp,vdd,RS3_wn,17806,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS3,RS3_nw1,n,RS3_wp,vss,RS3_wn,17806,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS3,RS3_preA,p,RAM3_A,vdd,RRTL0_tap0,17807,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS3,RS3_preA,p,RAM3_A,vdd,MLHT_out,17807,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS3,RS3_crossA,n,RAM3_A,RS3_evalA,RAM3_B,17674,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS3,RS3_evalA,n,RS3_evalA,vss,RRTL0_tap0,17703,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS3,RS3_driveA,pass,RS3_wp,RAM3_A,MLHT_out,17780,6405,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
-RS3,RS3_preB,p,RAM3_B,vdd,RRTL0_tap0,17947,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS3,RS3_evalA,n,RS3_evalA,vss,MLHT_out,17703,6050,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS3,RS3_driveA,pass,RS3_writeA,RAM3_A,MLHT_out,17780,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS3,RS3_preB,p,RAM3_B,vdd,MLHT_out,17947,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS3,RS3_crossB,n,RAM3_B,RS3_evalB,RAM3_A,17920,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS3,RS3_evalB,n,RS3_evalB,vss,RRTL0_tap0,17949,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS3,RS3_driveB,pass,RS3_wn,RAM3_B,MLHT_out,17935,6405,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
+RS3,RS3_evalB,n,RS3_evalB,vss,MLHT_out,17949,6057,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS3,RS3_driveB,pass,RS3_writeB,RAM3_B,MLHT_out,17935,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS3,RS3_pq,p,RS3_q,vdd,RAM3_A,17620,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS3,RS3_nq,n,RS3_q,vss,RAM3_A,17620,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS3,RS3_returnp,p,RS3_q,RAM_w6,RRTL0_ret0,17558,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS3,RS3_returnn,n,RS3_q,RAM_w6,RRTL0_tap0,17558,6057,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS3,RS3_readp,p,RS3_q,RAM_e9,RRTL1_tap1,17557,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS3,RS3_readn,n,RS3_q,RAM_e9,RRTL1_ret1,17557,6414,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS4,RS4_si,pass,MLV1_hi,RS4_w,RRTR1_tap0,18939,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS4,RS4_core,pass,RAM_e8,RS4_w,RRTR1_ret0,19163,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS3,RS3_returnp,p,RS3_si_q,RAM_w6,RRTR1_ret0,17558,5979,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS3,RS3_returnn,n,RS3_si_q,RAM_w6,RRTR1_tap0,17558,6057,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS3,RS3_readp,p,RS3_core_q,RS3_r,RRTL1_tap0,17557,6473,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS3,RS3_readn,n,RS3_core_q,RS3_r,RRTL1_ret0,17557,6414,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS3,RS3_corep,p,RAM_e8,RS3_w,RRTL0_tap0,17657,6473,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_siA,pass,RS3_wp,RS3_writeA,RRTL1_tap1,17761,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_coreA,pass,RS3_wp,RS3_writeA,RRTL0_ret0,17799,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_siB,pass,RS3_wn,RS3_writeB,RRTL1_tap1,17916,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_coreB,pass,RS3_wn,RS3_writeB,RRTL0_ret0,17954,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_si_access,pass,RS3_q,RS3_si_q,MLHT_out,17589,6057,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_pcoreq,p,RS3_core_q,vdd,RAM3_B,17651,5979,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_ncoreq,n,RS3_core_q,vss,RAM3_B,17651,6049,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_read_access,pass,RS3_r,RS3_ra,MLHT_out,17582,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_read_sw,pass,RS3_ra,RS3_rb,RRTL1_ret1,17607,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS3,RS3_read_sr,pass,RS3_rb,RAM_e9,RRTR1_ret0,17632,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_si,pass,MLV1_hi,RS4_w,RRTL1_tap1,18939,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS4,RS4_core,pass,RAM_e8,RS4_w,RRTR0_ret0,19163,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS4,RS4_pw0,p,RS4_wn,vdd,RS4_w,19077,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS4,RS4_nw0,n,RS4_wn,vss,RS4_w,19077,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS4,RS4_pw1,p,RS4_wp,vdd,RS4_wn,19014,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS4,RS4_nw1,n,RS4_wp,vss,RS4_wn,19014,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS4,RS4_preA,p,RAM4_A,vdd,RRTR0_tap0,19013,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS4,RS4_preA,p,RAM4_A,vdd,MLHV_out,19013,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS4,RS4_crossA,n,RAM4_A,RS4_evalA,RAM4_B,19146,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS4,RS4_evalA,n,RS4_evalA,vss,RRTR0_tap0,19117,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS4,RS4_driveA,pass,RS4_wp,RAM4_A,MLHV_out,19040,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
-RS4,RS4_preB,p,RAM4_B,vdd,RRTR0_tap0,18873,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS4,RS4_evalA,n,RS4_evalA,vss,MLHV_out,19117,6050,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS4,RS4_driveA,pass,RS4_writeA,RAM4_A,MLHV_out,19040,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS4,RS4_preB,p,RAM4_B,vdd,MLHV_out,18873,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS4,RS4_crossB,n,RAM4_B,RS4_evalB,RAM4_A,18900,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS4,RS4_evalB,n,RS4_evalB,vss,RRTR0_tap0,18871,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS4,RS4_driveB,pass,RS4_wn,RAM4_B,MLHV_out,18885,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
+RS4,RS4_evalB,n,RS4_evalB,vss,MLHV_out,18871,6057,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS4,RS4_driveB,pass,RS4_writeB,RAM4_B,MLHV_out,18885,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS4,RS4_pq,p,RS4_q,vdd,RAM4_A,19200,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS4,RS4_nq,n,RS4_q,vss,RAM4_A,19200,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS4,RS4_returnp,p,RS4_q,RAM_e1,RRTR0_ret0,19262,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS4,RS4_returnn,n,RS4_q,RAM_e1,RRTR0_tap0,19262,6057,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS4,RS4_readp,p,RS4_q,RAM_e9,RRTL0_tap1,19263,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS4,RS4_readn,n,RS4_q,RAM_e9,RRTL0_ret1,19263,6414,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS5,RS5_si,pass,MLV2_hi,RS5_w,RRTR1_tap0,19500,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS5,RS5_core,pass,RAM_e10,RS5_w,RRTR1_ret0,19724,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS4,RS4_returnp,p,RS4_si_q,RAM_e1,RRTR1_ret0,19262,5979,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS4,RS4_returnn,n,RS4_si_q,RAM_e1,RRTR1_tap0,19262,6057,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS4,RS4_readp,p,RS4_core_q,RS4_r,RRTL0_tap1,19263,6473,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS4,RS4_readn,n,RS4_core_q,RS4_r,RRTL0_ret1,19263,6414,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS4,RS4_corep,p,RAM_e8,RS4_w,RRTR0_tap0,19163,6473,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_siA,pass,RS4_wp,RS4_writeA,RRTL1_tap1,19059,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_coreA,pass,RS4_wp,RS4_writeA,RRTR0_ret0,19021,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_siB,pass,RS4_wn,RS4_writeB,RRTL1_tap1,18904,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_coreB,pass,RS4_wn,RS4_writeB,RRTR0_ret0,18866,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_si_access,pass,RS4_q,RS4_si_q,MLHV_out,19231,6057,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_pcoreq,p,RS4_core_q,vdd,RAM4_B,19169,5979,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_ncoreq,n,RS4_core_q,vss,RAM4_B,19169,6049,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_read_access,pass,RS4_r,RS4_ra,MLHV_out,19238,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_read_sw,pass,RS4_ra,RS4_rb,RRTL1_ret1,19213,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS4,RS4_read_sr,pass,RS4_rb,RAM_e9,RRTR1_ret0,19188,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_si,pass,MLV2_hi,RS5_w,RRTL1_tap1,19500,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS5,RS5_core,pass,RAM_e10,RS5_w,RRTR0_ret0,19724,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS5,RS5_pw0,p,RS5_wn,vdd,RS5_w,19638,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS5,RS5_nw0,n,RS5_wn,vss,RS5_w,19638,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS5,RS5_pw1,p,RS5_wp,vdd,RS5_wn,19575,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS5,RS5_nw1,n,RS5_wp,vss,RS5_wn,19575,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS5,RS5_preA,p,RAM5_A,vdd,RRTR0_tap0,19574,5988,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS5,RS5_preA,p,RAM5_A,vdd,MLHV_out,19574,5988,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS5,RS5_crossA,n,RAM5_A,RS5_evalA,RAM5_B,19707,6049,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS5,RS5_evalA,n,RS5_evalA,vss,RRTR0_tap0,19678,6049,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS5,RS5_driveA,pass,RS5_wp,RAM5_A,MLHV_out,19601,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
-RS5,RS5_preB,p,RAM5_B,vdd,RRTR0_tap0,19434,5988,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS5,RS5_evalA,n,RS5_evalA,vss,MLHV_out,19678,6049,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS5,RS5_driveA,pass,RS5_writeA,RAM5_A,MLHV_out,19601,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS5,RS5_preB,p,RAM5_B,vdd,MLHV_out,19434,5988,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS5,RS5_crossB,n,RAM5_B,RS5_evalB,RAM5_A,19461,6056,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS5,RS5_evalB,n,RS5_evalB,vss,RRTR0_tap0,19432,6056,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS5,RS5_driveB,pass,RS5_wn,RAM5_B,MLHV_out,19446,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
+RS5,RS5_evalB,n,RS5_evalB,vss,MLHV_out,19432,6056,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS5,RS5_driveB,pass,RS5_writeB,RAM5_B,MLHV_out,19446,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS5,RS5_pq,p,RS5_q,vdd,RAM5_A,19761,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS5,RS5_nq,n,RS5_q,vss,RAM5_A,19761,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS5,RS5_returnp,p,RS5_q,RAM_e3,RRTR0_ret0,19823,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS5,RS5_returnn,n,RS5_q,RAM_e3,RRTR0_tap0,19823,6057,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS5,RS5_readp,p,RS5_q,RAM_e11,RRTL0_tap1,19824,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS5,RS5_readn,n,RS5_q,RAM_e11,RRTL0_ret1,19824,6414,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS6,RS6_si,pass,MLV3_hi,RS6_w,RRTR1_tap0,20065,6412,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS6,RS6_core,pass,RAM_e12,RS6_w,RRTR1_ret0,20289,6412,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS5,RS5_returnp,p,RS5_si_q,RAM_e3,RRTR1_ret0,19823,5979,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS5,RS5_returnn,n,RS5_si_q,RAM_e3,RRTR1_tap0,19823,6057,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS5,RS5_readp,p,RS5_core_q,RS5_r,RRTL0_tap1,19824,6473,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS5,RS5_readn,n,RS5_core_q,RS5_r,RRTL0_ret1,19824,6414,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS5,RS5_corep,p,RAM_e10,RS5_w,RRTR0_tap0,19724,6473,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_siA,pass,RS5_wp,RS5_writeA,RRTL1_tap1,19620,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_coreA,pass,RS5_wp,RS5_writeA,RRTR0_ret0,19582,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_siB,pass,RS5_wn,RS5_writeB,RRTL1_tap1,19465,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_coreB,pass,RS5_wn,RS5_writeB,RRTR0_ret0,19427,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_si_access,pass,RS5_q,RS5_si_q,MLHV_out,19792,6057,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_pcoreq,p,RS5_core_q,vdd,RAM5_B,19730,5979,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_ncoreq,n,RS5_core_q,vss,RAM5_B,19730,6049,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_read_access,pass,RS5_r,RS5_ra,MLHV_out,19799,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_read_sw,pass,RS5_ra,RS5_rb,RRTL1_ret1,19774,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS5,RS5_read_sr,pass,RS5_rb,RAM_e11,RRTR1_ret0,19749,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_si,pass,MLV3_hi,RS6_w,RRTL1_tap1,20065,6412,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS6,RS6_core,pass,RAM_e12,RS6_w,RRTR0_ret0,20289,6412,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS6,RS6_pw0,p,RS6_wn,vdd,RS6_w,20203,6472,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS6,RS6_nw0,n,RS6_wn,vss,RS6_w,20203,6409,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS6,RS6_pw1,p,RS6_wp,vdd,RS6_wn,20140,6472,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS6,RS6_nw1,n,RS6_wp,vss,RS6_wn,20140,6409,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS6,RS6_preA,p,RAM6_A,vdd,RRTR0_tap0,20139,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS6,RS6_preA,p,RAM6_A,vdd,MLHV_out,20139,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS6,RS6_crossA,n,RAM6_A,RS6_evalA,RAM6_B,20272,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS6,RS6_evalA,n,RS6_evalA,vss,RRTR0_tap0,20243,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS6,RS6_driveA,pass,RS6_wp,RAM6_A,MLHV_out,20166,6404,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
-RS6,RS6_preB,p,RAM6_B,vdd,RRTR0_tap0,19999,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS6,RS6_evalA,n,RS6_evalA,vss,MLHV_out,20243,6050,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS6,RS6_driveA,pass,RS6_writeA,RAM6_A,MLHV_out,20166,6404,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS6,RS6_preB,p,RAM6_B,vdd,MLHV_out,19999,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS6,RS6_crossB,n,RAM6_B,RS6_evalB,RAM6_A,20026,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS6,RS6_evalB,n,RS6_evalB,vss,RRTR0_tap0,19997,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS6,RS6_driveB,pass,RS6_wn,RAM6_B,MLHV_out,20011,6404,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
+RS6,RS6_evalB,n,RS6_evalB,vss,MLHV_out,19997,6057,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS6,RS6_driveB,pass,RS6_writeB,RAM6_B,MLHV_out,20011,6404,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS6,RS6_pq,p,RS6_q,vdd,RAM6_A,20326,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS6,RS6_nq,n,RS6_q,vss,RAM6_A,20326,6048,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS6,RS6_returnp,p,RS6_q,RAM_e5,RRTR0_ret0,20388,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS6,RS6_returnn,n,RS6_q,RAM_e5,RRTR0_tap0,20388,6056,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS6,RS6_readp,p,RS6_q,RAM_e13,RRTL0_tap1,20389,6472,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS6,RS6_readn,n,RS6_q,RAM_e13,RRTL0_ret1,20389,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS7,RS7_si,pass,MLV4_hi,RS7_w,RRTR1_tap0,20629,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS7,RS7_core,pass,RAM_e14,RS7_w,RRTR1_ret0,20853,6413,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS6,RS6_returnp,p,RS6_si_q,RAM_e5,RRTR1_ret0,20388,5978,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS6,RS6_returnn,n,RS6_si_q,RAM_e5,RRTR1_tap0,20388,6056,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS6,RS6_readp,p,RS6_core_q,RS6_r,RRTL0_tap1,20389,6472,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS6,RS6_readn,n,RS6_core_q,RS6_r,RRTL0_ret1,20389,6413,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS6,RS6_corep,p,RAM_e12,RS6_w,RRTR0_tap0,20289,6472,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_siA,pass,RS6_wp,RS6_writeA,RRTL1_tap1,20185,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_coreA,pass,RS6_wp,RS6_writeA,RRTR0_ret0,20147,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_siB,pass,RS6_wn,RS6_writeB,RRTL1_tap1,20030,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_coreB,pass,RS6_wn,RS6_writeB,RRTR0_ret0,19992,6404,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_si_access,pass,RS6_q,RS6_si_q,MLHV_out,20357,6056,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_pcoreq,p,RS6_core_q,vdd,RAM6_B,20295,5978,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_ncoreq,n,RS6_core_q,vss,RAM6_B,20295,6048,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_read_access,pass,RS6_r,RS6_ra,MLHV_out,20364,6413,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_read_sw,pass,RS6_ra,RS6_rb,RRTL1_ret1,20339,6413,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS6,RS6_read_sr,pass,RS6_rb,RAM_e13,RRTR1_ret0,20314,6413,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_si,pass,MLV4_hi,RS7_w,RRTL1_tap1,20629,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
+RS7,RS7_core,pass,RAM_e14,RS7_w,RRTR0_ret0,20853,6413,RS fork / separate SI and core write inputs / provisional/inferred,,,,,,,1
 RS7,RS7_pw0,p,RS7_wn,vdd,RS7_w,20767,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS7,RS7_nw0,n,RS7_wn,vss,RS7_w,20767,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS7,RS7_pw1,p,RS7_wp,vdd,RS7_wn,20704,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS7,RS7_nw1,n,RS7_wp,vss,RS7_wn,20704,6410,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS7,RS7_preA,p,RAM7_A,vdd,RRTR0_tap0,20703,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS7,RS7_preA,p,RAM7_A,vdd,MLHV_out,20703,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS7,RS7_crossA,n,RAM7_A,RS7_evalA,RAM7_B,20836,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS7,RS7_evalA,n,RS7_evalA,vss,RRTR0_tap0,20807,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS7,RS7_driveA,pass,RS7_wp,RAM7_A,MLHV_out,20730,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
-RS7,RS7_preB,p,RAM7_B,vdd,RRTR0_tap0,20563,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
+RS7,RS7_evalA,n,RS7_evalA,vss,MLHV_out,20807,6050,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS7,RS7_driveA,pass,RS7_writeA,RAM7_A,MLHV_out,20730,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
+RS7,RS7_preB,p,RAM7_B,vdd,MLHV_out,20563,5989,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
 RS7,RS7_crossB,n,RAM7_B,RS7_evalB,RAM7_A,20590,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
-RS7,RS7_evalB,n,RS7_evalB,vss,RRTR0_tap0,20561,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS7,RS7_driveB,pass,RS7_wn,RAM7_B,MLHV_out,20575,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
+RS7,RS7_evalB,n,RS7_evalB,vss,MLHV_out,20561,6057,RS fork / access precharge and evaluation / provisional/inferred,,,,,,,1
+RS7,RS7_driveB,pass,RS7_writeB,RAM7_B,MLHV_out,20575,6405,RS fork / parallel SI or core write qualification before access switch / provisional/inferred,,,,,,,1
 RS7,RS7_pq,p,RS7_q,vdd,RAM7_A,20890,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS7,RS7_nq,n,RS7_q,vss,RAM7_A,20890,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS7,RS7_returnp,p,RS7_q,RAM_e7,RRTR0_ret0,20952,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS7,RS7_returnn,n,RS7_q,RAM_e7,RRTR0_tap0,20952,6057,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS7,RS7_readp,p,RS7_q,RAM_e15,RRTL0_tap1,20953,6473,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
-RS7,RS7_readn,n,RS7_q,RAM_e15,RRTL0_ret1,20953,6414,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS7,RS7_returnp,p,RS7_si_q,RAM_e7,RRTR1_ret0,20952,5979,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS7,RS7_returnn,n,RS7_si_q,RAM_e7,RRTR1_tap0,20952,6057,RS fork / SI read to inverting BPL / provisional/inferred,,,,,,,1
+RS7,RS7_readp,p,RS7_core_q,RS7_r,RRTL0_tap1,20953,6473,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS7,RS7_readn,n,RS7_core_q,RS7_r,RRTL0_ret1,20953,6414,RS fork / reflected core return from complementary collector / provisional/inferred,,,,,,,1
+RS7,RS7_corep,p,RAM_e14,RS7_w,RRTR0_tap0,20853,6473,"RS fork / separate SI and core write inputs / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_siA,pass,RS7_wp,RS7_writeA,RRTL1_tap1,20749,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_coreA,pass,RS7_wp,RS7_writeA,RRTR0_ret0,20711,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_siB,pass,RS7_wn,RS7_writeB,RRTL1_tap1,20594,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_coreB,pass,RS7_wn,RS7_writeB,RRTR0_ret0,20556,6405,"RS fork / parallel SI or core write qualification before access switch / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_si_access,pass,RS7_q,RS7_si_q,MLHV_out,20921,6057,"RS fork / SI read to inverting BPL / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_pcoreq,p,RS7_core_q,vdd,RAM7_B,20859,5979,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_ncoreq,n,RS7_core_q,vss,RAM7_B,20859,6049,"RS fork / reflected core return from complementary collector / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_read_access,pass,RS7_r,RS7_ra,MLHV_out,20928,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_read_sw,pass,RS7_ra,RS7_rb,RRTL1_ret1,20903,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
+RS7,RS7_read_sr,pass,RS7_rb,RAM_e15,RRTR1_ret0,20878,6414,"RS fork / isolate core return during SI or inactive bank / projected switch, provisional/inferred",,,,,,,1
 RWDL00,RWDL00_d0_0,n,vss,RAM_dec00_s0,S4S18189_out,18332,2054,"Stage 4 / sram-contacts / common discharge strip, series order inferred",,,,,,,1
 RWDL00,RWDL00_d0_1,n,RAM_dec00_s0,RAM_dec00_s1,S4S18282_out,18378,2054,"Stage 4 / sram-contacts / common discharge strip, series order inferred",,,,,,,1
 RWDL00,RWDL00_d0_2,n,RAM_dec00_s1,RAM_dec00_s2,S4S18374_out,18425,2054,"Stage 4 / sram-contacts / common discharge strip, series order inferred",,,,,,,1
@@ -10794,12 +10882,12 @@ RRTL0,RRTL0_p1_0,p,RRTL0_tap1,vdd,MLHD_t,18233,5977,"Stage 4 / aisle return / pa
 RRTL0,RRTL0_n1_0,n,RRTL0_tap1,vss,MLHD_t,18233,6069,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
 RRTL0,RRTL0_p1_1,p,RRTL0_ret1,vdd,RRTL0_tap1,18203,5977,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
 RRTL0,RRTL0_n1_1,n,RRTL0_ret1,vss,RRTL0_tap1,18203,6069,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
-RRTL1,RRTL1_p0_0,p,RRTL1_tap0,vdd,MLHS_az_n,18117,6486,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
-RRTL1,RRTL1_n0_0,n,RRTL1_tap0,vss,MLHS_az_n,18117,6396,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
+RRTL1,RRTL1_p0_0,p,RRTL1_tap0,vdd,MLHD_v,18117,6486,West core read / lower return gate order inferred,,,,,,,1
+RRTL1,RRTL1_n0_0,n,RRTL1_tap0,vss,MLHD_v,18117,6396,West core read / lower return gate order inferred,,,,,,,1
 RRTL1,RRTL1_p0_1,p,RRTL1_ret0,vdd,RRTL1_tap0,18087,6486,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
 RRTL1,RRTL1_n0_1,n,RRTL1_ret0,vss,RRTL1_tap0,18087,6396,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
-RRTL1,RRTL1_p1_0,p,RRTL1_tap1,vdd,MLHD_v,18233,6486,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
-RRTL1,RRTL1_n1_0,n,RRTL1_tap1,vss,MLHD_v,18233,6396,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
+RRTL1,RRTL1_p1_0,p,RRTL1_tap1,vdd,MLHS_az_n,18233,6486,Shared SI write / lower return gate order inferred,,,,,,,1
+RRTL1,RRTL1_n1_0,n,RRTL1_tap1,vss,MLHS_az_n,18233,6396,Shared SI write / lower return gate order inferred,,,,,,,1
 RRTL1,RRTL1_p1_1,p,RRTL1_ret1,vdd,RRTL1_tap1,18203,6486,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
 RRTL1,RRTL1_n1_1,n,RRTL1_ret1,vss,RRTL1_tap1,18203,6396,"Stage 4 / aisle return / paired inset contacts, gate assignment inferred",,,,,,,1
 RWDR00,RWDR00_p0,p,RAM_WR00,vdd,RAM_dec00,18721,2055,Stage 4 / mirrored word-line strap / channel order inferred,,,,,,,1
@@ -11233,7 +11321,7 @@ S4FB6061,S4FB6061_n4,n,vss,S4FB6061_n_mid,S4FB6061_in2,22018,6166,Stage 4 / JBDE
 S4FB6061,S4FB6061_n5,n,S4FB6061_n_mid,S4FB6061_u,S4FB6061_in1,22018,6187,Stage 4 / JBDEE3 / reflected ABuBA,,,,,,,1
 S4F6017,S4F6017_restore_p,p,S4F6017_out,vdd,S4FB6061_out,22114,6034,Stage 4 / E/F short return,,,,,,,1
 S4F6017,S4F6017_restore_n,n,S4F6017_out,vss,S4FB6061_out,22018,6034,Stage 4 / E/F short return,,,,,,,1
-S4E5374,S4E5374_first_p1,p,S4E5374_first,vdd,S4E5374_first_store,21628,5531,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
+S4E5374,S4E5374_first_p1,p,S4E5374_first,S4E5374_first_pull,S4E5374_first_store,21628,5531,"Staggered fold / extra west control stripe, common active-high clear provisional/inferred",,,,,,,1
 S4E5374,S4E5374_first_p2,p,vdd,S4E5374_first_ph,S4E5374_first,21628,5500,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_first_p3,p,S4E5374_first_ph,S4E5374_first_store,S4E5283_out,21628,5469,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_first_p4,p,S4E5374_first_store,S4E5374_first_pd,S4E5330_out,21628,5438,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
@@ -11243,16 +11331,20 @@ S4E5374,S4E5374_first_n2,n,vss,S4E5374_first_nh,S4E5374_first,21727,5500,Stage 4
 S4E5374,S4E5374_first_n3,n,S4E5374_first_nh,S4E5374_first_store,S4E5330_out,21727,5469,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_first_n4,n,S4E5374_first_store,S4E5374_first_nd,S4E5283_out,21727,5438,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_first_n5,n,S4E5374_first_nd,vss,S4F5532_out,21727,5407,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
-S4E5374,S4E5374_second_p1,p,S4E5374_out,vdd,S4E5374_second_store,21631,5725,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
+S4E5374,S4E5374_second_p1,p,S4E5374_out,S4E5374_second_pull,S4E5374_second_store,21631,5725,"Staggered fold / extra west control stripe, common active-high clear provisional/inferred",,,,,,,1
 S4E5374,S4E5374_second_p2,p,vdd,S4E5374_second_ph,S4E5374_out,21631,5694,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_p3,p,S4E5374_second_ph,S4E5374_second_store,S4E5330_out,21631,5663,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_p4,p,S4E5374_second_store,S4E5374_second_pd,S4E5283_out,21631,5632,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
-S4E5374,S4E5374_second_p5,p,S4E5374_second_pd,vdd,S4E5374_control,21631,5601,West underpass to lower data stripe / provisional gate order,,,,,,,1
+S4E5374,S4E5374_second_p5,p,S4E5374_second_pd,vdd,S4E5374_first,21631,5601,"First drain to second data stripe / folded pair analogy, provisional/inferred",,,,,,,1
 S4E5374,S4E5374_second_n1,n,S4E5374_out,vss,S4E5374_second_store,21730,5725,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_n2,n,vss,S4E5374_second_nh,S4E5374_out,21730,5694,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_n3,n,S4E5374_second_nh,S4E5374_second_store,S4E5283_out,21730,5663,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_n4,n,S4E5374_second_store,S4E5374_second_nd,S4E5330_out,21730,5632,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
-S4E5374,S4E5374_second_n5,n,S4E5374_second_nd,vss,S4E5374_control,21730,5601,West underpass to lower data stripe / provisional gate order,,,,,,,1
+S4E5374,S4E5374_second_n5,n,S4E5374_second_nd,vss,S4E5374_first,21730,5601,"First drain to second data stripe / folded pair analogy, provisional/inferred",,,,,,,1
+S4E5374,S4E5374_first_clear_p,p,S4E5374_first_pull,vdd,S4E5374_control,21628,5520,"Staggered fold / extra west control stripe, common active-high clear provisional/inferred",,,,,,,1
+S4E5374,S4E5374_first_clear_n,n,S4E5374_first,vss,S4E5374_control,21727,5520,"Staggered fold / extra west control stripe, common active-high clear provisional/inferred",,,,,,,1
+S4E5374,S4E5374_second_clear_p,p,S4E5374_second_pull,vdd,S4E5374_control,21631,5714,"Staggered fold / extra west control stripe, common active-high clear provisional/inferred",,,,,,,1
+S4E5374,S4E5374_second_clear_n,n,S4E5374_out,vss,S4E5374_control,21730,5714,"Staggered fold / extra west control stripe, common active-high clear provisional/inferred",,,,,,,1
 S4S18232,S4S18232_p1,p,S4S18232_out,vdd,RIB1_n,18255,7125,Stage 4 / south inverter / inset drain pair,,,,,,,1
 S4S18232,S4S18232_n1,n,S4S18232_out,vss,RIB1_n,18255,7235,Stage 4 / south inverter / inset drain pair,,,,,,,1
 S4S18189,S4S18189_p1,p,S4S18189_out,vdd,S4S18232_out,18211,7125,Stage 4 / south inverter / inset drain pair,,,,,,,1
