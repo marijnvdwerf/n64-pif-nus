@@ -382,16 +382,14 @@ async function initDieMap() {
 
     ctx.lineWidth = Math.max(1, Math.min(3, 7 * scale));
     ctx.lineCap = 'round';
-    const colors = ['rgba(68, 232, 255, 0.85)', 'rgba(251, 146, 60, 0.85)', 'rgba(192, 132, 252, 0.85)'];
+    ctx.strokeStyle = 'rgba(68, 232, 255, 0.85)';
 
-    for (let l = 0; l < 3; l++) {
-      const idxs = byLayer[l];
-      if (!idxs.length) continue;
+    const solid = [...byLayer[0], ...byLayer[1], ...byLayer[2]];
+    if (solid.length) {
       ctx.beginPath();
-      ctx.strokeStyle = colors[l];
       ctx.setLineDash([]);
-      for (let i = 0; i < idxs.length; i++) {
-        const r = flatRoutes[idxs[i]];
+      for (let i = 0; i < solid.length; i++) {
+        const r = flatRoutes[solid[i]];
         ctx.moveTo(toX(r.x1), toY(r.y1));
         ctx.lineTo(toX(r.x2), toY(r.y2));
       }
@@ -400,7 +398,6 @@ async function initDieMap() {
 
     if (byLayer[3].length) {
       ctx.beginPath();
-      ctx.strokeStyle = '#fde047';
       ctx.setLineDash([5, 4]);
       for (const idx of byLayer[3]) {
         const r = flatRoutes[idx];
