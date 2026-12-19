@@ -3211,7 +3211,7 @@
       "port": "in4",
       "direction": "in",
       "net": "12/c1_hi",
-      "raw": "u1217",
+      "raw": "c1_hi",
       "x": "25317",
       "y": "15901",
       "feature": "turn",
@@ -3528,7 +3528,7 @@
       "port": "in2",
       "direction": "in",
       "net": "12/c1_lo",
-      "raw": "u1195",
+      "raw": "c1_lo",
       "x": "25295",
       "y": "15840",
       "feature": "turn",
@@ -6042,7 +6042,7 @@
       "port": "in2",
       "direction": "in",
       "net": "12/c3_hi",
-      "raw": "u1241",
+      "raw": "c3_hi",
       "x": "25341",
       "y": "14422",
       "feature": "turn",
@@ -6072,7 +6072,7 @@
       "port": "in4",
       "direction": "in",
       "net": "12/c3_hi",
-      "raw": "u1241",
+      "raw": "c3_hi",
       "x": "25341",
       "y": "15522",
       "feature": "turn",
@@ -7080,7 +7080,7 @@
       "port": "in4",
       "direction": "in",
       "net": "east/PSX_a",
-      "raw": "u1121",
+      "raw": "u1126",
       "x": "25221",
       "y": "16044",
       "feature": "right turn, edge jog",
@@ -35636,7 +35636,7 @@
       "raw": "MLHZ_e",
       "x": "21280",
       "y": "7300",
-      "feature": "MLHZ_e continues to base. Span x16694\u201319761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
+      "feature": "MLHZ_e continues to base. Span x16694–19761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
       "edge_y": "",
       "source": "reconstruction/evidence/phase3b-routes.csv",
       "status": "traced common grant on both metals, gate order inferred",
@@ -35651,7 +35651,7 @@
       "raw": "MLHZ_e",
       "x": "19761",
       "y": "7334",
-      "feature": "MLHZ_e continues to base. Span x16694\u201319761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
+      "feature": "MLHZ_e continues to base. Span x16694–19761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
       "edge_y": "",
       "source": "reconstruction/evidence/phase3b-routes.csv",
       "status": "traced common grant on both metals, gate order inferred",
@@ -35666,7 +35666,7 @@
       "raw": "MLHZ_e",
       "x": "19854",
       "y": "7334",
-      "feature": "MLHZ_e continues to base. Span x16694\u201319761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
+      "feature": "MLHZ_e continues to base. Span x16694–19761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
       "edge_y": "",
       "source": "reconstruction/evidence/phase3b-routes.csv",
       "status": "traced common grant on both metals, gate order inferred",
@@ -35681,7 +35681,7 @@
       "raw": "MLHZ_e",
       "x": "21342",
       "y": "7338",
-      "feature": "MLHZ_e continues to base. Span x16694\u201319761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
+      "feature": "MLHZ_e continues to base. Span x16694–19761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
       "edge_y": "",
       "source": "reconstruction/evidence/phase3b-routes.csv",
       "status": "traced common grant on both metals, gate order inferred",
@@ -35696,7 +35696,7 @@
       "raw": "MLHZ_e",
       "x": "20550",
       "y": "7335",
-      "feature": "MLHZ_e continues to base. Span x16694\u201319761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
+      "feature": "MLHZ_e continues to base. Span x16694–19761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
       "edge_y": "",
       "source": "reconstruction/evidence/phase3b-routes.csv",
       "status": "traced common grant on both metals, gate order inferred",
@@ -35711,7 +35711,7 @@
       "raw": "MLHZ_e",
       "x": "20800",
       "y": "7336",
-      "feature": "MLHZ_e continues to base. Span x16694\u201319761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
+      "feature": "MLHZ_e continues to base. Span x16694–19761, 20x (5999,2640) to (7108,2638), flank support 0.9852 / 0.9864",
       "edge_y": "",
       "source": "reconstruction/evidence/phase3b-routes.csv",
       "status": "traced common grant on both metals, gate order inferred",
@@ -35884,7 +35884,7 @@
     },
     {
       "cell": "S4S17340",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in4",
       "direction": "in",
       "net": "east/RIB_base",
@@ -35899,7 +35899,7 @@
     },
     {
       "cell": "S4S17530",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in1",
       "direction": "in",
       "net": "east/RIB_base",
@@ -35913,20 +35913,35 @@
       "device_centers": "S4S17530_p1@17652,7139 S4S17530_n1@17644,7233"
     }
   ],
-  "east/MLHAR_side": [
+  "east/MLHB_lower": [
+    {
+      "cell": "MLHBZ",
+      "kind": "INV",
+      "port": "out",
+      "direction": "out",
+      "net": "east/MLHB_lower",
+      "raw": "MLHB_lower",
+      "x": "18887",
+      "y": "23504",
+      "feature": "turn",
+      "edge_y": "",
+      "source": "reconstruction/evidence/east-pins.csv",
+      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.8373",
+      "device_centers": "MLHBZ_p1@18929,23468 MLHBZ_n1@19039,23467"
+    },
     {
       "cell": "MLRCN",
       "kind": "NAND2",
       "port": "in2",
       "direction": "in",
-      "net": "east/MLHAR_side",
-      "raw": "MLHAR_side",
+      "net": "east/MLHB_lower",
+      "raw": "MLHB_lower",
       "x": "8965",
       "y": "23324",
       "feature": "gate approach",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "etched 8447, inferred AS continuation across rail",
+      "status": "MLHBZ via (18615,23333) and (18802,19276) to the bank and grant branches",
       "device_centers": "MLRCN_p1@8949,23323 MLRCN_n1@9050,23322"
     },
     {
@@ -35934,14 +35949,14 @@
       "kind": "NOR2",
       "port": "in1",
       "direction": "in",
-      "net": "east/MLHAR_side",
-      "raw": "MLHAR_side",
+      "net": "east/MLHB_lower",
+      "raw": "MLHB_lower",
       "x": "21016",
       "y": "7300",
       "feature": "gate window",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "ambiguous 15203,18304 memory override source unknown, provisional/inferred via polling-gen-feeds.csv",
+      "status": "MLHBZ via (18615,23333) and (18802,19276) to the bank and grant branches",
       "device_centers": "MLHARN_p2@21025,7125 MLHARN_n2@21017,7235"
     },
     {
@@ -35949,14 +35964,14 @@
       "kind": "NAND2",
       "port": "in1",
       "direction": "in",
-      "net": "east/MLHAR_side",
-      "raw": "MLHAR_side",
+      "net": "east/MLHB_lower",
+      "raw": "MLHB_lower",
       "x": "19738",
       "y": "7427",
       "feature": "turn",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "southern stripe through rail, A3 terminal inferred",
+      "status": "MLHBZ via (18615,23333) and (18802,19276) to the bank and grant branches",
       "device_centers": "MLHSA_p2@19721,7141 MLHSA_n2@19730,7242"
     },
     {
@@ -35964,14 +35979,14 @@
       "kind": "NOR2",
       "port": "in2",
       "direction": "in",
-      "net": "east/MLHAR_side",
-      "raw": "MLHAR_side",
+      "net": "east/MLHB_lower",
+      "raw": "MLHB_lower",
       "x": "19675",
       "y": "16000",
       "feature": "gate approach",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "provisional/inferred via polling-gen-feeds.csv",
+      "status": "MLHBZ via (18615,23333) and (18802,19276) to the bank and grant branches",
       "device_centers": "MLHBUN_p1@19554,15998 MLHBUN_n1@19664,16000"
     }
   ],
@@ -36343,36 +36358,6 @@
       "source": "reconstruction/evidence/east-pins.csv",
       "status": "candidate",
       "device_centers": "WXI_p1@16450,14706 WXI_n1@16560,14706"
-    },
-    {
-      "cell": "MXQ",
-      "kind": "OAI21",
-      "port": "in3",
-      "direction": "in",
-      "net": "east/WXI_raw",
-      "raw": "WXI_raw",
-      "x": "25600",
-      "y": "5400",
-      "feature": "turn",
-      "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "tentative M0 route from WXI",
-      "device_centers": "MXQ_p3@25600,5530 MXQ_n3@25600,5672"
-    },
-    {
-      "cell": "MXG",
-      "kind": "AOI21",
-      "port": "in2",
-      "direction": "in",
-      "net": "east/WXI_raw",
-      "raw": "WXI_raw",
-      "x": "25945",
-      "y": "5399",
-      "feature": "turn",
-      "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "tentative M0 route from WXI",
-      "device_centers": "MXG_p2@25948,5530 MXG_n2@25955,5656"
     }
   ],
   "east/WZ_a": [
@@ -43465,7 +43450,7 @@
       "feature": "turn",
       "edge_y": "",
       "source": "reconstruction/evidence/rsp-cells.csv",
-      "status": "Three crossings on the drain return, separate east n spur. Stepped gate from MLJU.in1 via x19571\u201319624, controller-segments.csv, ring NCC 0.9128",
+      "status": "Three crossings on the drain return, separate east n spur. Stepped gate from MLJU.in1 via x19571–19624, controller-segments.csv, ring NCC 0.9128",
       "device_centers": "MLH8O_p3@18916,23545 MLH8O_n3@19058,23545"
     }
   ],
@@ -45988,6 +45973,21 @@
       "source": "reconstruction/evidence/east-pins.csv",
       "status": "proposed gate arm, interior assignment tentative, ring NCC 0.9501",
       "device_centers": "MLHBL_p2@18917,23365 MLHBL_n2@19027,23375"
+    },
+    {
+      "cell": "MLH4O",
+      "kind": "OAI21",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/MLB6_west",
+      "raw": "MLB6_west",
+      "x": "18616",
+      "y": "23970",
+      "feature": "turn",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Separate southern collar (18615,23366). Join to MLHBL.in2 under the rail provisional/inferred.",
+      "device_centers": "MLH4O_p1@18368,23975 MLH4O_n1@18478,23966"
     }
   ],
   "east/MLNC_n": [
@@ -46257,7 +46257,7 @@
       "feature": "turn",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.9513, proposed MJX via (19219,21728) and (19757,21726), continuity under stain at y22508\u201322768 inferred",
+      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.9513, proposed MJX via (19219,21728) and (19757,21726), continuity under stain at y22508–22768 inferred",
       "device_centers": "MLB1F_p1@20326,23780 MLB1F_n1@20423,23788"
     },
     {
@@ -50710,7 +50710,7 @@
       "feature": "central bar",
       "edge_y": "",
       "source": "reconstruction/evidence/rsp-junctions.csv",
-      "status": "inferred_across_obstruction Metal stain at x22460\u201322590 on y8892. Provisional/inferred straight continuation one pitch above NEUINV. No demonstrated pending latch.",
+      "status": "inferred_across_obstruction Metal stain at x22460–22590 on y8892. Provisional/inferred straight continuation one pitch above NEUINV. No demonstrated pending latch.",
       "device_centers": "MLHERI_p1@25511,7145 MLHERI_n1@25511,7284"
     },
     {
@@ -50932,7 +50932,7 @@
       "feature": "projected gate stripe / north bank",
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
-      "status": "inferred_across_obstruction, provisional/inferred x22460\u201322590 on the y8869 detector arm",
+      "status": "inferred_across_obstruction, provisional/inferred x22460–22590 on the y8869 detector arm",
       "device_centers": "S4N11883_p1@11922,6362 S4N11883_n1@11922,6254"
     },
     {
@@ -50968,7 +50968,7 @@
       "device_centers": "MLHAT_p2@18918,22891 MLHAT_n1@19028,22912 MLHAT_n2@19028,22881"
     },
     {
-      "cell": "MLHAY",
+      "cell": "MLHATI",
       "kind": "INV",
       "port": "in1",
       "direction": "in",
@@ -50976,11 +50976,11 @@
       "raw": "MLHA_t",
       "x": "18879",
       "y": "22819",
-      "feature": "turn",
+      "feature": "outer gate collar",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.8947",
-      "device_centers": "MLHAY_p1@18929,22780 MLHAY_n1@19039,22781"
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHATI_p1@18929,22811 MLHATI_n1@19039,22812"
     }
   ],
   "east/MLHA_l": [
@@ -51000,7 +51000,7 @@
       "device_centers": "MLHAL_p2@18918,22964 MLHAL_n1@19028,22943 MLHAL_n2@19028,22974"
     },
     {
-      "cell": "MLHAZ",
+      "cell": "MLHALI",
       "kind": "INV",
       "port": "in1",
       "direction": "in",
@@ -51008,11 +51008,11 @@
       "raw": "MLHA_l",
       "x": "18879",
       "y": "23044",
-      "feature": "turn",
+      "feature": "outer gate collar",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.9292",
-      "device_centers": "MLHAZ_p1@18929,23084 MLHAZ_n1@19039,23083"
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHALI_p1@18929,23052 MLHALI_n1@19039,23051"
     }
   ],
   "east/MLHA_upper": [
@@ -51030,6 +51030,38 @@
       "source": "reconstruction/evidence/rsp-outputs.csv",
       "status": "traced West arm terminates at the short spur before the channel. No second ring or east exit. Drain collars at 18888:22743 and 19065:22743, ring NCC 0.834",
       "device_centers": "MLHAY_p1@18929,22780 MLHAY_n1@19039,22781"
+    }
+  ],
+  "east/MLHAT_inv": [
+    {
+      "cell": "MLHAY",
+      "kind": "INV",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/MLHAT_inv",
+      "raw": "MLHAT_inv",
+      "x": "18995",
+      "y": "22789",
+      "feature": "center gate collar",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "traced from adjacent inset drain",
+      "device_centers": "MLHAY_p1@18929,22780 MLHAY_n1@19039,22781"
+    },
+    {
+      "cell": "MLHATI",
+      "kind": "INV",
+      "port": "out",
+      "direction": "out",
+      "net": "east/MLHAT_inv",
+      "raw": "MLHAT_inv",
+      "x": "18989",
+      "y": "22828",
+      "feature": "inset drain bridge",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHATI_p1@18929,22811 MLHATI_n1@19039,22812"
     }
   ],
   "east/MLHA_lower": [
@@ -51079,6 +51111,38 @@
       "device_centers": "MLHSB_p2@19814,7141 MLHSB_n2@19823,7242"
     }
   ],
+  "east/MLHAL_inv": [
+    {
+      "cell": "MLHAZ",
+      "kind": "INV",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/MLHAL_inv",
+      "raw": "MLHAL_inv",
+      "x": "18995",
+      "y": "23075",
+      "feature": "center gate collar",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "traced from adjacent inset drain",
+      "device_centers": "MLHAZ_p1@18929,23084 MLHAZ_n1@19039,23083"
+    },
+    {
+      "cell": "MLHALI",
+      "kind": "INV",
+      "port": "out",
+      "direction": "out",
+      "net": "east/MLHAL_inv",
+      "raw": "MLHAL_inv",
+      "x": "18989",
+      "y": "23037",
+      "feature": "inset drain bridge",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHALI_p1@18929,23052 MLHALI_n1@19039,23051"
+    }
+  ],
   "east/MLHB_t": [
     {
       "cell": "MLHBT",
@@ -51096,7 +51160,7 @@
       "device_centers": "MLHBT_p2@18917,23291 MLHBT_n1@19027,23312 MLHBT_n2@19027,23281"
     },
     {
-      "cell": "MLHBY",
+      "cell": "MLHBTI",
       "kind": "INV",
       "port": "in1",
       "direction": "in",
@@ -51104,11 +51168,11 @@
       "raw": "MLHB_t",
       "x": "18879",
       "y": "23220",
-      "feature": "turn",
+      "feature": "outer gate collar",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.9076",
-      "device_centers": "MLHBY_p1@18929,23182 MLHBY_n1@19039,23183"
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHBTI_p1@18928,23211 MLHBTI_n1@19038,23212"
     }
   ],
   "east/MLHB_l": [
@@ -51128,7 +51192,7 @@
       "device_centers": "MLHBL_p2@18917,23365 MLHBL_n1@19027,23344 MLHBL_n2@19027,23375"
     },
     {
-      "cell": "MLHBZ",
+      "cell": "MLHBLI",
       "kind": "INV",
       "port": "in1",
       "direction": "in",
@@ -51136,11 +51200,11 @@
       "raw": "MLHB_l",
       "x": "18879",
       "y": "23427",
-      "feature": "turn",
+      "feature": "outer gate collar",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.906",
-      "device_centers": "MLHBZ_p1@18929,23468 MLHBZ_n1@19039,23467"
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHBLI_p1@18928,23437 MLHBLI_n1@19038,23436"
     }
   ],
   "east/MLB6_track": [
@@ -51175,36 +51239,68 @@
       "device_centers": "MLHBRN_p2@19568,13300 MLHBRN_n2@19663,13299"
     }
   ],
-  "east/MLHB_lower": [
+  "east/MLHBT_inv": [
     {
-      "cell": "MLHBZ",
+      "cell": "MLHBY",
+      "kind": "INV",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/MLHBT_inv",
+      "raw": "MLHBT_inv",
+      "x": "18995",
+      "y": "23189",
+      "feature": "center gate collar",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "traced from adjacent inset drain",
+      "device_centers": "MLHBY_p1@18929,23182 MLHBY_n1@19039,23183"
+    },
+    {
+      "cell": "MLHBTI",
       "kind": "INV",
       "port": "out",
       "direction": "out",
-      "net": "east/MLHB_lower",
-      "raw": "MLHB_lower",
-      "x": "18887",
-      "y": "23504",
-      "feature": "turn",
+      "net": "east/MLHBT_inv",
+      "raw": "MLHBT_inv",
+      "x": "18989",
+      "y": "23228",
+      "feature": "inset drain bridge",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "proposed gate arm, interior assignment tentative, ring NCC 0.8373",
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHBTI_p1@18928,23211 MLHBTI_n1@19038,23212"
+    }
+  ],
+  "east/MLHBL_inv": [
+    {
+      "cell": "MLHBZ",
+      "kind": "INV",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/MLHBL_inv",
+      "raw": "MLHBL_inv",
+      "x": "18995",
+      "y": "23458",
+      "feature": "center gate collar",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "traced from adjacent inset drain",
       "device_centers": "MLHBZ_p1@18929,23468 MLHBZ_n1@19039,23467"
     },
     {
-      "cell": "MLH4O",
-      "kind": "OAI21",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/MLHB_lower",
-      "raw": "MLHB_lower",
-      "x": "18616",
-      "y": "23970",
-      "feature": "turn",
+      "cell": "MLHBLI",
+      "kind": "INV",
+      "port": "out",
+      "direction": "out",
+      "net": "east/MLHBL_inv",
+      "raw": "MLHBL_inv",
+      "x": "18989",
+      "y": "23420",
+      "feature": "inset drain bridge",
       "edge_y": "",
-      "source": "reconstruction/evidence/rsp-cells.csv",
-      "status": "Three crossings on the drain return, separate east n spur, ring NCC 0.9503",
-      "device_centers": "MLH4O_p1@18368,23975 MLH4O_n1@18478,23966"
+      "source": "inputs/scans",
+      "status": "traced on both metals and etched layer",
+      "device_centers": "MLHBLI_p1@18928,23437 MLHBLI_n1@19038,23436"
     }
   ],
   "east/MLHAR_n": [
@@ -51443,7 +51539,7 @@
     },
     {
       "cell": "S4SB20090",
-      "kind": "edge NOR",
+      "kind": "edge NAND",
       "port": "in2",
       "direction": "in",
       "net": "east/MLHZ_w",
@@ -51453,12 +51549,12 @@
       "feature": "paired edge gate",
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred paired edge gate",
+      "status": "Paired NAND with inset drain to adjacent NOR",
       "device_centers": "S4SB20090_p2@20112,7126 S4SB20090_n2@20117,7236"
     },
     {
       "cell": "S4SB20369",
-      "kind": "edge NOR",
+      "kind": "edge NAND",
       "port": "in2",
       "direction": "in",
       "net": "east/MLHZ_w",
@@ -51468,7 +51564,7 @@
       "feature": "paired edge gate",
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred paired edge gate",
+      "status": "Paired NAND with inset drain to adjacent NOR",
       "device_centers": "S4SB20369_p2@20391,7126 S4SB20369_n2@20396,7236"
     }
   ],
@@ -51740,7 +51836,7 @@
     },
     {
       "cell": "S4SB20369",
-      "kind": "edge NOR",
+      "kind": "edge NAND",
       "port": "in1",
       "direction": "in",
       "net": "east/MLHV_data",
@@ -51750,7 +51846,7 @@
       "feature": "paired edge gate",
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred paired edge gate",
+      "status": "Paired NAND with inset drain to adjacent NOR",
       "device_centers": "S4SB20369_p1@20372,7126 S4SB20369_n1@20365,7236"
     }
   ],
@@ -51834,7 +51930,7 @@
     },
     {
       "cell": "S4SB20090",
-      "kind": "edge NOR",
+      "kind": "edge NAND",
       "port": "in1",
       "direction": "in",
       "net": "east/MLHT_data",
@@ -51844,7 +51940,7 @@
       "feature": "paired edge gate",
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred paired edge gate",
+      "status": "Paired NAND with inset drain to adjacent NOR",
       "device_centers": "S4SB20090_p1@20093,7126 S4SB20090_n1@20086,7236"
     }
   ],
@@ -51892,69 +51988,69 @@
       "y": "7273",
       "feature": "turn",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "provisional/inferred to east RS arms / SRAM survey",
+      "source": "inputs/scans",
+      "status": "West control via y7029, (18672,6565) and (18236,5800). Final RS switch assignment provisional/inferred.",
       "device_centers": "MLHTY_p1@20489,7134 MLHTY_n1@20489,7244"
     },
     {
-      "cell": "RS4",
+      "cell": "RS0",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHT_out",
       "raw": "MLHT_out",
-      "x": "18929",
-      "y": "6588",
+      "x": "16197",
+      "y": "5894",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS4_driveA@19040,6405 RS4_driveB@18885,6405"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS0_driveA@16086,6402 RS0_driveB@16241,6402"
     },
     {
-      "cell": "RS5",
+      "cell": "RS1",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHT_out",
       "raw": "MLHT_out",
-      "x": "19490",
-      "y": "6588",
+      "x": "16762",
+      "y": "5895",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS5_driveA@19601,6405 RS5_driveB@19446,6405"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS1_driveA@16651,6403 RS1_driveB@16806,6403"
     },
     {
-      "cell": "RS6",
+      "cell": "RS2",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHT_out",
       "raw": "MLHT_out",
-      "x": "20055",
-      "y": "6587",
+      "x": "17326",
+      "y": "5896",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS6_driveA@20166,6404 RS6_driveB@20011,6404"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS2_driveA@17215,6404 RS2_driveB@17370,6404"
     },
     {
-      "cell": "RS7",
+      "cell": "RS3",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHT_out",
       "raw": "MLHT_out",
-      "x": "20619",
-      "y": "6588",
+      "x": "17891",
+      "y": "5897",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS7_driveA@20730,6405 RS7_driveB@20575,6405"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS3_driveA@17780,6405 RS3_driveB@17935,6405"
     }
   ],
   "east/MLHV_n": [
@@ -52001,69 +52097,69 @@
       "y": "7276",
       "feature": "turn",
       "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "provisional/inferred to west RS arms / SRAM survey",
+      "source": "inputs/scans",
+      "status": "East control via y7005, (18596,6819) and (18596,5627). Final RS switch assignment provisional/inferred.",
       "device_centers": "MLHVY_p1@20737,7135 MLHVY_n1@20737,7245"
     },
     {
-      "cell": "RS0",
+      "cell": "RS4",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHV_out",
       "raw": "MLHV_out",
-      "x": "16197",
-      "y": "5894",
+      "x": "18929",
+      "y": "6588",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS0_driveA@16086,6402 RS0_driveB@16241,6402"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS4_driveA@19040,6405 RS4_driveB@18885,6405"
     },
     {
-      "cell": "RS1",
+      "cell": "RS5",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHV_out",
       "raw": "MLHV_out",
-      "x": "16762",
-      "y": "5895",
+      "x": "19490",
+      "y": "6588",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS1_driveA@16651,6403 RS1_driveB@16806,6403"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS5_driveA@19601,6405 RS5_driveB@19446,6405"
     },
     {
-      "cell": "RS2",
+      "cell": "RS6",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHV_out",
       "raw": "MLHV_out",
-      "x": "17326",
-      "y": "5896",
+      "x": "20055",
+      "y": "6587",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS2_driveA@17215,6404 RS2_driveB@17370,6404"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS6_driveA@20166,6404 RS6_driveB@20011,6404"
     },
     {
-      "cell": "RS3",
+      "cell": "RS7",
       "kind": "sense lane",
       "port": "in9",
       "direction": "in",
       "net": "east/MLHV_out",
       "raw": "MLHV_out",
-      "x": "17891",
-      "y": "5897",
+      "x": "20619",
+      "y": "6588",
       "feature": "lane strobe, phase inferred",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred lane strobe, phase inferred",
-      "device_centers": "RS3_driveA@17780,6405 RS3_driveB@17935,6405"
+      "source": "inputs/scans",
+      "status": "Provisional/inferred write switch based on the side of the row control and precharge bank",
+      "device_centers": "RS7_driveA@20730,6405 RS7_driveB@20575,6405"
     }
   ],
   "east/MLHBR_and": [
@@ -67638,6 +67734,53 @@
       "device_centers": "MXJ_p1@25786,5539 MXJ_n1@25785,5649"
     }
   ],
+  "east/MD5_input": [
+    {
+      "cell": "MD5N",
+      "kind": "NAND2",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/MD5_input",
+      "raw": "MD5_input",
+      "x": "16118",
+      "y": "12912",
+      "feature": "turn",
+      "edge_y": "",
+      "source": "reconstruction/evidence/east-pins.csv",
+      "status": "candidate row control, from SM5 core contact at (4593,12747)",
+      "device_centers": "MD5N_p2@16455,12927 MD5N_n2@16556,12936"
+    },
+    {
+      "cell": "MXQ",
+      "kind": "OAI21",
+      "port": "in3",
+      "direction": "in",
+      "net": "east/MD5_input",
+      "raw": "MD5_input",
+      "x": "25600",
+      "y": "5400",
+      "feature": "turn",
+      "edge_y": "",
+      "source": "reconstruction/evidence/east-pins.csv",
+      "status": "Fifth lane from MD5 via etched step (16122,9853) to (16334,9852)",
+      "device_centers": "MXQ_p3@25600,5530 MXQ_n3@25600,5672"
+    },
+    {
+      "cell": "MXG",
+      "kind": "AOI21",
+      "port": "in2",
+      "direction": "in",
+      "net": "east/MD5_input",
+      "raw": "MD5_input",
+      "x": "25945",
+      "y": "5399",
+      "feature": "turn",
+      "edge_y": "",
+      "source": "reconstruction/evidence/east-pins.csv",
+      "status": "Fifth lane from MD5 via etched step (16122,9853) to (16334,9852)",
+      "device_centers": "MXG_p2@25948,5530 MXG_n2@25955,5656"
+    }
+  ],
   "east/MX_local2": [
     {
       "cell": "MXI",
@@ -69094,23 +69237,6 @@
       "source": "reconstruction/src/rcp.py",
       "status": "conditional series pair, channel type inferred",
       "device_centers": "MD4Q2_n1@16866,12804"
-    }
-  ],
-  "east/MD5_input": [
-    {
-      "cell": "MD5N",
-      "kind": "NAND2",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/MD5_input",
-      "raw": "MD5_input",
-      "x": "16118",
-      "y": "12912",
-      "feature": "turn",
-      "edge_y": "",
-      "source": "reconstruction/evidence/east-pins.csv",
-      "status": "candidate row control, from SM5 core contact at (4593,12747)",
-      "device_centers": "MD5N_p2@16455,12927 MD5N_n2@16556,12936"
     }
   ],
   "east/MD5_n": [
@@ -81060,7 +81186,7 @@
       "feature": "projected elbow",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "offset estimated from etched x8989, y9003\u20139014, no metal via assumed",
+      "status": "offset estimated from etched x8989, y9003–9014, no metal via assumed",
       "device_centers": "PHKJ_p1@24202,24949 PHKJ_n1@24312,24950"
     },
     {
@@ -81075,7 +81201,7 @@
       "feature": "projected elbow",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "offset estimated from etched x8989, y9003\u20139014, no metal via assumed",
+      "status": "offset estimated from etched x8989, y9003–9014, no metal via assumed",
       "device_centers": "PHKR_p2@25088,24888 PHKR_n2@25198,24880"
     }
   ],
@@ -81363,7 +81489,7 @@
       "feature": "projected elbow",
       "edge_y": "",
       "source": "reconstruction/evidence/east-pins.csv",
-      "status": "tentative via etched x8971 rows 8407\u20138432, proposed PHLI via etched row 8407",
+      "status": "tentative via etched x8971 rows 8407–8432, proposed PHLI via etched row 8407",
       "device_centers": "PH5N_p3@25081,23288 PH5N_n3@25191,23298"
     }
   ],
@@ -86280,21 +86406,6 @@
       "device_centers": "JB15195_16219_p1@15358,16264 JB15195_16219_n1@15248,16264"
     },
     {
-      "cell": "S4E5374",
-      "kind": "paired storage",
-      "port": "hi",
-      "direction": "in",
-      "net": "east/JB15195_16219_out",
-      "raw": "S4E5374_control",
-      "x": "21609",
-      "y": "5545",
-      "feature": "West contact from (21484,5545) under the supply rail. First storage drain assignment retracted",
-      "edge_y": "",
-      "source": "inputs/scans",
-      "status": "provisional/inferred input at storage boundary, internal gate order unresolved",
-      "device_centers": ""
-    },
-    {
       "cell": "NE25450_7451",
       "kind": "INV",
       "port": "in1",
@@ -86398,6 +86509,21 @@
       "source": "inputs/scans",
       "status": "traced southbound arm, local gate assignment provisional/inferred",
       "device_centers": "NEL2_p4@25296,7521 NEL2_n3@25264,7640"
+    },
+    {
+      "cell": "S4E5374",
+      "kind": "paired storage",
+      "port": "in4",
+      "direction": "in",
+      "net": "east/JB15195_16219_out",
+      "raw": "S4E5374_control",
+      "x": "21578",
+      "y": "5594",
+      "feature": "West gate arm below first drain",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Underpass from (21484,5545), provisional/inferred lower data gate assignment",
+      "device_centers": "S4E5374_second_p5@21631,5601 S4E5374_second_n5@21730,5601"
     }
   ],
   "east/JB16380_9894_out": [
@@ -89013,7 +89139,7 @@
     },
     {
       "cell": "S4S17530",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "out",
       "direction": "out",
       "net": "east/RAM_sel3",
@@ -89338,7 +89464,7 @@
     },
     {
       "cell": "S4S17340",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "out",
       "direction": "out",
       "net": "east/RAM_sel2",
@@ -97103,7 +97229,7 @@
     },
     {
       "cell": "S4S17340",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in1",
       "direction": "in",
       "net": "east/RIB_local",
@@ -97118,7 +97244,7 @@
     },
     {
       "cell": "S4S17530",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in4",
       "direction": "in",
       "net": "east/RIB_local",
@@ -97455,7 +97581,7 @@
   "east/S4S17926_out": [
     {
       "cell": "S4S17340",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in2",
       "direction": "in",
       "net": "east/S4S17926_out",
@@ -97487,7 +97613,7 @@
   "east/S4S18898_out": [
     {
       "cell": "S4S17340",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in3",
       "direction": "in",
       "net": "east/S4S18898_out",
@@ -97519,7 +97645,7 @@
   "east/S4S19022_out": [
     {
       "cell": "S4S17530",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in2",
       "direction": "in",
       "net": "east/S4S19022_out",
@@ -97551,7 +97677,7 @@
   "east/S4S18050_out": [
     {
       "cell": "S4S17530",
-      "kind": "AOI22 restored",
+      "kind": "AO22",
       "port": "in3",
       "direction": "in",
       "net": "east/S4S18050_out",
@@ -97645,7 +97771,7 @@
     },
     {
       "cell": "S4SB20090",
-      "kind": "edge NOR",
+      "kind": "edge NAND",
       "port": "out",
       "direction": "out",
       "net": "east/S4SB20090_out",
@@ -97655,8 +97781,8 @@
       "feature": "inset bridge",
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred inset bridge",
-      "device_centers": "S4SB20090_n1@20086,7236 S4SB20090_p2@20112,7126 S4SB20090_n2@20117,7236"
+      "status": "Paired NAND with inset drain to adjacent NOR",
+      "device_centers": "S4SB20090_p1@20093,7126 S4SB20090_p2@20112,7126 S4SB20090_n2@20117,7236"
     }
   ],
   "east/S4SB20369_out": [
@@ -97677,7 +97803,7 @@
     },
     {
       "cell": "S4SB20369",
-      "kind": "edge NOR",
+      "kind": "edge NAND",
       "port": "out",
       "direction": "out",
       "net": "east/S4SB20369_out",
@@ -97687,8 +97813,8 @@
       "feature": "inset bridge",
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred inset bridge",
-      "device_centers": "S4SB20369_n1@20365,7236 S4SB20369_p2@20391,7126 S4SB20369_n2@20396,7236"
+      "status": "Paired NAND with inset drain to adjacent NOR",
+      "device_centers": "S4SB20369_p1@20372,7126 S4SB20369_p2@20391,7126 S4SB20369_n2@20396,7236"
     }
   ],
   "east/S4N5323_out": [
@@ -98647,8 +98773,8 @@
       "y": "6355",
       "feature": "gate stripe / north-cuts",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
+      "source": "inputs/scans",
+      "status": "Gate contacts at (7256,6125) and (7256,6478). Return via x7395 provisional/inferred.",
       "device_centers": "S4N7173_p3@7256,6355 S4N7173_n3@7256,6246"
     },
     {
@@ -99150,21 +99276,6 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred shared gate line",
       "device_centers": "S4N8152_p2@8215,6355 S4N8152_n2@8215,6246"
-    },
-    {
-      "cell": "S4N9197",
-      "kind": "NAND2",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4N8410_out",
-      "raw": "S4N9197_in1",
-      "x": "9220",
-      "y": "6355",
-      "feature": "gate stripe / north-cuts",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4N9197_p1@9220,6355 S4N9197_n1@9220,6246"
     }
   ],
   "east/S4N8306_out": [
@@ -99359,20 +99470,50 @@
       "device_centers": "S4N8920_p1@8939,6359 S4N8920_n1@8931,6249"
     }
   ],
-  "east/S4N9319_out": [
+  "east/S4M8430_out": [
+    {
+      "cell": "S4M8659",
+      "kind": "NAND2",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/S4M8430_out",
+      "raw": "S4M8659_in1",
+      "x": "8667",
+      "y": "6853",
+      "feature": "projected gate stripe / north bank",
+      "edge_y": "",
+      "source": "reconstruction/src/stage4.py",
+      "status": "provisional/inferred via rim-feeds.csv",
+      "device_centers": "S4M8659_p2@8667,6853 S4M8659_n2@8668,6948"
+    },
+    {
+      "cell": "S4M8430",
+      "kind": "AOI31",
+      "port": "out",
+      "direction": "out",
+      "net": "east/S4M8430_out",
+      "raw": "S4M8430_out",
+      "x": "8578",
+      "y": "6858",
+      "feature": "drain return",
+      "edge_y": "",
+      "source": "reconstruction/src/stage4.py",
+      "status": "ambiguous, provisional/inferred drain return",
+      "device_centers": "S4M8430_p1@8562,6837 S4M8430_n1@8562,6945 S4M8430_n2@8531,6945"
+    },
     {
       "cell": "S4N8792",
       "kind": "NAND4",
       "port": "in1",
       "direction": "in",
-      "net": "east/S4N9319_out",
+      "net": "east/S4M8430_out",
       "raw": "S4N8792_in1",
       "x": "8907",
       "y": "6353",
       "feature": "projected gate stripe / north bank",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred shared gate line",
+      "source": "inputs/scans",
+      "status": "Shared y6618 arm, separate from y6524 metal. Provisional/inferred source at x8470 end collar.",
       "device_centers": "S4N8792_p4@8907,6353 S4N8792_n4@8899,6231"
     },
     {
@@ -99380,45 +99521,45 @@
       "kind": "NAND4",
       "port": "in1",
       "direction": "in",
-      "net": "east/S4N9319_out",
+      "net": "east/S4M8430_out",
       "raw": "S4N9009_in1",
       "x": "9124",
       "y": "6353",
       "feature": "projected gate stripe / north bank",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
+      "source": "inputs/scans",
+      "status": "Shared y6618 arm, separate from y6524 metal. Provisional/inferred source at x8470 end collar.",
       "device_centers": "S4N9009_p4@9124,6353 S4N9009_n4@9116,6231"
-    },
-    {
-      "cell": "S4N9319",
-      "kind": "NOR4",
-      "port": "out",
-      "direction": "out",
-      "net": "east/S4N9319_out",
-      "raw": "S4N9319_out",
-      "x": "9343",
-      "y": "6393",
-      "feature": "drain collar",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred from bank return",
-      "device_centers": "S4N9319_p4@9367,6347 S4N9319_n1@9443,6250 S4N9319_n2@9412,6250 S4N9319_n3@9381,6250 S4N9319_n4@9351,6250"
     },
     {
       "cell": "S4N8680",
       "kind": "NAND3",
       "port": "in3",
       "direction": "in",
-      "net": "east/S4N9319_out",
+      "net": "east/S4M8430_out",
       "raw": "S4N8680_in3",
       "x": "8691",
       "y": "6355",
       "feature": "gate stripe / north-cuts",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
+      "source": "inputs/scans",
+      "status": "Shared y6618 arm, separate from y6524 metal. Provisional/inferred source at x8470 end collar.",
       "device_centers": "S4N8680_p3@8691,6355 S4N8680_n3@8691,6246"
+    },
+    {
+      "cell": "S4N9197",
+      "kind": "NAND2",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/S4M8430_out",
+      "raw": "S4N9197_in1",
+      "x": "9220",
+      "y": "6355",
+      "feature": "gate stripe / north-cuts",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Shared y6618 arm, separate from y6524 metal. Provisional/inferred source at x8470 end collar.",
+      "device_centers": "S4N9197_p1@9220,6355 S4N9197_n1@9220,6246"
     }
   ],
   "east/S4MB10830_out": [
@@ -99592,6 +99733,38 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred via rim-feeds.csv",
       "device_centers": "S4M8430_p3@8501,6837 S4M8430_n3@8501,6945"
+    }
+  ],
+  "east/S4N9319_out": [
+    {
+      "cell": "S4N9319",
+      "kind": "NOR4",
+      "port": "out",
+      "direction": "out",
+      "net": "east/S4N9319_out",
+      "raw": "S4N9319_out",
+      "x": "9343",
+      "y": "6393",
+      "feature": "drain collar",
+      "edge_y": "",
+      "source": "reconstruction/src/stage4.py",
+      "status": "provisional/inferred from bank return",
+      "device_centers": "S4N9319_p4@9367,6347 S4N9319_n1@9443,6250 S4N9319_n2@9412,6250 S4N9319_n3@9381,6250 S4N9319_n4@9351,6250"
+    },
+    {
+      "cell": "S4NB7504",
+      "kind": "AOI411",
+      "port": "in3",
+      "direction": "in",
+      "net": "east/S4N9319_out",
+      "raw": "S4NB7504_in3",
+      "x": "7604",
+      "y": "6355",
+      "feature": "stepped gate",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Metal from x9333 to collar (7603,6524)",
+      "device_centers": "S4NB7504_p2@7604,6355 S4NB7504_n2@7588,6246"
     }
   ],
   "east/S4N9267_out": [
@@ -100846,18 +101019,18 @@
     },
     {
       "cell": "S4NB7504",
-      "kind": "stepped comb",
-      "port": "in3",
+      "kind": "AOI411",
+      "port": "in6",
       "direction": "in",
       "net": "east/S4M7741_out",
-      "raw": "S4NB7504_in3",
-      "x": "7604",
+      "raw": "S4NB7504_in6",
+      "x": "7511",
       "y": "6355",
-      "feature": "stepped gate",
+      "feature": "isolated end gate",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4NB7504_p2@7604,6355 S4NB7504_n2@7588,6246"
+      "source": "inputs/scans",
+      "status": "West stripe via y6618, end order inferred",
+      "device_centers": "S4NB7504_p5@7511,6355 S4NB7504_n5@7511,6246"
     }
   ],
   "east/S4M7783_out": [
@@ -100907,38 +101080,6 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred from bank return",
       "device_centers": "S4M8659_p1@8698,6853 S4M8659_p2@8667,6853 S4M8659_n1@8689,6948"
-    }
-  ],
-  "east/S4M8430_out": [
-    {
-      "cell": "S4M8659",
-      "kind": "NAND2",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4M8430_out",
-      "raw": "S4M8659_in1",
-      "x": "8667",
-      "y": "6853",
-      "feature": "projected gate stripe / north bank",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4M8659_p2@8667,6853 S4M8659_n2@8668,6948"
-    },
-    {
-      "cell": "S4M8430",
-      "kind": "AOI31",
-      "port": "out",
-      "direction": "out",
-      "net": "east/S4M8430_out",
-      "raw": "S4M8430_out",
-      "x": "8578",
-      "y": "6858",
-      "feature": "drain return",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "ambiguous, provisional/inferred drain return",
-      "device_centers": "S4M8430_p1@8562,6837 S4M8430_n1@8562,6945 S4M8430_n2@8531,6945"
     }
   ],
   "east/S4M8659_in2": [
@@ -101842,6 +101983,21 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred via compare input branch",
       "device_centers": "S4M7939_p3@7999,6837 S4M7939_n3@7999,6945"
+    },
+    {
+      "cell": "S4M8038",
+      "kind": "NOR2",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/S4EB4860_in1",
+      "raw": "S4M8038_in1",
+      "x": "8052",
+      "y": "6837",
+      "feature": "gate stripe / north-cuts",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Short west bridge to x7997 on y6889, gate assignment provisional/inferred",
+      "device_centers": "S4M8038_p1@8052,6837 S4M8038_n1@8052,6945"
     }
   ],
   "east/S4EB4860_in2": [
@@ -104200,7 +104356,7 @@
     },
     {
       "cell": "S4NB7504",
-      "kind": "stepped comb",
+      "kind": "AOI411",
       "port": "in2",
       "direction": "in",
       "net": "east/S4N6020_in1",
@@ -104277,7 +104433,7 @@
     },
     {
       "cell": "S4NB7504",
-      "kind": "stepped comb",
+      "kind": "AOI411",
       "port": "out",
       "direction": "out",
       "net": "east/S4NB7504_out",
@@ -104288,7 +104444,7 @@
       "edge_y": "",
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred paired collars",
-      "device_centers": "S4NB7504_p0@7542,6355 S4NB7504_n0@7542,6246 S4NB7504_n1@7565,6246"
+      "device_centers": "S4NB7504_n0@7542,6246 S4NB7504_n1@7565,6246 S4NB7504_p5@7511,6355 S4NB7504_n5@7511,6246"
     }
   ],
   "east/S4N7442_out": [
@@ -104308,21 +104464,6 @@
       "device_centers": "S4N7442_p1@7481,6355 S4N7442_n1@7481,6246"
     },
     {
-      "cell": "S4M8038",
-      "kind": "NOR2",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4N7442_out",
-      "raw": "S4M8038_in1",
-      "x": "8052",
-      "y": "6837",
-      "feature": "gate stripe / north-cuts",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4M8038_p1@8052,6837 S4M8038_n1@8052,6945"
-    },
-    {
       "cell": "S4NB7705",
       "kind": "folded pair",
       "port": "in2",
@@ -104336,6 +104477,21 @@
       "source": "reconstruction/src/stage4.py",
       "status": "provisional/inferred via rim-feeds.csv",
       "device_centers": "S4NB7705_bp5@7718,6355 S4NB7705_bn5@7718,6246"
+    },
+    {
+      "cell": "S4MB8119",
+      "kind": "folded pair",
+      "port": "in2",
+      "direction": "in",
+      "net": "east/S4N7442_out",
+      "raw": "S4MB8119_in2",
+      "x": "8136",
+      "y": "6836",
+      "feature": "data finger / folded pair",
+      "edge_y": "",
+      "source": "inputs/scans",
+      "status": "Turn at (8052,6618) to folded input via y6688, provisional/inferred",
+      "device_centers": "S4MB8119_bp5@8136,6836 S4MB8119_bn5@8136,6940"
     }
   ],
   "east/S4NB7705_out": [
@@ -104388,7 +104544,7 @@
     },
     {
       "cell": "S4NB7504",
-      "kind": "stepped comb",
+      "kind": "AOI411",
       "port": "in5",
       "direction": "in",
       "net": "east/S4N7976_out",
@@ -104558,21 +104714,6 @@
       "source": "reconstruction/src/stage4.py",
       "status": "ambiguous, provisional/inferred end collar / folded pair",
       "device_centers": "S4MB7034_ap1@7349,6836 S4MB7034_an1@7349,6940"
-    },
-    {
-      "cell": "S4NB7504",
-      "kind": "stepped comb",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4MB7034_out",
-      "raw": "S4NB7504_in1",
-      "x": "7542",
-      "y": "6355",
-      "feature": "isolated end gate",
-      "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4NB7504_p0@7542,6355 S4NB7504_n0@7542,6246"
     }
   ],
   "east/S4M8724_out": [
@@ -105223,18 +105364,18 @@
     },
     {
       "cell": "S4NB7504",
-      "kind": "stepped comb",
-      "port": "in4",
+      "kind": "AOI411",
+      "port": "in1",
       "direction": "in",
       "net": "east/S4M7895_out",
-      "raw": "S4NB7504_in4",
-      "x": "7635",
+      "raw": "S4NB7504_in1",
+      "x": "7542",
       "y": "6355",
-      "feature": "stepped gate",
+      "feature": "isolated end gate",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4NB7504_p3@7635,6355 S4NB7504_n3@7611,6246"
+      "source": "inputs/scans",
+      "status": "Adjacent end finger via y6594",
+      "device_centers": "S4NB7504_p0@7542,6355 S4NB7504_n0@7542,6246"
     }
   ],
   "east/S4M8038_in2": [
@@ -105286,19 +105427,19 @@
       "device_centers": "S4M8038_p1@8052,6837 S4M8038_n1@8052,6945 S4M8038_n2@8083,6945"
     },
     {
-      "cell": "S4MB8119",
-      "kind": "folded pair",
-      "port": "in2",
+      "cell": "S4NB7504",
+      "kind": "AOI411",
+      "port": "in4",
       "direction": "in",
       "net": "east/S4M8038_out",
-      "raw": "S4MB8119_in2",
-      "x": "8136",
-      "y": "6836",
-      "feature": "data finger / folded pair",
+      "raw": "S4NB7504_in4",
+      "x": "7635",
+      "y": "6355",
+      "feature": "stepped gate",
       "edge_y": "",
-      "source": "reconstruction/src/stage4.py",
-      "status": "provisional/inferred via rim-feeds.csv",
-      "device_centers": "S4MB8119_bp5@8136,6836 S4MB8119_bn5@8136,6940"
+      "source": "inputs/scans",
+      "status": "Upper underpass to x8016 then east at y6709, provisional/inferred",
+      "device_centers": "S4NB7504_p3@7635,6355 S4NB7504_n3@7611,6246"
     }
   ],
   "east/S4M9568_out": [
@@ -106006,7 +106147,7 @@
       "feature": "outer drain to core / phase3a-routes",
       "edge_y": "",
       "source": "reconstruction/src/stage3.py",
-      "status": "inferred_across_obstruction x22460\u201322590 y8860\u20138970, provisional/inferred straight continuation, IRQ function open",
+      "status": "inferred_across_obstruction x22460–22590 y8860–8970, provisional/inferred straight continuation, IRQ function open",
       "device_centers": "NEUINV_p1@24672,7270 NEUINV_n1@24672,7160"
     }
   ],
@@ -106055,7 +106196,7 @@
       "feature": "outer drain to core / phase3a-routes",
       "edge_y": "",
       "source": "reconstruction/src/stage3.py",
-      "status": "inferred_across_obstruction x22460\u201322590 y8860\u20138970, provisional/inferred straight continuation, IRQ function open",
+      "status": "inferred_across_obstruction x22460–22590 y8860–8970, provisional/inferred straight continuation, IRQ function open",
       "device_centers": "NELINV_p1@24680,7626 NELINV_n1@24680,7516"
     }
   ],

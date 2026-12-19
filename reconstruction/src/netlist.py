@@ -583,7 +583,7 @@ for r in plane_paths:
 sv+='endmodule\n'
 sv+=render('upper_mode_receiver',{c for c,p in pin if c.startswith('MX') and c not in mx_bank},
  'input wire z,a,b,d,en,data,arm,output wire y,enable,active',
- dict(WXI_raw='z',MX_a='a',MX_b='b',MX_d='d',MX_enable2='en',MX_data='data',MX_arm='arm'),
+ dict(MD5_input='z',MX_a='a',MX_b='b',MX_d='d',MX_enable2='en',MX_data='data',MX_arm='arm'),
  dict(MX_out='y',MX_enable1='enable',MX_local3='active'))
 sv+=render('west_repeaters',('WD','WR'),'input wire src,d2,d4,output wire shared,wd0,wn,row_line,w2,w3,w4',
            dict(WD2_in='src',WR2_in='d2',WR4_in='d4'),
@@ -762,6 +762,9 @@ sv+='endmodule\n'
 sv+='module ml_ram_arms(input wire [7:0] q, output wire [7:0] arms);\n'
 latch_bits={pin[f'MLV{i}L','hi']:8-i for i in range(1,9)}
 for r in _mem['ram_groups']:
+ lane='RS'+r['group']
+ for field,port in (('writeEnable','in9'),('readEnable','in7'),('readEnableN','in8')):
+  assert r[field]==pin[lane,port], (lane,field)
  bit=latch_bits[pin[r['latch'],'hi']]
  sv+=f" assign arms[{r['group']}] = q[{bit}];\n"
 sv+='endmodule\n'
@@ -940,20 +943,20 @@ sv+=render('ri_bank',rib,'input wire top,base,input wire [4:0] b,c,output wire [
 ml_rc={'MLRCN','MLRCY'}
 ml_ids-=ml_rc
 sv+=render('ml_bank_control',ml_rc,'input wire d6,side,output wire bank_l,bank_r',
- dict(MH6_d='d6',MLHAR_side='side'),dict(WY_ROM_L='bank_l',WY_ROM_R='bank_r'))
+ dict(MH6_d='d6',MLHB_lower='side'),dict(WY_ROM_L='bank_l',WY_ROM_R='bank_r'))
 ml_hf={'MLHFN','MLHFY','MLHFI','MLHRI'}
 ml_ids-=ml_hf
 sv+=render('ml_hf',ml_hf,'input wire n7,west,output wire nand_n,result,rom_bus,restored',
  dict(WY_N7='n7',MLHBR_and='west'),dict(MLHF_n='nand_n',MLHF_out='result',MLHF_bus='rom_bus',MLHF_return='restored'))
 ml_hb={'MLHBRN','MLHBRY','MLHBUN','MLHBUY'}
 ml_ids-=ml_hb
-sv+=render('ml_hb',ml_hb,'input wire by_n,x,side,output wire nand_n,west,nor_n,result',
- dict(MLB6_track='by_n',MB_x='x',MLHAR_side='side'),
+sv+=render('ml_hb',ml_hb,'input wire by_sel,x,side,output wire nand_n,west,nor_n,result',
+ dict(MLB6_track='by_sel',MB_x='x',MLHB_lower='side'),
  dict(MLHBR_n='nand_n',MLHBR_and='west',MLHBU_n='nor_n',MLHBU_out='result'))
 ml_har={'MLHARN','MLHARY'}
 ml_ids-=ml_har
-sv+=render('ml_har',ml_har,'input wire az_n,side,output wire mid,result',
- dict(MLHA_lower='az_n',MLHAR_side='side'),dict(MLHAR_n='mid',MLHAR_out='result'))
+sv+=render('ml_har',ml_har,'input wire az_sel,side,output wire mid,result',
+ dict(MLHA_lower='az_sel',MLHB_lower='side'),dict(MLHAR_n='mid',MLHAR_out='result'))
 ml_hd={'MLHDT','MLHDV'}
 ml_ids-=ml_hd
 sv+=render('ml_hd',ml_hd,'input wire common,t,v,output wire north,west',
@@ -966,7 +969,7 @@ sv+=render('ml_tv',ml_tv,'input wire arm,sel,hz,far_w,inv,t,v,output wire yt,yv'
 ml_hs={'MLHSA','MLHSB','MLHSI'}
 ml_ids-=ml_hs
 sv+=render('ml_hs',ml_hs,'input wire side,az,sel,output wire as_n,az_n,inv',
- dict(MLHAR_side='side',MLHA_lower='az',MLHZ_e='sel'),
+ dict(MLHB_lower='side',MLHA_lower='az',MLHZ_e='sel'),
  dict(MLHS_as_n='as_n',MLHS_az_n='az_n',MLHZ_w='inv'))
 ml_hz={'MLHZA','MLHZY'}
 ml_ids-=ml_hz
@@ -977,14 +980,14 @@ ml_hr={'MLHRN','MLHRY'}
 ml_ids-=ml_hr
 sv+=render('ml_hr',ml_hr,'input wire mb_y,nonempty,output wire nor_n,approach',
  dict(MB_y='mb_y',MLH9_busy='nonempty'),dict(MLHR_n='nor_n',WY_N7='approach'))
-ml_hdecode={'MLH'+bank+gate for bank in 'AB' for gate in 'TLYZ'}
+ml_hdecode={'MLH'+bank+gate for bank in 'AB' for gate in ('T','L','TI','LI','Y','Z')}
 ml_ids-=ml_hdecode
-sv+=render('ml_hdecode',ml_hdecode,'input wire a,b,zero,nzero,output wire [3:0] lines_n',
+sv+=render('ml_hdecode',ml_hdecode,'input wire a,b,zero,nzero,output wire [3:0] lines',
  dict(MLHX_a='a',MLHX_b='b',MLBI_w='zero',MLB6_west='nzero'),
- dict(MLHA_upper='lines_n[0]',MLHA_lower='lines_n[1]',MLB6_track='lines_n[2]',MLHB_lower='lines_n[3]'))
+ dict(MLHA_upper='lines[0]',MLHA_lower='lines[1]',MLB6_track='lines[2]',MLHB_lower='lines[3]'))
 ml_ids.remove('MLH4O')
-sv+=render('ml_h4_feedback',{'MLH4O'},'input wire bz,hold,q4n,output wire west',
- dict(MLHB_lower='bz',MLJ_1='hold',MH4_qn='q4n'),dict(MH_w='west'))
+sv+=render('ml_h4_feedback',{'MLH4O'},'input wire nzero,hold,q4n,output wire west',
+ dict(MLB6_west='nzero',MLJ_1='hold',MH4_qn='q4n'),dict(MH_w='west'))
 ml_hphase={'MLH8O','MLHXA','MLHXB'}
 ml_ids-=ml_hphase
 sv+=render('ml_hphase',ml_hphase,'input wire m0,m1,qual,s4,ns4,either,output wire feed,a,b',

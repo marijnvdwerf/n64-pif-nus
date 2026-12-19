@@ -2428,11 +2428,11 @@ west_products rows(factors,product,bar);
 wire [4:0] picked; wire [7:3] wh;
 wire [5:2] unused_y,unused_n;
 wire wxn,wxy,wxi;
-reg mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm;
+reg md5_row,mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm;
 wire mx_y,mx_enable,mx_active;
-upper_mode_receiver upper(wxi,mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm,mx_y,mx_enable,mx_active);
+upper_mode_receiver upper(md5_row,mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm,mx_y,mx_enable,mx_active);
 wire pass_data=mx_data & mx_en;
-wire board_result=(mx_a|mx_b) ? (~mx_arm & (mx_data | ~mx_b)) : (pass_data | (mx_d & ~mx_arm));
+wire selected_result=(mx_a|mx_b) ? (~mx_arm & (mx_data | ~mx_b)) : (pass_data | (mx_d & ~mx_arm));
 reg mb_feed,mb_a,mb_b,mb_u,mb_v;
 wire mb_aux;
 wa_control mb_control(mb_u,mb_v,,,,mb_aux);
@@ -3653,18 +3653,18 @@ initial begin
   end
   $display("PASS four products and three shared tracks, 256 patterns, conditional one-hot subset");
   mx_changes=0;
-  for(j=0;j<256;j=j+1) begin
-    {mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm,factors[1:0]}=j;
+  for(j=0;j<512;j=j+1) begin
+    {mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm,md5_row,factors[1:0]}=j;
     factors[3:2]=~factors[1:0];
     #3;
-    if(wxi!==~factors[1] || mx_enable!==(factors[1] | ~(mx_a|mx_b)) ||
-       mx_active!==(~factors[1] & (mx_a|mx_b|mx_d)) ||
-       mx_y!==(factors[1] ? pass_data : board_result))
+    if(wxi!==~factors[1] || mx_enable!==(~md5_row | ~(mx_a|mx_b)) ||
+       mx_active!==(md5_row & (mx_a|mx_b|mx_d)) ||
+       mx_y!==(md5_row ? selected_result : pass_data))
       $fatal(1,"Upper receiver or mode input mismatch %d",j);
-    if(j[1:0]==0 && mx_y!=pass_data) mx_changes=mx_changes+1;
+    if(j[2:0]==4 && mx_y!=pass_data) mx_changes=mx_changes+1;
   end
   if(mx_changes!=19) $fatal(1,"Upper receiver difference count %d",mx_changes);
-  $display("PASS WX to MX receiver, 256 words, pin 10 changes output in 19 of 64 local settings");
+  $display("PASS MD5 to MX receiver, 512 words independent of both straps, MD5 changes output in 19 of 64 local settings");
   // Drive the two mirrored C1s through the same buffer and WAC as MB.
   for(j=0;j<64;j=j+1) begin
     mb_u=1; mb_v=1; mb_feed=0; mc_d=j[5:4]; #3;
@@ -3774,10 +3774,10 @@ initial begin
   mb_a=1; mb_b=1; mb_u=1; mb_v=1;
   for(j=0;j<256;j=j+1) begin
     mb_feed=0;
-    {mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm,factors[1:0]}=j;
+    {mx_a,mx_b,mx_d,mx_en,mx_data,mx_arm,md5_row,factors[0]}=j;
     factors[3:2]=~factors[1:0];
     #3;
-    mb_expected=factors[1] ? pass_data : board_result;
+    mb_expected=md5_row ? selected_result : pass_data;
     if(mb_clk!==0 || mb_cp!==0 || mb_cn!==3 || mb_mx!=={2{mb_expected}})
        $fatal(1,"MB input phase %d",j);
     mb_feed=1; #3;
@@ -3794,7 +3794,7 @@ initial begin
   mb_differences=0;
   for(j=0;j<32;j=j+1) begin
     mb_feed=0; mb_a=1; mb_b=1; mb_u=1; mb_v=1;
-    factors=4'b0011; mx_en=1; mx_data=j[0]; #3;
+    md5_row=0; mx_en=1; mx_data=j[0]; #3;
     mb_feed=1; #3;
     {mb_a,mb_b,mb_u,mb_v}=j[4:1]; #3;
     if(mb_aux!==(mb_u & mb_v) || mb_hi[0]!==~(mb_aux & (~j[0] | ~mb_b)) ||
@@ -3806,7 +3806,7 @@ initial begin
        $fatal(1,"MB slave clamp %d",j);
   end
   if(mb_differences!=28) $fatal(1,"MB alternatives %d",mb_differences);
-  $display("PASS MB both orders, 256 WX/MX captures and holds, 32 control settings, %0d distinguish orders",mb_differences);
+  $display("PASS MB both orders, 256 MD5/MX captures and holds, 32 control settings, %0d distinguish orders",mb_differences);
   // Check the switch-level decoder independently of the raw product
   // stimulus. EQ1 should reconstruct the missing fourth select.
   for (j=0; j<64; j=j+1) begin
@@ -3971,14 +3971,14 @@ wire [6:0] hchain_n;
 wire h4hold,h4west,h4next;
 integer sets4=0;
 ml_j_inputs hold4(1'b0,1'b0,1'b0,h9e,h9f,h4g,,,,,,h4hold,);
-ml_h4_feedback feedback4(hlines[3],h4hold,hchain_n[3],h4west);
+ml_h4_feedback feedback4(full_in,h4hold,hchain_n[3],h4west);
 mh_bank middle3(h4sample,bar9,fall9,1'b0,h9ctl,h4src,h89[0],1'b0,h4west,hchain_n[1],hchain,hchain_n,,h4next,);
 ml_hreturn history89(h89[0],h89[1],empty_in,full_in,,hbusy,hidle);
 ml_hdecode history83(ha,hb,empty_in,full_in,hlines);
 task check_stage(input mid);
  reg [3:0] want;
  begin
-  want=(mid|new8) ? ~(4'b1 << {h9sel,h_field==0}) : 4'hf;
+  want=(mid|new8) ? (4'b1 << {h9sel,h_field==0}) : 4'h0;
   if({hchain_n[2],h89_n[1]}!=={~mid,~last8}) $fatal(1,"H output comb polarity %d %d",j,step);
   if({bar9,fall9}!=={h9pin,~h9pin} || {h89[0],hchain[2],h89[1]}!=={new8,mid,last8} ||
     hany!==(new8|mid) || hlines!==want || {hbusy,hidle}!==((last8|new8) ? {h_field!=0,h_field==0} : 2'b00))
@@ -4434,10 +4434,10 @@ initial begin
    h9qual=1; h9e=~new8; h9f=~new8; #3; check_stage(last8);
    for(integer level=0;level<2;level=level+1) begin
     hr_clk=0; hr_d=level[0]; #3; hr_clk=1; #3; hr_d=~hr_d; #3;
-    if(hf_out!=={2{level[0] & (h_field!=0) & (last8|new8) & ~h9sel}} || hf_n!==~hf_out || hf_bus!==~hf_out || hf_return!==hf_out)
+    if(hf_out!=={2{level[0] & (h_field!=0) & (last8|new8) & h9sel}} || hf_n!==~hf_out || hf_bus!==~hf_out || hf_return!==hf_out)
      $fatal(1,"HF falling %d %d %d",j,step,level);
-    // A gated AY shortcut would agree here, including when MBR masks it.
-    if(hf_out!==({2{~hlines[0]}} & hr_x)) $fatal(1,"AY falling comparison");
+    // BY is restored by two inverters and qualified by MBR.
+    if(hf_out!==({2{hlines[2]}} & hr_x)) $fatal(1,"BY falling comparison");
     hf_low_phase=hf_low_phase+hf_out[0];
    end
    h9pin=1; #3; check_stage(new8);
@@ -4445,17 +4445,17 @@ initial begin
    // Same side wire at both receivers. Change the MBR input during hold.
    for(integer trial=0;trial<4;trial=trial+1) begin
     hb_side=trial[1]; hr_clk=0; hr_d=trial[0]; #3; hr_clk=1; #3; hr_d=~hr_d; #3;
-    if(hr_x!=={2{trial[0]}} || hb_west!=={2{trial[0] & ~(h9sel & new8 & (h_field!=0))}} ||
+    if(hr_x!=={2{trial[0]}} || hb_west!=={2{trial[0] & (h9sel & new8 & (h_field!=0))}} ||
        hb_raw!==~hb_west || hb_up!==(hb_west|{2{trial[1]}}) || hb_n!==~hb_up ||
-       hb_a!==(trial[1] | ~(new8 & ~h9sel & (h_field==0))))
+       hb_a!==(trial[1] | (new8 & ~h9sel & (h_field==0))))
      $fatal(1,"HB coupled returns %d step %d trial %d X=%b west=%b B=%b A=%b",j,step,trial,hr_x,hb_west,hb_up,hb_a);
     // Keep MBR held and predict the two phases directly from the serial history.
-    if(hf_out!=={2{trial[0] & (h_field!=0) & (last8|new8) & ~(new8 & h9sel)}} || hf_n!==~hf_out || hf_bus!==~hf_out || hf_return!==hf_out)
+    if(hf_out!=={2{trial[0] & (h_field!=0) & new8 & h9sel}} || hf_n!==~hf_out || hf_bus!==~hf_out || hf_return!==hf_out)
      $fatal(1,"HF rising %d %d %d",j,step,trial);
-    // On release the delayed H9 path can outlast AY for either selector.
-    if((hf_out ^ ({2{~hlines[0]}} & hr_x))!=={2{trial[0] && h_field!=0 && last8 && !new8}})
-     $fatal(1,"AY shortcut mismatch outside release %d %d %d",j,step,trial);
-    if(hf_out[0] != (~hlines[0] & hr_x[0])) ay_diff=ay_diff+1;
+    // Check the routed BY term and count disagreements with the local AY drain.
+    if(hf_out!==({2{hlines[2]}} & hr_x))
+     $fatal(1,"BY rising comparison %d %d %d",j,step,trial);
+    if(hf_out[0] != (hlines[0] & hr_x[0])) ay_diff=ay_diff+1;
     hf_high_phase=hf_high_phase+hf_out[0];
     if(h9sel && hf_out[0]) hf_extra=hf_extra+1;
     hb_count=hb_count+1;
@@ -4465,13 +4465,13 @@ initial begin
    last8=new8;
   end
  end
- if(hb_count!=16384 || hb_joint!=32 || hb_mask!=5088) $fatal(1,"HB totals %d %d %d",hb_count,hb_joint,hb_mask);
- $display("PASS HB coupled A/B returns, 16384 cases per MBR order, 32 simultaneous lows and 5088 masked west lows");
- if(hf_low_phase!=1364 || hf_high_phase!=3472 || hf_extra!=744)
+ if(hb_count!=16384 || hb_joint!=7136 || hb_mask!=7200) $fatal(1,"HB totals %d %d %d",hb_count,hb_joint,hb_mask);
+ $display("PASS HB coupled A/B returns, 16384 cases per MBR order, 7136 simultaneous lows and 7200 masked west lows");
+ if(hf_low_phase!=1364 || hf_high_phase!=1984 || hf_extra!=1984)
   $fatal(1,"HF counts %d %d %d",hf_low_phase,hf_high_phase,hf_extra);
- $display("PASS HF, inverted ROM bus and east return, 1364/8192 falling, 3472/16384 rising per MB order, 744 selected trailing cases");
- if(ay_diff!=1488) $fatal(1,"AY difference count %d",ay_diff);
- $display("PASS gated AY vs HF, 0/8192 falling differences and 1488/16384 rising differences per MBR order, all on H8 release");
+ $display("PASS HF, inverted ROM bus and east return, 1364/8192 falling, 1984/16384 rising per MB order, all on the B branch");
+ if(ay_diff!=3968) $fatal(1,"AY difference count %d",ay_diff);
+ $display("PASS gated AY vs HF, 3968/16384 rising differences per MBR order");
  if(trailing!=768) $fatal(1,"H return extension %d",trailing);
  $display("PASS H8 to MH3 to H9 from pin 9, 1024 histories, 4096 cycles, 768 half-cycle extensions");
  // Preload H8, then offer a write with the previous S4 and field.
@@ -4482,18 +4482,18 @@ initial begin
   h9ctl=1; ctl6=1; #3; freeze=1; h9pin=0; #3; h9pin=1; #3;
   if(hchain[3]!==0 || hchain[2]!==1 || h89[0]!==1) $fatal(1,"H4 preload %d",j);
   h9e=0; h9f=0; #3;
-  h4want=h9sel & h4g & (h_field==0);
+  h4want=h4g & (h_field==0);
   if(h4hold!==~h4g || h4next!==h4want) $fatal(1,"H4 request %d",j);
   h9pin=0; #3; h4g=0; h9pin=1; #3;
-  if(hchain[3]!==h4want || h4next!==h4want || hlines!==15) $fatal(1,"H4 hold %d",j);
+  if(hchain[3]!==h4want || h4next!==h4want || hlines!==0) $fatal(1,"H4 hold %d",j);
   sets4=sets4+h4want;
   h4sample=1; #3; h4sample=0; #3;
   if(hchain[1]!==(h4want & ~h4src) || h4next!==(h4want & h4src)) $fatal(1,"H4 stop %d",j);
   h9pin=0; #3;
   if(hchain[3]!==(h4want & h4src)) $fatal(1,"H4 retire %d",j);
  end
- if(sets4!=2) $fatal(1,"H4 set count");
- $display("PASS H4 from H8, selector hold and zero decoder, 256 trials, two sets, MH2 clears one");
+ if(sets4!=4) $fatal(1,"H4 set count");
+ $display("PASS H4 from field and hold, 256 trials, four sets, MH2 clears two");
  for(j=0;j<256;j=j+1) begin
   hc12=0; hc46=0; hc57=0; phu_src57=1; hclear=0; hs=0; #3;
   prev57=0; prior_copy57=0; hclear=1; #3;
@@ -4609,7 +4609,7 @@ wire hx_zero,hx_nonzero;
 wire [3:0] hx_lines;
 ml_west_latches hx_bank(take,ctl,take ? hx_field : ~hx_field,,hx_held,,,hx_nonzero,hx_zero);
 ml_hdecode hx_decoder(hx_a,hx_b,hx_zero,hx_nonzero,hx_lines);
-// Run both possible levels of the unassigned west line in parallel.
+// Run both possible levels of the MLHBZ input for the HAR truth table in parallel.
 wire [1:0] har_mid,har_out;
 integer har_low=0,har_checks=0;
 for(genvar side=0;side<2;side=side+1) begin: har_pair
@@ -4618,8 +4618,8 @@ end
 task check_hdecode(input live,sel);
  reg [3:0] expected;
  begin
-  expected=live ? ~(4'b1 << {sel,hx_field==0}) : 4'hf;
-  if(har_mid!==~har_out || har_out!=={1'b1,~(live & ~sel & (hx_field==0))})
+  expected=live ? (4'b1 << {sel,hx_field==0}) : 4'h0;
+  if(har_mid!==~har_out || har_out!=={1'b1,(live & ~sel & (hx_field==0))})
    $fatal(1,"HAR %d live %b sel %b field %h result %b",k,live,sel,hx_field,har_out);
   har_checks=har_checks+2;
   if(!har_out[0]) har_low=har_low+1;
@@ -4670,8 +4670,8 @@ initial begin
     $fatal(1,"S5 shared edge or separate MC hold %d",k);
  end
  if(hx_changes!=128) $fatal(1,"S4 transitions %d",hx_changes);
- if(har_checks!=4096 || har_low!=16) $fatal(1,"HAR checks %d low %d",har_checks,har_low);
- $display("PASS HAR A-zero at RAM edge, 4096 transparent and held cases, 16 lows, all masked by high side input");
+ if(har_checks!=4096 || har_low!=2032) $fatal(1,"HAR checks %d low %d",har_checks,har_low);
+ $display("PASS HAR A-zero at RAM edge, 4096 transparent and held cases, 2032 lows with side low, all masked by high side input");
  $display("PASS H decoder, 1024 transparent and 1024 held five-bit readings with S4 and both H branches");
  $display("PASS H8 previous E/F selection, H9 direct sample, OR steering, 128 S4 changes and 896 holds");
  $display("PASS S5 to MC1, S4 to MC2, separate MC hold, previous S5 selects 512 word loads and 512 loads of 63");
@@ -5007,12 +5007,12 @@ task step(input [1:0] phase,input [2:0] code);
   clk=0; #3;
   test_s=0; #3;
   // After MH3 catches up but before H9 advances, the ROM branch
-  // with S4 high passes only a previous one followed by a zero.
+  // passes the current H8 sample when S4 is high.
   if(sample_valid) begin
    if({probe_x,probe_y,probe_full,probe_empty}!==4'b1010 ||
       middle8!==last_sample || delayed8!==older_sample ||
       n7_obs!==(last_sample|older_sample) || n7_empty!==0 || n7_masked!==4'hf ||
-      rom_obs!==((last_sample|older_sample) & ~({4{t}} & last_sample)) ||
+      rom_obs!==(last_sample & {4{t}}) ||
       rom_inv!==~rom_obs || rom_restored!==rom_obs)
     $fatal(1,"H8 observation code %b got %b %b %b %b field %b%b",sample_code,middle8,delayed8,n7_obs,rom_obs,probe_full,probe_empty);
    // After 011, Q1 has fallen but H9 still holds it. After 001
@@ -5025,11 +5025,11 @@ task step(input [1:0] phase,input [2:0] code);
    selected111=previous_selected && previous_code==3'b111;
    previous_code=sample_code; previous_selected=selected_sample; prior_n7=n7_obs;
    if(t && prior_phase==2'b11 && sample_code==3'b111 && first_selected_pair) begin
-    if({n7_obs,rom_restored}!==8'b1110_0100) $fatal(1,"H8 ROM 111 signature");
+    if({n7_obs,rom_restored}!==8'b1110_1010) $fatal(1,"H8 ROM 111 signature");
     seen111=1;
    end else begin
     if(seen111 && t && sample_code==3'b011) begin
-     if({n7_obs,rom_restored}!==8'b1010_1000) $fatal(1,"H8 ROM 011 signature");
+     if({n7_obs,rom_restored}!==8'b1010_0010) $fatal(1,"H8 ROM 011 signature");
      rom_pairs=rom_pairs+1;
     end
     seen111=0;

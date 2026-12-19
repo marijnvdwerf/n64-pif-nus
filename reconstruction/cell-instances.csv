@@ -682,15 +682,19 @@ MLH9TI,east-cells,18848,21185,248,40,INV_SLIM,N,0.84856,0.73412,verified,modeled
 MLH9TY,east-cells,18850,21229,248,71,INV_WIDE,N,0.93716,0.82458,verified,modeled,MLH9TY,INV,02G04,0,01W3,0,-1,0,-2,,match,
 MLH9Y,east-cells,18846,23809,248,62,INV_WIDE,V,0.85481,0.82706,verified,modeled,MLH9Y,INV,02G27,2,01W3,4,5,5,3,,match,
 MLHAL,east-cells,18849,22914,248,87,NOR2_WIDE,N,0.93488,0.78804,verified,modeled,MLHAL,NOR2,B1e,0,01B1e,0,0,-1,0,,match,
+MLHALI,east-cells,18850,23015,248,47,INV_X1,N,0.71629,0.59641,verified,modeled,MLHALI,INV,I3,0,01I3,0,0,0,-1,,visual,Inset drain pair with center spur to adjacent wide gate. Shared source bars visible on both metal scans.
 MLHARN,east-cells,21010,7056,71,248,NOR2,R270,0.93291,0.83860,verified,modeled,MLHARN,NOR2,F1,6,01F1,0,0,2,-1,,match,
 MLHARY,east-cells,20948,7056,62,248,INV_WIDE,R270,0.83465,0.81929,verified,modeled,MLHARY,INV,W1,6,01W3,4,5,6,4,,match,
 MLHAT,east-cells,18849,22855,248,87,NOR2_WIDE,V,0.93041,0.67953,verified,modeled,MLHAT,NOR2,B1e,2,01B1e,0,0,-1,-2,,match,
+MLHATI,east-cells,18850,22802,248,47,INV_X1,V,0.76328,0.39497,verified,modeled,MLHATI,INV,I3,2,01I3,0,0,0,3,,visual,Inset drain pair with center spur to adjacent wide gate. Shared source bars visible on both metal scans.
 MLHAY,east-cells,18850,22733,248,71,INV_WIDE,V,0.89948,0.86295,verified,modeled,MLHAY,INV,02G04,2,01W3,0,0,1,-2,,match,
 MLHAZ,east-cells,18850,23061,248,71,INV_WIDE,N,0.92755,0.84549,verified,modeled,MLHAZ,INV,02G04,0,01W3,0,0,1,-1,,match,
 MLHBL,east-cells,18848,23314,248,88,NOR2_WIDE,N,0.92270,0.74870,verified,modeled,MLHBL,NOR2,B3e,0,01B1e,0,0,0,0,,match,
+MLHBLI,east-cells,18849,23400,248,47,INV_X1,N,0.76256,0.54997,verified,modeled,MLHBLI,INV,I3,0,01I3,0,0,1,0,,visual,Inset drain pair with center spur to adjacent wide gate. Shared source bars visible on both metal scans.
 MLHBRN,east-cells,19484,13240,248,69,NAND2,N,0.77980,0.74463,verified,modeled,MLHBRN,NAND2,F2,0,01F2,0,0,0,-2,,match,
 MLHBRY,east-cells,19484,13313,248,44,INV_OUT_Y,V,0.93758,0.36481,verified,modeled,MLHBRY,INV,output Y,2,PHV3I,0,0,0,0,etch,visual,PHV3I two inset rings with straight center bar on both metal layers. Lower neighboring track changes etch contrast.
 MLHBT,east-cells,18848,23255,248,88,NOR2_WIDE,V,0.90873,0.64560,verified,modeled,MLHBT,NOR2,B3e,2,01B1e,1,1,0,-2,,match,
+MLHBTI,east-cells,18849,23202,248,47,INV_X1,V,0.75928,0.51027,verified,modeled,MLHBTI,INV,I3,2,01I3,0,0,1,5,,visual,Inset drain pair with center spur to adjacent wide gate. Shared source bars visible on both metal scans.
 MLHBUN,east-cells,19485,15962,248,71,NOR2,V,0.76301,0.65204,verified,modeled,MLHBUN,NOR2,F1,2,01F1,1,0,1,0,,match,
 MLHBUY,east-cells,19485,15913,248,44,INV_PAIR_Y,N,0.68645,0.80325,verified,modeled,MLHBUY,INV,output Y,0,PV1Y,0,0,2,1,metal,visual,PV1Y central bridge and stepped sides clear in etch under the crossing.
 MLHBY,east-cells,18850,23135,248,71,INV_WIDE,V,0.88904,0.73121,verified,modeled,MLHBY,INV,02G04,2,01W3,0,-1,1,-2,,match,
@@ -1696,7 +1700,7 @@ S4E5015,stage4-sites,21557,5015,248,44,INV_EF,N,1.00000,1.00000,verified,modeled
 S4E5232,stage4-sites,21557,5232,248,44,INV_EF,N,0.97173,0.78303,verified,modeled,S4E5232,INV,adjacent restoring stripe,0,S4E5015,0,0,1,-1,,match,E and F single-stripe repeats with symmetric short outer bars
 S4E5283,stage4-sites,21552,5283,248,47,INV_EDGE_A,HV,0.94201,0.71211,verified,modeled,S4E5283,INV,MLHERI,7,MLHERI,6,-3,7,-3,,match,Narrow central bridge with two inset contacts as on the detector input
 S4E5330,stage4-sites,21543,5330,248,44,INV_EDGE_Y,HV,0.90880,0.85174,verified,modeled,S4E5330,INV,MLHERY,7,MLHERY,-3,-1,-2,-2,,match,Short double-contact return as on the detector output
-S4E5374,stage4-sites,21555,5374,248,446,CORE_E5374,N,1.00000,1.00000,verified,modeled,S4E5374,paired storage,two staggered folded returns,0,S4E5374,0,0,0,0,single-reference,visual,Two displaced folded returns with opposed control contacts and the lower bar to S4F5451. Keeper order inferred.
+S4E5374,stage4-sites,21555,5374,248,446,CORE_E5374,N,1.00000,1.00000,verified,modeled,S4E5374,paired storage,two staggered folded returns,0,S4E5374,0,0,0,0,single-reference,visual,"Staggered returns. Separate west control under the rail, lower drain to S4F5451. Internal keeper order and lower gate assignment inferred."
 S4E5975,stage4-sites,21561,5975,248,44,INV_EF,N,0.92420,0.88044,verified,modeled,S4E5975,INV,adjacent restoring stripe,0,S4E5015,0,1,-1,0,,match,E and F single-stripe repeats with symmetric short outer bars
 S4E6199,stage4-sites,21557,6199,248,47,INV_EF,N,0.88990,0.88076,verified,modeled,S4E6199,INV,adjacent restoring stripe,0,S4E5015,2,-10,3,-11,,match,E and F single-stripe repeats with symmetric short outer bars
 S4EB4860,stage4-sites,21555,4860,248,155,CORE_EF,N,0.89442,0.76605,verified,modeled,S4EB4860,XNOR2,JBDEE3 / reflected split middle,0,S4EB5820,-3,0,-5,1,,match,Matching stepped central stack on E and half-turn F
@@ -1824,7 +1828,7 @@ S4NB10148,stage4-sites,10161,6180,171,248,CORE_COMB,V,0.92674,0.85030,verified,m
 S4NB10480,stage4-sites,10476,6180,324,248,CORE_FOLDED,HV,0.90999,0.79580,verified,modeled,S4NB10480,folded pair,two five-stripe sections,0,S4MB10830,2,0,2,-1,,match,
 S4NB11290,stage4-sites,11099,6180,326,248,CORE_FOLDED,V,0.91925,0.81991,verified,modeled,S4NB11290,folded pair,two five-stripe sections,0,S4MB10830,1,1,1,1,,match,
 S4NB5181,stage4-sites,5181,6180,65,248,INV_CORE,R90,0.46953,0.34250,verified,modeled,S4NB5181,INV,inset core contacts,0,S4N5246,7,6,4,5,metal etch,visual,Short core pair opposite the x5186 aisle collar. Central drain at x5207 faces the opposed short finger.
-S4NB7504,stage4-sites,7511,6180,171,248,CORE_COMB,HV,0.85445,0.70958,verified,modeled,S4NB7504,stepped comb,isolated end finger and four stepped gates,0,S4MB10255,1,-1,1,-1,,match,
+S4NB7504,stage4-sites,7496,6180,186,248,AOI411,N,1.00000,1.00000,verified,modeled,S4NB7504,AOI411,north comb with two end fingers,0,S4NB7504,0,0,0,0,single-reference,visual,Six gate stripes x7511–7666. Ordering of the two end fingers inferred.
 S4NB7705,stage4-sites,7699,6180,326,248,CORE_FOLDED,HV,0.89927,0.78993,verified,modeled,S4NB7705,folded pair,two five-stripe sections,0,S4MB10830,0,1,0,0,,match,
 S4NB8531,stage4-sites,8531,6180,108,248,NOR2_WIDE,R270,0.57197,0.51311,verified,modeled,S4NB8531,NOR2,inset core contacts,0,01B1e,1,-2,-1,-3,metal etch dimensions,visual,Reflected output bridge west of two gate stripes. Wider margin includes the neighboring inverter. Supply order inferred.
 S4NB9470,stage4-sites,9478,6180,325,248,CORE_FOLDED,HV,0.88494,0.76507,verified,modeled,S4NB9470,folded pair,two five-stripe sections,0,S4MB10830,1,0,0,-1,,match,
@@ -1835,8 +1839,8 @@ S4S16858,stage4-sites,16858,7054,71,248,INV_WIDE,R270,0.86264,0.76000,verified,m
 S4S16928,stage4-sites,16928,7053,143,248,AOI22,R270,0.94107,0.76728,verified,modeled,S4S16928,AOI22,MLA6A,4,01D2,0,0,2,-1,,match,
 S4S17074,stage4-sites,17074,7054,71,248,INV_WIDE,R270,0.84055,0.82878,verified,modeled,S4S17074,INV,MLA6Y,4,01W3,3,9,3,9,,match,
 S4S17144,stage4-sites,17144,7054,143,248,AOI22,R270,0.93532,0.74115,verified,modeled,S4S17144,AOI22,MLA6A,4,01D2,0,0,0,0,,match,
-S4S17340,stage4-sites,17340,7055,148,248,AOI22,R270,0.83827,0.66620,verified,modeled,S4S17340,AOI22 restored,EW1A,4,01D2,0,-1,-1,-2,,match,
-S4S17530,stage4-sites,17530,7054,143,248,AOI22,R270,0.84006,0.74760,verified,modeled,S4S17530,AOI22 restored,SN1M,6,01D2,0,0,2,-1,,match,
+S4S17340,stage4-sites,17298,7055,188,248,AO22,N,1.00000,1.00000,verified,modeled,S4S17340,AO22,south grant and restoring inverter,0,S4S17340,0,0,0,0,,reference,Include west restoring pair on select output.
+S4S17530,stage4-sites,17484,7055,188,248,AO22,N,0.93784,0.80080,verified,modeled,S4S17530,AO22,south grant and restoring inverter,0,S4S17340,0,0,0,1,,match,Include west restoring pair on select output.
 S4S17678,stage4-sites,17678,7064,47,248,INV_OUT_Y,T,0.92632,0.82871,verified,modeled,S4S17678,INV,SA1P,0,PHV3I,-6,11,-5,12,,match,PHV3I central paired contacts and straight arm instead of staggered output A or long I3 bar
 S4S17738,stage4-sites,17738,7057,69,248,NAND2,R270,0.82093,0.63837,verified,modeled,S4S17738,NAND2,EE5H,4,01F2,0,0,1,-2,,match,
 S4S17802,stage4-sites,17802,7063,47,248,INV_OUT_Y,T,0.93143,0.51345,verified,modeled,S4S17802,INV,SA1P,0,PHV3I,-5,11,-5,12,etch,visual,PHV3I two inset rings with straight center bar on both metal layers. Lower neighboring track changes etch contrast.
@@ -1877,8 +1881,8 @@ S4S19595,stage4-sites,19595,7065,40,248,INV_EDGE_A,AT,0.95091,0.84533,verified,m
 S4S19639,stage4-sites,19639,7055,44,248,INV_EDGE_Y,AT,0.88736,0.81248,verified,modeled,S4S19639,INV,WXY,4,MLHERY,-3,-2,-1,-2,,match,Short double-contact return as on the detector output
 S4S20005,stage4-sites,20005,7056,85,248,NOR2_WIDE,R270,0.81236,0.69454,verified,modeled,S4S20005,NOR2,PV1B,4,01B1e,1,-2,1,-3,,match,
 S4S20284,stage4-sites,20284,7056,85,248,NOR2_WIDE,R270,0.80162,0.61467,verified,modeled,S4S20284,NOR2,PV1B,4,01B1e,1,-2,1,-3,,match,
-S4SB20090,stage4-sites,20090,7055,86,248,RAM_EDGE,N,1.00000,1.00000,verified,modeled,S4SB20090,edge NOR,paired south NOR / inset return,0,S4SB20090,0,0,0,0,,reference,
-S4SB20369,stage4-sites,20369,7055,82,248,RAM_EDGE,N,0.89934,0.70751,verified,modeled,S4SB20369,edge NOR,paired south NOR / inset return,0,S4SB20090,1,0,2,0,,match,
+S4SB20090,stage4-sites,20090,7055,86,248,RAM_EDGE,N,1.00000,1.00000,verified,modeled,S4SB20090,edge NAND,paired south NAND / inset return,0,S4SB20090,0,0,0,0,,reference,"Parallel p contacts to VDD, series n strip sharing the adjacent NOR ground contact."
+S4SB20369,stage4-sites,20369,7055,82,248,RAM_EDGE,N,0.89934,0.70751,verified,modeled,S4SB20369,edge NAND,paired south NAND / inset return,0,S4SB20090,1,0,2,0,,match,"Parallel p contacts to VDD, series n strip sharing the adjacent NOR ground contact."
 S4W2977,stage4-sites,15272,2977,248,86,INV_WIDE,V,0.86056,0.76388,verified,modeled,S4W2977,INV,WYB,0,01W3,0,2,2,1,dimensions,visual,86 px window adds rail margin. Same wide parallel contact rows and single broad gate gap on etch.
 S4W3081,stage4-sites,15272,3081,248,87,NOR2_WIDE,V,0.91004,0.74338,verified,modeled,S4W3081,NOR2,EW1B,0,01B1e,0,0,-1,-1,,match,
 S4W3702,stage4-sites,15270,3702,248,66,INV_WIDE,V,0.85358,0.73796,verified,modeled,S4W3702,INV,SW7,0,01W3,3,5,5,4,,match,

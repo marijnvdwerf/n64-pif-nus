@@ -254,10 +254,10 @@ cell,device,channel,a,b,gate,x,y,source,metal,shift_metal,other,shift_other,etch
 01W5,W5_p1,p,vdd,d2y,d2n,24335,15583,original,33.67,0,14.59,0,13.87,1,0
 01W5,W5_n1,n,vss,d2y,d2n,24445,15583,original,29.43,0,24.15,0,-6.46,2,0
 01F4,F4_p1,p,f4n,vdd,d2y,24324,15644,original,29.78,0,8.94,1,37.87,1,0
-01F4,F4_p2,p,vdd,f4n,u1126,24324,15676,original,29.37,0,22.19,1,32.52,0,0
+01F4,F4_p2,p,vdd,f4n,u1033,24324,15676,"PSTX collar at (25133,15676)",29.37,0,22.19,1,32.52,0,0
 01F4,F4_p3,p,f4n,vdd,u1056,24324,15708,original,64.89,0,22.41,0,50.09,1,0
 01F4,F4_n1,n,f4n,F4_a,d2y,24435,15653,original,54.81,0,25.98,-1,-19.89,2,0
-01F4,F4_n2,n,F4_a,F4_b,u1126,24435,15675,original,76.02,0,43.74,-3,69.24,0,0
+01F4,F4_n2,n,F4_a,F4_b,u1033,24435,15675,"PSTX collar at (25133,15676)",76.02,0,43.74,-3,69.24,0,0
 01F4,F4_n3,n,F4_b,vss,u1056,24435,15698,original,73.39,0,42.33,-3,64.43,0,0
 01W6,W6_p1,p,vdd,f4,f4n,24335,15746,original,35.43,0,22.81,1,2.85,0,0
 01W6,W6_n1,n,vss,f4,f4n,24445,15745,original,21.93,0,19.57,0,-0.81,2,0
@@ -2057,9 +2057,9 @@ WYZ5,WYZ5_p1,p,vdd,WYZ5_data,WYZ5_in,16453,16189,template W8,36.54,1,27.69,2,31.
 WYZ5,WYZ5_n1,n,vss,WYZ5_data,WYZ5_in,16563,16189,template W8,29.52,1,23.33,2,-11.7,1,0
 WYV5,WYV5_p1,p,vdd,WYV5_data,WYV5_in,16453,16266,template W8,32.15,1,26.89,2,11.72,1,0
 WYV5,WYV5_n1,n,vss,WYV5_data,WYV5_in,16563,16266,template W8,29.2,1,21.72,2,-6.59,1,0
-MLRCN,MLRCN_p1,p,vdd,WY_ROM_L,MLHAR_side,8949,23323,template A3,24.0,0,16.33,-3,36.93,-1,0
+MLRCN,MLRCN_p1,p,vdd,WY_ROM_L,MLHB_lower,8949,23323,template A3,24.0,0,16.33,-3,36.93,-1,0
 MLRCN,MLRCN_p2,p,WY_ROM_L,vdd,MH6_d,8949,23292,template A3,22.33,0,27.78,-3,22.07,0,0
-MLRCN,MLRCN_n1,n,vss,MLRCN_a,MLHAR_side,9050,23322,template A3,23.17,0,19.13,-4,41.24,-3,0
+MLRCN,MLRCN_n1,n,vss,MLRCN_a,MLHB_lower,9050,23322,template A3,23.17,0,19.13,-4,41.24,-3,0
 MLRCN,MLRCN_n2,n,MLRCN_a,WY_ROM_L,MH6_d,9050,23301,template A3,17.54,-1,13.48,-4,-4.26,0,0
 MLRCY,MLRCY_p1,p,vdd,WY_ROM_R,WY_ROM_L,8945,23200,template W3,25.33,0,10.59,-3,27.91,1,0
 MLRCY,MLRCY_n1,n,vss,WY_ROM_R,WY_ROM_L,9055,23201,template W3,8.87,-2,5.54,-4,34.11,-4,1
@@ -3699,10 +3699,10 @@ MLHAL,MLHAL_p1,p,vdd,MLHAL_a,MLHX_a,18918,22945,template B1e,37.0,0,30.61,1,-4.1
 MLHAL,MLHAL_p2,p,MLHAL_a,MLHA_l,MLB6_west,18918,22964,template B1e,39.02,1,16.56,3,54.61,-2,0
 MLHAL,MLHAL_n1,n,vss,MLHA_l,MLHX_a,19028,22943,template B1e,34.13,1,12.06,2,9.06,3,0
 MLHAL,MLHAL_n2,n,MLHA_l,vss,MLB6_west,19028,22974,template B1e,28.76,1,20.33,2,-5.17,2,0
-MLHAY,MLHAY_p1,p,vdd,MLHA_upper,MLHA_t,18929,22780,template W3,24.57,1,25.83,2,6.06,1,0
-MLHAY,MLHAY_n1,n,vss,MLHA_upper,MLHA_t,19039,22781,template W3,11.15,0,5.31,1,0.52,1,1
-MLHAZ,MLHAZ_p1,p,vdd,MLHA_lower,MLHA_l,18929,23084,template W3,34.02,0,28.57,2,37.19,0,0
-MLHAZ,MLHAZ_n1,n,vss,MLHA_lower,MLHA_l,19039,23083,template W3,16.33,0,4.81,2,24.19,-2,0
+MLHAY,MLHAY_p1,p,vdd,MLHA_upper,MLHAT_inv,18929,22780,template W3,24.57,1,25.83,2,6.06,1,0
+MLHAY,MLHAY_n1,n,vss,MLHA_upper,MLHAT_inv,19039,22781,template W3,11.15,0,5.31,1,0.52,1,1
+MLHAZ,MLHAZ_p1,p,vdd,MLHA_lower,MLHAL_inv,18929,23084,template W3,34.02,0,28.57,2,37.19,0,0
+MLHAZ,MLHAZ_n1,n,vss,MLHA_lower,MLHAL_inv,19039,23083,template W3,16.33,0,4.81,2,24.19,-2,0
 MLHBT,MLHBT_p1,p,vdd,MLHBT_a,MLHX_b,18917,23310,template B3e,25.52,1,12.81,1,60.48,0,0
 MLHBT,MLHBT_p2,p,MLHBT_a,MLHB_t,MLBI_w,18917,23291,template B3e,26.85,-1,23.3,-1,27.19,3,0
 MLHBT,MLHBT_n1,n,vss,MLHB_t,MLHX_b,19027,23312,template B3e,31.78,1,20.96,1,-2.39,3,0
@@ -3711,14 +3711,14 @@ MLHBL,MLHBL_p1,p,vdd,MLHBL_a,MLHX_b,18917,23346,template B3e,25.91,-1,25.35,-1,1
 MLHBL,MLHBL_p2,p,MLHBL_a,MLHB_l,MLB6_west,18917,23365,template B3e,31.3,0,12.94,3,45.07,0,0
 MLHBL,MLHBL_n1,n,vss,MLHB_l,MLHX_b,19027,23344,template B3e,31.41,-1,19.65,1,15.54,3,0
 MLHBL,MLHBL_n2,n,MLHB_l,vss,MLB6_west,19027,23375,template B3e,27.26,0,22.7,1,3.43,3,0
-MLHBY,MLHBY_p1,p,vdd,MLB6_track,MLHB_t,18929,23182,template W3,26.61,2,24.61,3,24.02,2,0
-MLHBY,MLHBY_n1,n,vss,MLB6_track,MLHB_t,19039,23183,template W3,20.72,1,12.13,0,30.2,-3,0
-MLHBZ,MLHBZ_p1,p,vdd,MLHB_lower,MLHB_l,18929,23468,template W3,30.81,-1,24.37,2,12.8,-4,0
-MLHBZ,MLHBZ_n1,n,vss,MLHB_lower,MLHB_l,19039,23467,template W3,18.78,1,14.69,3,6.37,-4,0
+MLHBY,MLHBY_p1,p,vdd,MLB6_track,MLHBT_inv,18929,23182,template W3,26.61,2,24.61,3,24.02,2,0
+MLHBY,MLHBY_n1,n,vss,MLB6_track,MLHBT_inv,19039,23183,template W3,20.72,1,12.13,0,30.2,-3,0
+MLHBZ,MLHBZ_p1,p,vdd,MLHB_lower,MLHBL_inv,18929,23468,template W3,30.81,-1,24.37,2,12.8,-4,0
+MLHBZ,MLHBZ_n1,n,vss,MLHB_lower,MLHBL_inv,19039,23467,template W3,18.78,1,14.69,3,6.37,-4,0
 MLHARN,MLHARN_p1,p,MLHAR_n,MLHARN_a,MLHA_lower,21046,7125,transposed template F1,73.43,0,43.5,0,33.28,-1,0
-MLHARN,MLHARN_p2,p,MLHARN_a,vdd,MLHAR_side,21025,7125,transposed template F1,76.2,0,54.31,0,79.41,0,0
+MLHARN,MLHARN_p2,p,MLHARN_a,vdd,MLHB_lower,21025,7125,transposed template F1,76.2,0,54.31,0,79.41,0,0
 MLHARN,MLHARN_n1,n,vss,MLHAR_n,MLHA_lower,21048,7235,transposed template F1,48.8,0,19.74,1,-2.5,1,0
-MLHARN,MLHARN_n2,n,MLHAR_n,vss,MLHAR_side,21017,7235,transposed template F1,32.11,0,5.41,0,8.17,1,0
+MLHARN,MLHARN_n2,n,MLHAR_n,vss,MLHB_lower,21017,7235,transposed template F1,32.11,0,5.41,0,8.17,1,0
 MLHARY,MLHARY_p1,p,vdd,MLHAR_out,MLHAR_n,20986,7135,transposed template W1,35.22,0,9.87,-1,9.8,-2,0
 MLHARY,MLHARY_n1,n,vss,MLHAR_out,MLHAR_n,20986,7245,transposed template W1,38.96,0,-13.44,-1,17.72,-2,0
 MLHZA,MLHZA_p1,p,MLHZA_a,vdd,MLHZ_e,21280,7142,transposed template D2,32.11,1,-0.52,2,17.67,1,0
@@ -3732,9 +3732,9 @@ MLHZA,MLHZA_n4,n,MLHZA_c,MLHZ_n,MLHZ_f,21196,7236,transposed template D2,68.07,0
 MLHZY,MLHZY_p1,p,vdd,MLHZ_out,MLHZ_n,21124,7139,transposed template W7,31.8,1,16.22,3,4.65,0,0
 MLHZY,MLHZY_n1,n,vss,MLHZ_out,MLHZ_n,21125,7249,transposed template W7,32.11,1,5.24,2,6.02,-1,0
 MLHSA,MLHSA_p1,p,vdd,MLHS_as_n,MLHZ_e,19752,7141,transposed template A3,36.43,2,8.07,0,13.48,0,0
-MLHSA,MLHSA_p2,p,MLHS_as_n,vdd,MLHAR_side,19721,7141,transposed template A3,45.56,1,11.85,-1,30.52,0,0
+MLHSA,MLHSA_p2,p,MLHS_as_n,vdd,MLHB_lower,19721,7141,transposed template A3,45.56,1,11.85,-1,30.52,0,0
 MLHSA,MLHSA_n1,n,vss,MLHSA_a,MLHZ_e,19751,7242,transposed template A3,66.56,2,50.74,-1,23.98,-1,0
-MLHSA,MLHSA_n2,n,MLHSA_a,MLHS_as_n,MLHAR_side,19730,7242,transposed template A3,71.04,1,42.24,-1,24.57,2,0
+MLHSA,MLHSA_n2,n,MLHSA_a,MLHS_as_n,MLHB_lower,19730,7242,transposed template A3,71.04,1,42.24,-1,24.57,2,0
 MLHSB,MLHSB_p1,p,vdd,MLHS_az_n,MLHZ_e,19845,7141,transposed template A3,25.61,0,0.26,2,24.37,-1,0
 MLHSB,MLHSB_p2,p,MLHS_az_n,vdd,MLHA_lower,19814,7141,transposed template A3,42.2,-1,3.33,2,31.44,-1,0
 MLHSB,MLHSB_n1,n,vss,MLHSB_a,MLHZ_e,19844,7242,transposed template A3,69.19,1,39.22,2,8.96,-2,0
@@ -3785,9 +3785,9 @@ MLHBRN,MLHBRN_n1,n,MLHBR_n,MLHBRN_a,MB_x,19663,13278,template F2,47.83,-1,25.43,
 MLHBRN,MLHBRN_n2,n,MLHBRN_a,vss,MLB6_track,19663,13299,template F2,66.22,0,44.06,0,43.72,-4,0
 MLHBUY,MLHBUY_p1,p,MLHBU_out,vdd,MLHBU_n,19554,15937,paired stripe output Y,29.98,-1,24.67,1,35.26,-2,0
 MLHBUY,MLHBUY_n1,n,MLHBU_out,vss,MLHBU_n,19664,15937,paired stripe output Y,37.74,3,20.65,0,23.5,-2,0
-MLHBUN,MLHBUN_p1,p,MLHBU_n,MLHBUN_a,MLHAR_side,19554,15998,template F1,55.52,-2,55.26,1,56.72,-2,0
+MLHBUN,MLHBUN_p1,p,MLHBU_n,MLHBUN_a,MLHB_lower,19554,15998,template F1,55.52,-2,55.26,1,56.72,-2,0
 MLHBUN,MLHBUN_p2,p,MLHBUN_a,vdd,MLHBR_and,19554,15977,template F1,52.54,-3,53.93,-1,65.44,2,0
-MLHBUN,MLHBUN_n1,n,vss,MLHBU_n,MLHAR_side,19664,16000,template F1,37.63,0,23.67,1,-8.09,2,0
+MLHBUN,MLHBUN_n1,n,vss,MLHBU_n,MLHB_lower,19664,16000,template F1,37.63,0,23.67,1,-8.09,2,0
 MLHBUN,MLHBUN_n2,n,MLHBU_n,vss,MLHBR_and,19664,15969,template F1,42.61,0,9.46,1,0.06,2,0
 MLHFN,MLHFN_p1,p,vdd,MLHF_n,MLHBR_and,8950,23462,template F2,23.98,0,12.74,4,46.43,-1,0
 MLHFN,MLHFN_p2,p,MLHF_n,vdd,WY_N7,8950,23431,template F2,23.31,1,0.43,-3,16.96,-1,0
@@ -3819,10 +3819,10 @@ MLHRN,MLHRN_p1,p,MLHR_n,MLHRN_a,MLH9_busy,19552,13709,template F1,70.09,1,41.24,
 MLHRN,MLHRN_p2,p,MLHRN_a,vdd,MB_y,19552,13688,template F1,61.17,-1,48.78,-1,70.24,2,0
 MLHRN,MLHRN_n1,n,vss,MLHR_n,MLH9_busy,19662,13711,template F1,36.24,0,13.26,0,13.11,2,0
 MLHRN,MLHRN_n2,n,MLHR_n,vss,MB_y,19662,13680,template F1,37.2,0,11.74,0,8.52,2,0
-MLH4O,MLH4O_p1,p,MH_w,MLH4O_a,MLHB_lower,18368,23975,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",38.69,0,27.19,1,9.24,1,0
+MLH4O,MLH4O_p1,p,MH_w,MLH4O_a,MLB6_west,18368,23975,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",38.69,0,27.19,1,9.24,1,0
 MLH4O,MLH4O_p2,p,MLH4O_a,vdd,MLJ_1,18368,23995,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",34.33,2,26.17,0,61.5,-3,0
 MLH4O,MLH4O_p3,p,vdd,MH_w,MH4_qn,18368,24028,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",21.89,3,14.54,2,30.65,1,0
-MLH4O,MLH4O_n1,n,MH_w,MLH4O_b,MLHB_lower,18478,23966,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",32.02,-2,26.91,1,-20.7,4,0
+MLH4O,MLH4O_n1,n,MH_w,MLH4O_b,MLB6_west,18478,23966,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",32.02,-2,26.91,1,-20.7,4,0
 MLH4O,MLH4O_n2,n,MLH4O_b,MH_w,MLJ_1,18478,23997,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",29.69,-1,12.31,2,-1.61,1,0
 MLH4O,MLH4O_n3,n,MLH4O_b,vss,MH4_qn,18510,24028,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",25.93,-3,12.93,3,29.24,0,0
 MLFO,MLFO_p1,p,MLFO_n,MLFO_a,MLA4_o2,16300,23171,"rsp-cells.csv / Three crossings on the drain return, separate east n spur.",34.65,4,8.65,3,48.09,-3,0
@@ -4801,10 +4801,10 @@ PU1V,PU1V_p1,p,PU1_local3,vdd,PU1_g,18920,10332,receiver output inverter,82.07,0
 PU1V,PU1V_n1,n,PU1_local3,vss,PU1_g,19030,10332,receiver output inverter,65.33,0,26.39,1,36.52,1,0
 MXQ,MXQ_p1,p,MX_q,MXQ_a,MX_a,25653,5530,transposed conditional receiver OAI21,59.69,-1,40.61,-2,45.93,-2,0
 MXQ,MXQ_p2,p,MXQ_a,vdd,MX_b,25633,5530,transposed conditional receiver OAI21,56.89,0,44.37,-1,47.26,2,0
-MXQ,MXQ_p3,p,vdd,MX_q,WXI_raw,25600,5530,transposed conditional receiver OAI21,36.26,0,4.43,-3,22.3,1,0
+MXQ,MXQ_p3,p,vdd,MX_q,MD5_input,25600,5530,transposed conditional receiver OAI21,36.26,0,4.43,-3,22.3,1,0
 MXQ,MXQ_n1,n,MX_q,MXQ_b,MX_a,25662,5640,transposed conditional receiver OAI21,30.98,0,5.24,-1,-4.83,1,0
 MXQ,MXQ_n2,n,MXQ_b,MX_q,MX_b,25631,5640,transposed conditional receiver OAI21,36.78,0,17.7,-1,-6.09,1,0
-MXQ,MXQ_n3,n,MXQ_b,vss,WXI_raw,25600,5672,transposed conditional receiver OAI21,33.35,0,3.93,1,10.59,1,0
+MXQ,MXQ_n3,n,MXQ_b,vss,MD5_input,25600,5672,transposed conditional receiver OAI21,33.35,0,3.93,1,10.59,1,0
 MXI,MXI_p1,p,vdd,MX_local2,MX_b,25724,5539,transposed template I2,37.17,-1,17.19,-1,2.13,2,0
 MXI,MXI_n1,n,vss,MX_local2,MX_b,25723,5649,transposed template I2,25.48,1,2.2,2,9.04,2,0
 MXJ,MXJ_p1,p,vdd,MX_j,MX_q,25786,5539,transposed template I2,36.91,-1,23.96,-3,19.43,0,0
@@ -4812,10 +4812,10 @@ MXJ,MXJ_n1,n,vss,MX_j,MX_q,25785,5649,transposed template I2,25.65,0,0.3,2,15.54
 MXK,MXK_p1,p,vdd,MX_enable1,MX_j,25848,5539,transposed template I2,42.59,-2,31.57,-2,8.07,1,0
 MXK,MXK_n1,n,vss,MX_enable1,MX_j,25847,5649,transposed template I2,26.37,0,-2.83,-4,18.26,2,0
 MXG,MXG_p1,p,vdd,MXG_a,MX_j,25917,5530,transposed candidate AOI21,56.11,-1,54.65,-2,44.59,-1,0
-MXG,MXG_p2,p,MXG_a,MX_g,WXI_raw,25948,5530,transposed candidate AOI21,23.57,-2,-5.35,4,41.06,-1,0
+MXG,MXG_p2,p,MXG_a,MX_g,MD5_input,25948,5530,transposed candidate AOI21,23.57,-2,-5.35,4,41.06,-1,0
 MXG,MXG_p3,p,MX_g,MXG_a,MX_d,25979,5530,transposed candidate AOI21,23.89,-1,9.52,2,38.59,0,0
 MXG,MXG_n1,n,MX_g,vss,MX_j,25923,5656,transposed candidate AOI21,53.26,1,49.98,-1,33.72,0,0
-MXG,MXG_n2,n,vss,MXG_b,WXI_raw,25955,5656,transposed candidate AOI21,49.48,0,55.07,-1,20.19,1,0
+MXG,MXG_n2,n,vss,MXG_b,MD5_input,25955,5656,transposed candidate AOI21,49.48,0,55.07,-1,20.19,1,0
 MXG,MXG_n3,n,MXG_b,MX_g,MX_d,25978,5656,transposed candidate AOI21,59.09,-1,53.13,-2,34.91,0,0
 MXV,MXV_p1,p,MX_local3,vdd,MX_g,26008,5529,transposed receiver output inverter,58.5,0,48.28,0,47.54,2,0
 MXV,MXV_n1,n,MX_local3,vss,MX_g,26008,5639,transposed receiver output inverter,58.7,1,29.98,1,49.5,3,0
@@ -10411,11 +10411,11 @@ RS0,RS0_nw1,n,RS0_wp,vss,RS0_wn,16112,6407,Stage 4 / RS mirrored fork / provisio
 RS0,RS0_preA,p,RAM0_A,vdd,RRTL0_tap0,16114,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS0,RS0_crossA,n,RAM0_A,RS0_evalA,RAM0_B,15981,6048,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS0,RS0_evalA,n,RS0_evalA,vss,RRTL0_tap0,16010,6048,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS0,RS0_driveA,pass,RS0_wp,RAM0_A,MLHV_out,16086,6402,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS0,RS0_driveA,pass,RS0_wp,RAM0_A,MLHT_out,16086,6402,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS0,RS0_preB,p,RAM0_B,vdd,RRTL0_tap0,16254,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS0,RS0_crossB,n,RAM0_B,RS0_evalB,RAM0_A,16227,6055,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS0,RS0_evalB,n,RS0_evalB,vss,RRTL0_tap0,16256,6055,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS0,RS0_driveB,pass,RS0_wn,RAM0_B,MLHV_out,16241,6402,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS0,RS0_driveB,pass,RS0_wn,RAM0_B,MLHT_out,16241,6402,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS0,RS0_pq,p,RS0_q,vdd,RAM0_A,15926,5976,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS0,RS0_nq,n,RS0_q,vss,RAM0_A,15926,6046,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS0,RS0_returnp,p,RS0_q,WY_N8,RRTL0_ret0,15864,5976,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -10431,11 +10431,11 @@ RS1,RS1_nw1,n,RS1_wp,vss,RS1_wn,16677,6408,Stage 4 / RS mirrored fork / provisio
 RS1,RS1_preA,p,RAM1_A,vdd,RRTL0_tap0,16677,5986,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS1,RS1_crossA,n,RAM1_A,RS1_evalA,RAM1_B,16544,6047,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS1,RS1_evalA,n,RS1_evalA,vss,RRTL0_tap0,16573,6047,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS1,RS1_driveA,pass,RS1_wp,RAM1_A,MLHV_out,16651,6403,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS1,RS1_driveA,pass,RS1_wp,RAM1_A,MLHT_out,16651,6403,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS1,RS1_preB,p,RAM1_B,vdd,RRTL0_tap0,16817,5986,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS1,RS1_crossB,n,RAM1_B,RS1_evalB,RAM1_A,16790,6054,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS1,RS1_evalB,n,RS1_evalB,vss,RRTL0_tap0,16819,6054,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS1,RS1_driveB,pass,RS1_wn,RAM1_B,MLHV_out,16806,6403,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS1,RS1_driveB,pass,RS1_wn,RAM1_B,MLHT_out,16806,6403,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS1,RS1_pq,p,RS1_q,vdd,RAM1_A,16491,5977,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS1,RS1_nq,n,RS1_q,vss,RAM1_A,16491,6047,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS1,RS1_returnp,p,RS1_q,RAM_w2,RRTL0_ret0,16429,5977,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -10451,11 +10451,11 @@ RS2,RS2_nw1,n,RS2_wp,vss,RS2_wn,17241,6409,Stage 4 / RS mirrored fork / provisio
 RS2,RS2_preA,p,RAM2_A,vdd,RRTL0_tap0,17242,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS2,RS2_crossA,n,RAM2_A,RS2_evalA,RAM2_B,17109,6048,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS2,RS2_evalA,n,RS2_evalA,vss,RRTL0_tap0,17138,6048,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS2,RS2_driveA,pass,RS2_wp,RAM2_A,MLHV_out,17215,6404,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS2,RS2_driveA,pass,RS2_wp,RAM2_A,MLHT_out,17215,6404,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS2,RS2_preB,p,RAM2_B,vdd,RRTL0_tap0,17382,5987,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS2,RS2_crossB,n,RAM2_B,RS2_evalB,RAM2_A,17355,6055,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS2,RS2_evalB,n,RS2_evalB,vss,RRTL0_tap0,17384,6055,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS2,RS2_driveB,pass,RS2_wn,RAM2_B,MLHV_out,17370,6404,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS2,RS2_driveB,pass,RS2_wn,RAM2_B,MLHT_out,17370,6404,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS2,RS2_pq,p,RS2_q,vdd,RAM2_A,17055,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS2,RS2_nq,n,RS2_q,vss,RAM2_A,17055,6048,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS2,RS2_returnp,p,RS2_q,RAM_w4,RRTL0_ret0,16993,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -10471,11 +10471,11 @@ RS3,RS3_nw1,n,RS3_wp,vss,RS3_wn,17806,6410,Stage 4 / RS mirrored fork / provisio
 RS3,RS3_preA,p,RAM3_A,vdd,RRTL0_tap0,17807,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS3,RS3_crossA,n,RAM3_A,RS3_evalA,RAM3_B,17674,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS3,RS3_evalA,n,RS3_evalA,vss,RRTL0_tap0,17703,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS3,RS3_driveA,pass,RS3_wp,RAM3_A,MLHV_out,17780,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS3,RS3_driveA,pass,RS3_wp,RAM3_A,MLHT_out,17780,6405,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS3,RS3_preB,p,RAM3_B,vdd,RRTL0_tap0,17947,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS3,RS3_crossB,n,RAM3_B,RS3_evalB,RAM3_A,17920,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS3,RS3_evalB,n,RS3_evalB,vss,RRTL0_tap0,17949,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS3,RS3_driveB,pass,RS3_wn,RAM3_B,MLHV_out,17935,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS3,RS3_driveB,pass,RS3_wn,RAM3_B,MLHT_out,17935,6405,RS mirrored fork / provisional write switch on MLHTY side,,,,,,,1
 RS3,RS3_pq,p,RS3_q,vdd,RAM3_A,17620,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS3,RS3_nq,n,RS3_q,vss,RAM3_A,17620,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS3,RS3_returnp,p,RS3_q,RAM_w6,RRTL0_ret0,17558,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -10491,11 +10491,11 @@ RS4,RS4_nw1,n,RS4_wp,vss,RS4_wn,19014,6410,Stage 4 / RS mirrored fork / provisio
 RS4,RS4_preA,p,RAM4_A,vdd,RRTR0_tap0,19013,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS4,RS4_crossA,n,RAM4_A,RS4_evalA,RAM4_B,19146,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS4,RS4_evalA,n,RS4_evalA,vss,RRTR0_tap0,19117,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS4,RS4_driveA,pass,RS4_wp,RAM4_A,MLHT_out,19040,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS4,RS4_driveA,pass,RS4_wp,RAM4_A,MLHV_out,19040,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS4,RS4_preB,p,RAM4_B,vdd,RRTR0_tap0,18873,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS4,RS4_crossB,n,RAM4_B,RS4_evalB,RAM4_A,18900,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS4,RS4_evalB,n,RS4_evalB,vss,RRTR0_tap0,18871,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS4,RS4_driveB,pass,RS4_wn,RAM4_B,MLHT_out,18885,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS4,RS4_driveB,pass,RS4_wn,RAM4_B,MLHV_out,18885,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS4,RS4_pq,p,RS4_q,vdd,RAM4_A,19200,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS4,RS4_nq,n,RS4_q,vss,RAM4_A,19200,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS4,RS4_returnp,p,RS4_q,RAM_e1,RRTR0_ret0,19262,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -10511,11 +10511,11 @@ RS5,RS5_nw1,n,RS5_wp,vss,RS5_wn,19575,6410,Stage 4 / RS mirrored fork / provisio
 RS5,RS5_preA,p,RAM5_A,vdd,RRTR0_tap0,19574,5988,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS5,RS5_crossA,n,RAM5_A,RS5_evalA,RAM5_B,19707,6049,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS5,RS5_evalA,n,RS5_evalA,vss,RRTR0_tap0,19678,6049,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS5,RS5_driveA,pass,RS5_wp,RAM5_A,MLHT_out,19601,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS5,RS5_driveA,pass,RS5_wp,RAM5_A,MLHV_out,19601,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS5,RS5_preB,p,RAM5_B,vdd,RRTR0_tap0,19434,5988,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS5,RS5_crossB,n,RAM5_B,RS5_evalB,RAM5_A,19461,6056,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS5,RS5_evalB,n,RS5_evalB,vss,RRTR0_tap0,19432,6056,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS5,RS5_driveB,pass,RS5_wn,RAM5_B,MLHT_out,19446,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS5,RS5_driveB,pass,RS5_wn,RAM5_B,MLHV_out,19446,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS5,RS5_pq,p,RS5_q,vdd,RAM5_A,19761,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS5,RS5_nq,n,RS5_q,vss,RAM5_A,19761,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS5,RS5_returnp,p,RS5_q,RAM_e3,RRTR0_ret0,19823,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -10531,11 +10531,11 @@ RS6,RS6_nw1,n,RS6_wp,vss,RS6_wn,20140,6409,Stage 4 / RS mirrored fork / provisio
 RS6,RS6_preA,p,RAM6_A,vdd,RRTR0_tap0,20139,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS6,RS6_crossA,n,RAM6_A,RS6_evalA,RAM6_B,20272,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS6,RS6_evalA,n,RS6_evalA,vss,RRTR0_tap0,20243,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS6,RS6_driveA,pass,RS6_wp,RAM6_A,MLHT_out,20166,6404,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS6,RS6_driveA,pass,RS6_wp,RAM6_A,MLHV_out,20166,6404,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS6,RS6_preB,p,RAM6_B,vdd,RRTR0_tap0,19999,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS6,RS6_crossB,n,RAM6_B,RS6_evalB,RAM6_A,20026,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS6,RS6_evalB,n,RS6_evalB,vss,RRTR0_tap0,19997,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS6,RS6_driveB,pass,RS6_wn,RAM6_B,MLHT_out,20011,6404,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS6,RS6_driveB,pass,RS6_wn,RAM6_B,MLHV_out,20011,6404,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS6,RS6_pq,p,RS6_q,vdd,RAM6_A,20326,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS6,RS6_nq,n,RS6_q,vss,RAM6_A,20326,6048,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS6,RS6_returnp,p,RS6_q,RAM_e5,RRTR0_ret0,20388,5978,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -10551,11 +10551,11 @@ RS7,RS7_nw1,n,RS7_wp,vss,RS7_wn,20704,6410,Stage 4 / RS mirrored fork / provisio
 RS7,RS7_preA,p,RAM7_A,vdd,RRTR0_tap0,20703,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS7,RS7_crossA,n,RAM7_A,RS7_evalA,RAM7_B,20836,6050,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS7,RS7_evalA,n,RS7_evalA,vss,RRTR0_tap0,20807,6050,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS7,RS7_driveA,pass,RS7_wp,RAM7_A,MLHT_out,20730,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS7,RS7_driveA,pass,RS7_wp,RAM7_A,MLHV_out,20730,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS7,RS7_preB,p,RAM7_B,vdd,RRTR0_tap0,20563,5989,Stage 4 / upper rail pair / precharge inferred,,,,,,,1
 RS7,RS7_crossB,n,RAM7_B,RS7_evalB,RAM7_A,20590,6057,Stage 4 / inset return / opposite gate inferred,,,,,,,1
 RS7,RS7_evalB,n,RS7_evalB,vss,RRTR0_tap0,20561,6057,Stage 4 / shared discharge / phase inferred,,,,,,,1
-RS7,RS7_driveB,pass,RS7_wn,RAM7_B,MLHT_out,20575,6405,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
+RS7,RS7_driveB,pass,RS7_wn,RAM7_B,MLHV_out,20575,6405,RS mirrored fork / provisional write switch on MLHVY side,,,,,,,1
 RS7,RS7_pq,p,RS7_q,vdd,RAM7_A,20890,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS7,RS7_nq,n,RS7_q,vss,RAM7_A,20890,6049,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
 RS7,RS7_returnp,p,RS7_q,RAM_e7,RRTR0_ret0,20952,5979,Stage 4 / RS mirrored fork / provisional switch assignment,,,,,,,1
@@ -11247,12 +11247,12 @@ S4E5374,S4E5374_second_p1,p,S4E5374_out,vdd,S4E5374_second_store,21631,5725,Stag
 S4E5374,S4E5374_second_p2,p,vdd,S4E5374_second_ph,S4E5374_out,21631,5694,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_p3,p,S4E5374_second_ph,S4E5374_second_store,S4E5330_out,21631,5663,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_p4,p,S4E5374_second_store,S4E5374_second_pd,S4E5283_out,21631,5632,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
-S4E5374,S4E5374_second_p5,p,S4E5374_second_pd,vdd,S4E5374_first,21631,5601,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
+S4E5374,S4E5374_second_p5,p,S4E5374_second_pd,vdd,S4E5374_control,21631,5601,West underpass to lower data stripe / provisional gate order,,,,,,,1
 S4E5374,S4E5374_second_n1,n,S4E5374_out,vss,S4E5374_second_store,21730,5725,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_n2,n,vss,S4E5374_second_nh,S4E5374_out,21730,5694,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_n3,n,S4E5374_second_nh,S4E5374_second_store,S4E5283_out,21730,5663,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4E5374,S4E5374_second_n4,n,S4E5374_second_store,S4E5374_second_nd,S4E5330_out,21730,5632,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
-S4E5374,S4E5374_second_n5,n,S4E5374_second_nd,vss,S4E5374_first,21730,5601,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
+S4E5374,S4E5374_second_n5,n,S4E5374_second_nd,vss,S4E5374_control,21730,5601,West underpass to lower data stripe / provisional gate order,,,,,,,1
 S4S18232,S4S18232_p1,p,S4S18232_out,vdd,RIB1_n,18255,7125,Stage 4 / south inverter / inset drain pair,,,,,,,1
 S4S18232,S4S18232_n1,n,S4S18232_out,vss,RIB1_n,18255,7235,Stage 4 / south inverter / inset drain pair,,,,,,,1
 S4S18189,S4S18189_p1,p,S4S18189_out,vdd,S4S18232_out,18211,7125,Stage 4 / south inverter / inset drain pair,,,,,,,1
@@ -11349,14 +11349,14 @@ S4S17340,S4S17340_p5,p,RAM_sel2,vdd,S4S17340_out,17314,7125,Stage 4 / south inve
 S4S17340,S4S17340_n5,n,RAM_sel2,vss,S4S17340_out,17314,7235,Stage 4 / south inverter / inset drain pair,,,,,,,1
 S4S17530,S4S17530_p5,p,RAM_sel3,vdd,S4S17530_out,17501,7125,Stage 4 / south inverter / inset drain pair,,,,,,,1
 S4S17530,S4S17530_n5,n,RAM_sel3,vss,S4S17530_out,17501,7235,Stage 4 / south inverter / inset drain pair,,,,,,,1
-S4SB20090,S4SB20090_p1,p,vdd,S4SB20090_mid,MLHT_data,20093,7126,Stage 4 / edge pair / series p strip,,,,,,,1
-S4SB20090,S4SB20090_n1,n,vss,S4SB20090_out,MLHT_data,20086,7236,Stage 4 / edge pair / center n return,,,,,,,1
-S4SB20090,S4SB20090_p2,p,S4SB20090_mid,S4SB20090_out,MLHZ_w,20112,7126,Stage 4 / edge pair / series p strip,,,,,,,1
-S4SB20090,S4SB20090_n2,n,vss,S4SB20090_out,MLHZ_w,20117,7236,Stage 4 / edge pair / center n return,,,,,,,1
-S4SB20369,S4SB20369_p1,p,vdd,S4SB20369_mid,MLHV_data,20372,7126,Stage 4 / edge pair / series p strip,,,,,,,1
-S4SB20369,S4SB20369_n1,n,vss,S4SB20369_out,MLHV_data,20365,7236,Stage 4 / edge pair / center n return,,,,,,,1
-S4SB20369,S4SB20369_p2,p,S4SB20369_mid,S4SB20369_out,MLHZ_w,20391,7126,Stage 4 / edge pair / series p strip,,,,,,,1
-S4SB20369,S4SB20369_n2,n,vss,S4SB20369_out,MLHZ_w,20396,7236,Stage 4 / edge pair / center n return,,,,,,,1
+S4SB20090,S4SB20090_p1,p,vdd,S4SB20090_out,MLHT_data,20093,7126,South edge / parallel p and series n,,,,,,,1
+S4SB20090,S4SB20090_n1,n,vss,S4SB20090_mid,MLHT_data,20086,7236,South edge / parallel p and series n,,,,,,,1
+S4SB20090,S4SB20090_p2,p,S4SB20090_out,vdd,MLHZ_w,20112,7126,South edge / parallel p and series n,,,,,,,1
+S4SB20090,S4SB20090_n2,n,S4SB20090_mid,S4SB20090_out,MLHZ_w,20117,7236,South edge / parallel p and series n,,,,,,,1
+S4SB20369,S4SB20369_p1,p,vdd,S4SB20369_out,MLHV_data,20372,7126,South edge / parallel p and series n,,,,,,,1
+S4SB20369,S4SB20369_n1,n,vss,S4SB20369_mid,MLHV_data,20365,7236,South edge / parallel p and series n,,,,,,,1
+S4SB20369,S4SB20369_p2,p,S4SB20369_out,vdd,MLHZ_w,20391,7126,South edge / parallel p and series n,,,,,,,1
+S4SB20369,S4SB20369_n2,n,S4SB20369_mid,S4SB20369_out,MLHZ_w,20396,7236,South edge / parallel p and series n,,,,,,,1
 SME0,SME0_p,p,SME0_Y,vdd,ME0_bus,7500,8048,Stage 4 / ME gate and common drain / phase3a-routes,,,,,,,1
 SME0,SME0_n,n,SME0_Y,vss,ME0_bus,7386,8048,Stage 4 / ME gate and common drain / phase3a-routes,,,,,,,1
 SME1,SME1_p,p,SME1_Y,vdd,ME1_bus,7500,7987,Stage 4 / ME gate and common drain / phase3a-routes,,,,,,,1
@@ -11869,7 +11869,7 @@ S4MB11536,S4MB11536_bn2,n,vss,S4MB11536_bnh,S4MB11536_mid,11754,6940,Stage 4 / f
 S4MB11536,S4MB11536_bn3,n,S4MB11536_bnh,S4MB11536_bstore,S4MB11536_in5,11785,6940,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4MB11536,S4MB11536_bn4,n,S4MB11536_bstore,S4MB11536_bnd,S4MB11536_in4,11816,6940,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
 S4MB11536,S4MB11536_bn5,n,S4MB11536_bnd,vss,S4MB11536_in2,11847,6940,Stage 4 / folded return / provisional/inferred clocked inverter and keeper,,,,,,,1
-S4NB7504,S4NB7504_p0,p,S4NB7504_out,S4NB7504_p,S4NB7504_in1,7542,6355,"Stage 4 / stepped comb / parallel contacts, end order inferred",,,,,,,1
+S4NB7504,S4NB7504_p0,p,S4NB7504_end,S4NB7504_p,S4NB7504_in1,7542,6355,"Stage 4 / stepped comb / parallel contacts, end order inferred",,,,,,,1
 S4NB7504,S4NB7504_n0,n,S4NB7504_out,vss,S4NB7504_in1,7542,6246,"Stage 4 / stepped comb / series strip, end order inferred",,,,,,,1
 S4NB7504,S4NB7504_p1,p,S4NB7504_p,vdd,S4NB7504_in2,7573,6355,"Stage 4 / stepped comb / parallel contacts, end order inferred",,,,,,,1
 S4NB7504,S4NB7504_n1,n,S4NB7504_out,S4NB7504_n1,S4NB7504_in2,7565,6246,"Stage 4 / stepped comb / series strip, end order inferred",,,,,,,1
@@ -11879,6 +11879,8 @@ S4NB7504,S4NB7504_p3,p,S4NB7504_p,vdd,S4NB7504_in4,7635,6355,"Stage 4 / stepped 
 S4NB7504,S4NB7504_n3,n,S4NB7504_n2,S4NB7504_n3,S4NB7504_in4,7611,6246,"Stage 4 / stepped comb / series strip, end order inferred",,,,,,,1
 S4NB7504,S4NB7504_p4,p,S4NB7504_p,vdd,S4NB7504_in5,7666,6355,"Stage 4 / stepped comb / parallel contacts, end order inferred",,,,,,,1
 S4NB7504,S4NB7504_n4,n,S4NB7504_n3,vss,S4NB7504_in5,7634,6246,"Stage 4 / stepped comb / series strip, end order inferred",,,,,,,1
+S4NB7504,S4NB7504_p5,p,S4NB7504_out,S4NB7504_end,S4NB7504_in6,7511,6355,West end finger / provisional parallel n and series p,,,,,,,1
+S4NB7504,S4NB7504_n5,n,S4NB7504_out,vss,S4NB7504_in6,7511,6246,West end finger / provisional parallel n and series p,,,,,,,1
 S4NB9921,S4NB9921_p0,p,S4NB9921_out,S4NB9921_p,NEUINV_out,9929,6355,"Stage 4 / stepped comb / parallel contacts, end order inferred",,,,,,,1
 S4NB9921,S4NB9921_n0,n,S4NB9921_out,vss,NEUINV_out,9929,6246,"Stage 4 / stepped comb / series strip, end order inferred",,,,,,,1
 S4NB9921,S4NB9921_p1,p,S4NB9921_p,vdd,S4NB9921_in2,9960,6355,"Stage 4 / stepped comb / parallel contacts, end order inferred",,,,,,,1
@@ -11929,3 +11931,11 @@ S4MB10604,S4MB10604_p3,p,S4MB10604_p,vdd,S4MB10604_in4,10656,6836,"Stage 4 / ste
 S4MB10604,S4MB10604_n3,n,S4MB10604_n2,S4MB10604_n3,S4MB10604_in4,10680,6940,"Stage 4 / stepped comb / series strip, end order inferred",,,,,,,1
 S4MB10604,S4MB10604_p4,p,S4MB10604_p,vdd,S4MB10604_in5,10625,6836,"Stage 4 / stepped comb / parallel contacts, end order inferred",,,,,,,1
 S4MB10604,S4MB10604_n4,n,S4MB10604_n3,vss,S4MB10604_in5,10657,6940,"Stage 4 / stepped comb / series strip, end order inferred",,,,,,,1
+MLHATI,MLHATI_p1,p,MLHAT_inv,vdd,MLHA_t,18929,22811,I3 projection / drain bridge and gate collar,,,,,,,1
+MLHATI,MLHATI_n1,n,MLHAT_inv,vss,MLHA_t,19039,22812,I3 projection / drain bridge and gate collar,,,,,,,1
+MLHALI,MLHALI_p1,p,MLHAL_inv,vdd,MLHA_l,18929,23052,I3 projection / drain bridge and gate collar,,,,,,,1
+MLHALI,MLHALI_n1,n,MLHAL_inv,vss,MLHA_l,19039,23051,I3 projection / drain bridge and gate collar,,,,,,,1
+MLHBTI,MLHBTI_p1,p,MLHBT_inv,vdd,MLHB_t,18928,23211,I3 projection / drain bridge and gate collar,,,,,,,1
+MLHBTI,MLHBTI_n1,n,MLHBT_inv,vss,MLHB_t,19038,23212,I3 projection / drain bridge and gate collar,,,,,,,1
+MLHBLI,MLHBLI_p1,p,MLHBL_inv,vdd,MLHB_l,18928,23437,I3 projection / drain bridge and gate collar,,,,,,,1
+MLHBLI,MLHBLI_n1,n,MLHBL_inv,vss,MLHB_l,19038,23436,I3 projection / drain bridge and gate collar,,,,,,,1
