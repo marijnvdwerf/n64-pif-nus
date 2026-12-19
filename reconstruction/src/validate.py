@@ -3,6 +3,7 @@
 from collections import Counter
 
 from chip import read_csv, read_json, scan_path
+from route_audit import audit
 
 
 def main():
@@ -85,6 +86,18 @@ def main():
         if r['dashed'] == '1':
             dashed += 1
     assert dashed == 0, f'Unexpected dashed routes: {dashed}'
+
+    route_stats = audit()
+    gap_counts = {
+        key: route_stats[key]
+        for key in (
+            'route_only_nets', 'unnamed_segs', 'long_missing_nets', 'split_nets',
+            'unreached_ports_any', 'unreached_ports_same_net', 'untouched_cells',
+        )
+        if route_stats[key]
+    }
+    if gap_counts:
+        raise AssertionError(f'Route audit failed: {gap_counts}')
 
     # 6. Unified memories & pads checks
     assert len(memories['ram_sites']) == 1024

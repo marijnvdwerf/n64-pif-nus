@@ -34079,6 +34079,21 @@
       "source": "reconstruction/evidence/east-pins.csv",
       "status": "candidate, from SM5 core contact at (11237,18429)",
       "device_centers": "WM3M_p1@15363,12767 WM3M_n1@15269,12759"
+    },
+    {
+      "cell": "S4W3787",
+      "kind": "INV",
+      "port": "in1",
+      "direction": "in",
+      "net": "east/WM3_low",
+      "raw": "S4W3787_in1",
+      "x": "15348",
+      "y": "3826",
+      "feature": "gate stripe",
+      "edge_y": "",
+      "source": "reconstruction/evidence/polling-outputs.csv",
+      "status": "traced to WM3_low at (15462,7084) above the split at y8056",
+      "device_centers": "S4W3787_p1@15349,3826 S4W3787_n1@15459,3827"
     }
   ],
   "east/WM4_n": [
@@ -88790,36 +88805,21 @@
       "device_centers": "JBEP3Y_p1@16449,10157 JBEP3Y_n1@16559,10157"
     }
   ],
-  "east/S4W3787_in1": [
+  "east/JBEQ1Y_out": [
     {
       "cell": "JBEQ1Y",
       "kind": "INV",
       "port": "out",
       "direction": "out",
-      "net": "east/S4W3787_in1",
+      "net": "east/JBEQ1Y_out",
       "raw": "JBEQ1Y_out",
       "x": "15417",
       "y": "9927",
       "feature": "outer drain bar",
       "edge_y": "",
       "source": "reconstruction/src/joybus.py",
-      "status": "three-scan return inverter, 20x metal NCC 0.823 vs 0.4728 reversed, to S4W3787.in1",
+      "status": "three-scan return inverter, 20x metal NCC 0.823 vs 0.4728 reversed, to pad contact beside EIO2 at (30272,4006)",
       "device_centers": "JBEQ1Y_p1@15381,9943 JBEQ1Y_n1@15271,9943"
-    },
-    {
-      "cell": "S4W3787",
-      "kind": "INV",
-      "port": "in1",
-      "direction": "in",
-      "net": "east/S4W3787_in1",
-      "raw": "S4W3787_in1",
-      "x": "15348",
-      "y": "3826",
-      "feature": "gate stripe",
-      "edge_y": "",
-      "source": "reconstruction/evidence/polling-outputs.csv",
-      "status": "traced to JBEQ1Y.out",
-      "device_centers": "S4W3787_p1@15349,3826 S4W3787_n1@15459,3827"
     }
   ],
   "east/JBEQ3Y_out": [
